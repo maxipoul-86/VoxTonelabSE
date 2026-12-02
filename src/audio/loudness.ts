@@ -22,13 +22,24 @@ export function strumLoudness(blocks: number[]): { db: number; held: number } | 
   return { db: meanDb(kept), held: kept.length / blocks.length };
 }
 
-/** Why a strum can't be used, or undefined when it can. */
-export function strumProblem(strum: ReturnType<typeof strumLoudness>, noise: number, clipped: boolean): string | undefined {
+/** Why a strum can't be used, or undefined when it can. Clipping is handled by the caller (CLEAN: too hot; a tone: turn it down). */
+export function strumProblem(strum: ReturnType<typeof strumLoudness>, noise: number): string | undefined {
   if (!strum || strum.db - noise < 12) return 'Too soft, or the room is too noisy: strum harder, or move the tablet closer to the speaker.';
-  if (clipped) return 'Too loud for the microphone: move the tablet away from the speaker, then start again.';
   if (strum.held < 0.5) return 'Keep strumming for the whole measurement.';
   return undefined;
 }
+
+/**
+ * Room CLEAN must leave under the microphone's limit: tones can start this many dB louder than CLEAN before
+ * they're matched, and a phone microphone squashes loud sound well before it clips, so it would read them too low.
+ */
+export const HEADROOM_DB = 12;
+
+/** CLEAN's strum peaks too close to the microphone's limit (peak: highest sample, 1 = full scale). */
+export const tooHot = (peak: number) => 20 * Math.log10(Math.max(peak, 1e-6)) > -HEADROOM_DB;
+
+/** Volume points down for a tone that clipped the microphone: its level can't be read, only that it's far too loud. */
+export const TOO_LOUD_STEP = 2;
 
 /** Within this many dB of the reference, a tone counts as matched (a strum is never played exactly the same twice). */
 export const MATCH_DB = 1;

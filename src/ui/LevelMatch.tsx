@@ -6,7 +6,20 @@ import { store, useStore } from './store';
 import { CloseButton, Modal } from './Modal';
 import { GuitarSetupLine } from './GuitarSwitch';
 import { Meter } from '../audio/meter';
-import { DEFAULT_SLOPE, GAIN_SLOPE, MATCH_DB,measuredSlope, nextVolume, noiseDb, shiftVolume, strumLoudness, strumProblem, type Try } from '../audio/loudness';
+import {
+  DEFAULT_SLOPE,
+  GAIN_SLOPE,
+  MATCH_DB,
+  TOO_LOUD_STEP,
+  measuredSlope,
+  nextVolume,
+  noiseDb,
+  shiftVolume,
+  strumLoudness,
+  strumProblem,
+  tooHot,
+  type Try,
+} from '../audio/loudness';
 import { activeGuitar } from '../ai/guitar';
 import { isPreset, presetsFor } from '../tonelab/presets';
 import { songRows } from '../gig/playlist';
@@ -16,6 +29,9 @@ const SILENCE_MS = 2000;
 const STRUM_MS = 4000;
 const LEAD_IN_MS = 1200;
 const MAX_TRIES = 5;
+/** Auto advance waits: the same guitar setup as the last strum, or a new one to set (pickup, coils, knobs). */
+const SAME_SETUP_S = 3;
+const NEW_SETUP_S = 8;
 
 type Phase = 'intro' | 'silence' | 'reference' | 'tone' | 'done';
 type Status = 'matched' | 'kept' | 'skipped';
@@ -69,6 +85,13 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
   /** The last strum's loudness, to start the gain from. */
   const [lastDb, setLastDb] = useState(0);
   const [busy, setBusy] = useState<'ready' | 'listening' | null>(null);
+  /** Auto advance: each tone is measured by itself after a short wait, so the player can keep strumming. */
+  const auto = settings.levelAuto ?? true;
+  /** Auto advance paused by a strum that couldn't be used, until the player taps Strum. */
+  const [hold, setHold] = useState(false);
+  const [countdown, setCountdown] = useState<number | null>(null);
+  /** The guitar setup of the last strum: a different one gets a longer wait, to change the pickup or coils. */
+  const lastSetup = useRef('');
   const [level, setLevel] = useState<number>();
 
   const listen = async (ms: number, leadIn = true) => {
@@ -107,6 +130,7 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
 
   const goTo = (i: number, list = queue) => {
     setStuck(false);
+    setHold(false);
     setKnob('volume');
     setTries([]);
     if (i >= list.length) {
@@ -121,22 +145,38 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
     void store.loadRecipe(list[i]);
   };
 
-  const strum = async () => {
+  /**
+   * A strum's loudness and peak, or "clipped" when it was too loud for the microphone to read. A strum that can't be
+   * used pauses auto advance until the player taps Strum.
+   */
+  const strum = async (setup: ToneRecipe): Promise<{ db: number; peak: number } | 'clipped' | undefined> => {
     const rec = await listen(STRUM_MS);
-    if (!rec) return undefined;
-    const s = strumLoudness(rec.blocks);
-    const problem = strumProblem(s, noise, rec.clipped);
-    if (problem) {
-      setMessage(problem);
+    if (!rec) {
+      setHold(true);
       return undefined;
     }
-    return s!.db;
+    lastSetup.current = JSON.stringify(setup.guitar);
+    if (rec.clipped) return 'clipped';
+    const s = strumLoudness(rec.blocks);
+    const problem = strumProblem(s, noise);
+    if (problem) {
+      setMessage(problem);
+      setHold(true);
+      return undefined;
+    }
+    return { db: s!.db, peak: rec.peak };
   };
 
   const measureReference = async () => {
-    const db = await strum();
-    if (db === undefined) return;
-    setReference(db);
+    const r = await strum(clean);
+    if (r === undefined) return;
+    if (r === 'clipped' || tooHot(r.peak)) {
+      setMessage(
+        'CLEAN is too loud for the microphone: the louder tones would read too low. Lower the PA, or move the tablet further from the speaker (the green bar should stay around the middle), then strum CLEAN again.',
+      );
+      return;
+    }
+    setReference(r.db);
     goTo(0);
   };
 
@@ -167,10 +207,25 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
   };
 
   const measureTone = async () => {
-    const db = await strum();
-    if (db === undefined || !working) return;
-    setLastDb(db);
+    if (!working) return;
+    const r = await strum(working);
+    if (r === undefined) return;
     const now = a(working)[knob];
+    if (r === 'clipped') {
+      // Far too loud to read: a big step down, then measure again (the earlier strums no longer tell the taper).
+      if (now === 0) {
+        setMessage(`Too loud for the microphone even with the ${knob} at 0: move the tablet further from the speaker.`);
+        setHold(true);
+        return;
+      }
+      const next = shiftVolume(now, -TOO_LOUD_STEP);
+      setTries([]);
+      apply(next);
+      setMessage(`Too loud for the microphone: ${knob} ${now.toFixed(1)} → ${next.toFixed(1)}. Strum again to check.`);
+      return;
+    }
+    const db = r.db;
+    setLastDb(db);
     const all = [...tries, { volume: now, db }];
     setTries(all);
     const diff = db - reference;
@@ -205,6 +260,32 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
     setMessage(`Gain ${gain.toFixed(1)} → ${next.toFixed(1)}: a bit more drive. Strum again to check.`);
   };
 
+  // Auto advance: once a tone is loaded or adjusted, count down, then listen.
+  const armed = phase === 'tone' && auto && !hold && !stuck && !busy && !!working;
+  useEffect(() => {
+    if (!armed) {
+      setCountdown(null);
+      return;
+    }
+    setCountdown(JSON.stringify(working!.guitar) === lastSetup.current ? SAME_SETUP_S : NEW_SETUP_S);
+  }, [armed, working]);
+  useEffect(() => {
+    if (countdown === null) return;
+    if (countdown <= 0) {
+      setCountdown(null);
+      void measureTone();
+      return;
+    }
+    const t = setTimeout(() => setCountdown((c) => (c === null ? null : c - 1)), 1000);
+    return () => clearTimeout(t);
+  }, [countdown]);
+
+  const strumNow = () => {
+    setHold(false);
+    setCountdown(null);
+    void measureTone();
+  };
+
   const meterBar = (
     <div className="level-meter" aria-hidden="true">
       <div style={{ width: `${level === undefined ? 0 : Math.min(100, Math.max(0, ((level + 60) / 60) * 100))}%` }} />
@@ -232,9 +313,13 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
           </p>
           <ul className="small">
             <li>Set CLEAN by ear first: it is the level every tone will match.</li>
-            <li>PA at its gig level, the tablet in one spot facing the speaker for the whole soundcheck.</li>
+            <li>
+              PA at a moderate level, the same for the whole soundcheck: tones are only compared to CLEAN, so it doesn't have to be the gig level, and a phone
+              microphone reads loud sound wrong. The tablet in one spot, a few metres from the speaker; while you strum CLEAN, the green bar should stay around
+              the middle.
+            </li>
             <li>Set the guitar as each tone shows (pickup, single coil or humbucker, volume and tone) before you strum. Volume pedal fully down (toe).</li>
-            <li>Each time, strum the same chord the same way for 4 seconds when it says "Listening".</li>
+            <li>Each time, strum the same chord the same way for 4 seconds when it says "Listening". With Auto advance, each tone is measured by itself after a short countdown (longer when the guitar setup changes): just keep strumming.</li>
           </ul>
           {!connected && <p className="notice error">Connect the pedal first (MIDI).</p>}
           <div className="row-gap wrap">
@@ -291,10 +376,15 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
             </span>
           </p>
           <GuitarSetupLine recipe={working} />
+          {countdown !== null && (
+            <p className="level-countdown">
+              {JSON.stringify(working.guitar) === lastSetup.current ? 'Listening' : 'Set the guitar as shown: listening'} in <strong>{countdown}</strong>…
+            </p>
+          )}
           <div className="row-gap wrap">
             {!stuck && (
-              <button className="btn primary" type="button" disabled={!!busy} onClick={() => void measureTone()}>
-                Strum
+              <button className="btn primary" type="button" disabled={!!busy} onClick={strumNow}>
+                {countdown !== null ? 'Strum now' : 'Strum'}
               </button>
             )}
             {stuck && knob === 'volume' && a(working).volume === 10 && lastDb < reference && (
@@ -310,6 +400,9 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
             <button className="btn" type="button" disabled={!!busy} onClick={() => void finish('skipped')}>
               Skip
             </button>
+            <label className="row-gap small">
+              <input type="checkbox" checked={auto} onChange={(e) => store.updateSettings({ levelAuto: e.target.checked })} /> Auto advance
+            </label>
           </div>
         </>
       )}

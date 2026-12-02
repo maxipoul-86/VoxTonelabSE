@@ -1051,6 +1051,12 @@ input:focus-visible,
   border-radius: 4px;
   background: var(--raised);
 }
+.level-countdown {
+  font-size: 18px;
+}
+.level-countdown strong {
+  color: var(--accent);
+}
 .level-live {
   display: flex;
   align-items: center;

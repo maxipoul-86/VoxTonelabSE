@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { MATCH_DB, blockDb, measuredSlope, nextVolume, noiseDb, shiftVolume, strumLoudness, strumProblem } from './loudness';
+import { MATCH_DB, blockDb, measuredSlope, nextVolume, noiseDb, shiftVolume, strumLoudness, strumProblem, tooHot } from './loudness';
 
 /** Mean square of a block at this loudness. */
 const ms = (db: number) => 10 ** ((db + 0.691) / 10);
@@ -20,13 +20,19 @@ describe('loudness of a strum', () => {
     expect(strumLoudness(Array(20).fill(0))).toBeUndefined();
   });
 
-  it('turns down a strum too close to the noise, too short, or clipped', () => {
+  it('turns down a strum too close to the noise, or too short', () => {
     const noise = noiseDb(Array(20).fill(ms(-40)));
     expect(noise).toBeCloseTo(-40, 1);
-    expect(strumProblem(strumLoudness(Array(40).fill(ms(-35))), noise, false)).toMatch(/Too soft/);
-    expect(strumProblem(strumLoudness([...Array(10).fill(ms(-15)), ...Array(30).fill(ms(-60))]), -70, false)).toMatch(/whole measurement/);
-    expect(strumProblem(strumLoudness(Array(40).fill(ms(-15))), noise, true)).toMatch(/Too loud/);
-    expect(strumProblem(strumLoudness(Array(40).fill(ms(-15))), noise, false)).toBeUndefined();
+    expect(strumProblem(strumLoudness(Array(40).fill(ms(-35))), noise)).toMatch(/Too soft/);
+    expect(strumProblem(strumLoudness([...Array(10).fill(ms(-15)), ...Array(30).fill(ms(-60))]), -70)).toMatch(/whole measurement/);
+    expect(strumProblem(strumLoudness(Array(40).fill(ms(-15))), noise)).toBeUndefined();
+  });
+
+  it('wants CLEAN to peak 12 dB under the microphone limit', () => {
+    expect(tooHot(0.5)).toBe(true);
+    expect(tooHot(0.26)).toBe(true);
+    expect(tooHot(0.24)).toBe(false);
+    expect(tooHot(0)).toBe(false);
   });
 });
 

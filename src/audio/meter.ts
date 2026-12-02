@@ -34,27 +34,30 @@ export class Meter {
     this.ctx = ctx;
   }
 
-  /** Records for ms: each block's mean square, and whether the microphone clipped. onLevel gets each block's dB for the on-screen meter. */
-  async record(ms: number, onLevel?: (db: number) => void): Promise<{ blocks: number[]; clipped: boolean }> {
+  /**
+   * Records for ms: each block's mean square, the highest sample (1 = full scale) and whether the microphone clipped.
+   * onLevel gets each block's dB for the on-screen meter.
+   */
+  async record(ms: number, onLevel?: (db: number) => void): Promise<{ blocks: number[]; peak: number; clipped: boolean }> {
     await this.open();
     await this.ctx!.resume();
     const weighted = new Float32Array(this.weighted!.fftSize);
     const raw = new Float32Array(this.raw!.fftSize);
     const blocks: number[] = [];
-    let clipped = false;
+    let peak = 0;
     return new Promise((resolve) => {
       const timer = setInterval(() => {
         this.weighted!.getFloatTimeDomainData(weighted);
         this.raw!.getFloatTimeDomainData(raw);
         let sum = 0;
         for (const x of weighted) sum += x * x;
-        for (const x of raw) if (Math.abs(x) >= 0.99) clipped = true;
+        for (const x of raw) peak = Math.max(peak, Math.abs(x));
         blocks.push(sum / weighted.length);
         onLevel?.(blockDb(sum / weighted.length));
       }, BLOCK_MS);
       setTimeout(() => {
         clearInterval(timer);
-        resolve({ blocks, clipped });
+        resolve({ blocks, peak, clipped: peak >= 0.99 });
       }, ms);
     });
   }

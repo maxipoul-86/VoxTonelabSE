@@ -124,6 +124,8 @@ export interface AppSettings {
   lastPortName?: string;
   /** Level match: dB per point of channel volume learned from earlier soundchecks (the pedal's taper). */
   levelSlope?: number;
+  /** Level match measures each tone by itself after a short wait (off: one Strum tap per measurement). */
+  levelAuto?: boolean;
   /** Compact view (presets and playlist only): from the window size, or chosen with the Compact / Full view button. */
   layout?: 'auto' | 'compact' | 'full';
   /** Language for talking instead of typing (MicButton). */
