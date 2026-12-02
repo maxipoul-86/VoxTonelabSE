@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "6e06a3bd-f420-46c4-85bf-a1de4d4c6487",
+   "createdAt": "2026-10-20T20:12:00.000Z",
+   "source": "manual",
+   "request": { "song": "Bonne fête mon cher ami", "artist": "Traditionnel", "part": "Couplets et refrains (A) / Mélodie (B)" },
+   "original": {
+    "guitar": "Non documenté : chanson de fête du folklore québécois; la bande de karaoké utilisée n'est pas créditée",
+    "amp": "Non documenté",
+    "effects": "Non documenté",
+    "tuning": "Standard",
+    "notes": "Chanson d'anniversaire chantée en groupe. Aucune version de référence ni aucun crédit trouvés."
+   },
+   "pedal": {
+    "name": "BFETE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC15", "cabinet": "VOX AC15", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "AC15", "cabinet": "VOX AC15", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 9.5, "nr": 2 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "neck", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets et le refrain : un AC15 clair et doux sur le micro manche, assez plein pour porter la salle quand elle chante le nom de la personne fêtée. Accords ouverts, rythme régulier. Canal B pour le lead : joue la mélodie en intro pour donner le ton à la salle, ou entre deux tours, avec un peu plus de gain, de middle et de volume. Reste simple et près de la mélodie.",
+   "why": "Aucune source ne documente une guitare pour cette chanson. Un AC15 clair et chaleureux accompagne bien une chanson de fête chantée en groupe sans prendre de place; le canal A a un peu de gain et de middle de plus pour tenir aussi le refrain. Le canal B, juste au bord du craquant et un peu plus fort, fait chanter la mélodie. Une reverb de pièce courte, sans delay.",
+   "confidence": "low",
+   "warnings": ["Chanson sans partie de guitare documentée : c'est un son de rythmique utile pour un duo ou un trio, avec B pour jouer la mélodie."],
+   "sources": []
+  }
+ ]
+}

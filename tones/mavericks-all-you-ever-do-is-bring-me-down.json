@@ -6,7 +6,7 @@
    "id": "c3e9a7f2-1d6b-4b84-a2c5-7e4f9b1d8c35",
    "createdAt": "2026-10-17T13:10:00.000Z",
    "source": "manual",
-   "request": { "song": "All You Ever Do Is Bring Me Down", "artist": "The Mavericks", "part": "Couplets (A) / Refrains et mélodies (B)" },
+   "request": { "song": "All You Ever Do Is Bring Me Down", "artist": "The Mavericks", "part": "Couplets et refrains (A) / Mélodies et fills (B)" },
    "original": {
     "guitar": "The Mavericks (Nick Kane à la guitare lead à l'époque; crédits de la chanson non trouvés)",
     "amp": "Non documenté. Le son rétro des Mavericks : amplis clean style Fender avec beaucoup de reverb à ressort, EL84 pour les lignes plus chaudes",
@@ -19,7 +19,7 @@
     "chain": "M-D-R",
     "activeChannel": "A",
     "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
-    "channelB": { "amp": "AC15TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2 },
+    "channelB": { "amp": "AC15TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2 },
     "pedal": { "on": false, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
     "mod": { "on": false, "type": "TEXTREM", "params": { "speed": 5, "depth": 4 } },
     "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 2 } },
@@ -28,8 +28,8 @@
     "exp2": "OFF"
    },
    "guitar": { "selector": "both", "coils": "single", "volume": 10, "tone": 8 },
-   "tips": "Canal A pour le rythme tex-mex clean et sautillant des couplets : strums courts et secs sur les contretemps, style polka, pour laisser l'accordéon et la basse sur les temps. Canal B pour les refrains plus forts et les lignes mélodiques : un AC15 plus rond. Pour les fills twangy à la Duane Eddy sur les cordes graves, passe au micro chevalet et écrase PEDAL (COMP). Écrase MOD pour un tremolo rétro. Le solo du disque est à l'accordéon : si tu le joues à la guitare, prends le canal B avec plein de notes courtes et piquées.",
-   "why": "Le son des Mavericks mélange tex-mex, country et pop des années 60 : amplis Fender clean, slapback court et beaucoup de reverb à ressort. La guitare reste hors du chemin de l'accordéon, et l'AC15TB donne une voix plus ronde pour les mélodies.",
+   "tips": "Canal A pour le rythme tex-mex clean et sautillant des couplets et des refrains : strums courts et secs sur les contretemps, style polka, pour laisser l'accordéon et la basse sur les temps; dans les refrains, gratte un peu plus fort. Canal B pour les lignes mélodiques et les fills entre les phrases : un AC15 plus rond, plus de middle et un peu plus fort. Pour les fills twangy à la Duane Eddy sur les cordes graves, passe au micro chevalet et écrase PEDAL (COMP). Écrase MOD pour un tremolo rétro. Le solo du disque est à l'accordéon : si tu le joues à la guitare, prends le canal B avec plein de notes courtes et piquées.",
+   "why": "Le son des Mavericks mélange tex-mex, country et pop des années 60 : amplis Fender clean, slapback court et beaucoup de reverb à ressort. La guitare reste hors du chemin de l'accordéon, et l'AC15TB, juste au bord de la saturation, donne une voix plus ronde et plus forte pour les mélodies et le solo.",
    "confidence": "low",
    "sources": [
     { "title": "Wikipedia: All You Ever Do Is Bring Me Down", "url": "https://en.wikipedia.org/wiki/All_You_Ever_Do_Is_Bring_Me_Down" },

@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "97473525-30cc-4d77-bc41-fb208cf7c530",
+   "createdAt": "2026-10-20T20:10:00.000Z",
+   "source": "manual",
+   "request": { "song": "Jeter un sort", "artist": "Laurence Jalbert", "part": "Riff, couplets et refrains (A) / Solo (B)" },
+   "original": {
+    "guitar": "Non documenté (musiciens de l'album non crédités dans les sources trouvées)",
+    "amp": "Non documenté. Reprise rock : probablement un crunch style Marshall pour le riff et un lead plus saturé",
+    "effects": "Non documenté; probablement une saturation d'ampli et un peu de reverb de studio",
+    "tuning": "Standard",
+    "notes": "Single tiré de ...et j'espère (2001), en nomination au Félix de l'album pop-rock en 2002. C'est une version française de What the Hell I Got, le succès de Michel Pagliaro de 1975."
+   },
+   "pedal": {
+    "name": "SORT",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "UK 68P", "cabinet": "UK T75 4x12", "gain": 6, "vrGain": 6, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 6.5, "nr": 2.4 },
+    "channelB": { "amp": "UK '80S", "cabinet": "UK T75 4x12", "gain": 7.5, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 5, "presence": 6, "volume": 7, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 350, "feedback": 2, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "humbucker", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour le riff, les couplets et les refrains : un crunch Plexi au humbucker chevalet, attaque franche et palm mute sur les temps forts. Canal B pour le solo et les licks : un style JCM800 un peu plus chaud avec plus de middle et de volume. Pour le solo, écrase PEDAL (Tube OD) pour plus de sustain. Baisse le volume de la guitare à 7-8 sur A si tu veux un couplet plus clair sans changer de canal.",
+   "why": "What the Hell I Got est un rock carré des années 70, porté par un riff de guitare saturée : un Plexi au humbucker donne ce grain classique, pour le riff comme pour les refrains. La version de Laurence Jalbert reste rock, d'où un canal B style JCM800 un peu plus poussé pour le solo. Pas de delay ni de chorus : le riff doit rester sec et direct.",
+   "confidence": "low",
+   "warnings": ["Les guitares de la version de Laurence Jalbert ne sont pas documentées : ce son suit l'esprit rock de l'original de Pagliaro."],
+   "sources": [
+    { "title": "Wikipedia: Laurence Jalbert", "url": "https://en.wikipedia.org/wiki/Laurence_Jalbert" },
+    { "title": "Wikipedia: Michel Pagliaro", "url": "https://en.wikipedia.org/wiki/Michel_Pagliaro" }
+   ]
+  }
+ ]
+}

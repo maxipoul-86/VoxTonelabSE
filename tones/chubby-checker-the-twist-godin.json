@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "cd0c2179-1b1c-49b5-a3dd-28cf17604471",
+   "createdAt": "2026-10-20T20:56:00.000Z",
+   "source": "manual",
+   "request": { "song": "The Twist", "artist": "Chubby Checker", "part": "Couplets et refrains (A) / Solo de sax et fills (B)" },
+   "original": {
+    "guitar": "Musiciens de studio de Cameo-Parkway réunis par le chef d'orchestre maison Dave Appell; guitaristes non crédités dans les sources trouvées",
+    "amp": "Non documenté",
+    "effects": "Ambiance du studio (non documenté)",
+    "tuning": "Standard",
+    "notes": "Enregistré en 1960 à Philadelphie (Cameo-Parkway et Reco-Art), en copiant presque exactement la version de Hank Ballard (même tonalité, même tempo). Les Dreamlovers font les chœurs; le sax domine, la guitare joue le motif rythmique."
+   },
+   "pedal": {
+    "name": "TWIST G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 3, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 4.5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour le motif rythmique des couplets et des refrains : étouffe légèrement, le piezo claque vite. Canal B pour le lead : le solo de sax repris à la guitare et les petits fills entre les phrases du chant, avec un peu plus de grain, de middle et de volume. Le compressor (PEDAL) égalise le son et donne du sustain aux notes du solo; si ça larsen, descends COMP Sens à 2,5. L'EQ de la guitare reste à plat.",
+   "why": "Même recette tweed que la version Tele, ajustée pour le piezo : moins de gain, treble et presence baissés, middle montés et un compressor léger pour le sustain. Le gain de B reste modéré parce que le piezo devient vite grésillant en lead.",
+   "confidence": "low",
+   "warnings": ["La guitare est discrète sur le disque, le sax fait le solo. Ce son est une rythmique pour le motif boogie; le canal B est un son lead pour le solo de sax repris à la guitare et les fills."],
+   "sources": [
+    { "title": "Wikipedia: The Twist (song)", "url": "https://en.wikipedia.org/wiki/The_Twist_(song)" },
+    { "title": "Mix: Classic Tracks, Chubby Checker's The Twist", "url": "https://www.mixonline.com/recording/classic-tracks-chubby-checkers-twist-365801" }
+   ]
+  }
+ ]
+}

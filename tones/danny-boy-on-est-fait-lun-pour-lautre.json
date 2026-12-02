@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "f0bc362d-a752-4a30-b242-c25f819ca04f",
+   "createdAt": "2026-10-20T20:55:00.000Z",
+   "source": "manual",
+   "request": { "song": "On est fait l'un pour l'autre", "artist": "Danny Boy", "part": "Couplets et refrains (A) / Solo et mélodies (B)" },
+   "original": {
+    "guitar": "Si c'est Danny Boy et ses Pénitents : deux guitaristes (Bruno et Ralai); modèles non documentés",
+    "amp": "Non documenté. Rock 'n' roll, twist et beat français des années 60 : probablement des amplis à lampes clean ou légèrement saturés, à la manière des Shadows",
+    "effects": "Probablement un écho à bande et la reverb de l'ampli (style de l'époque, non documenté)",
+    "tuning": "Standard",
+    "notes": "Danny Boy (Claude Piron) et ses Pénitents, groupe français de rock 'n' roll, twist et beat des années 60. Cette chanson n'apparaît pas dans la discographie trouvée (1958-1964) : l'interprète n'est pas confirmé."
+   },
+   "pedal": {
+    "name": "UNAUTR",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 4.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TREBLE BOOST", "params": { "drive": 4, "level": 6, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ECHO PLUS", "params": { "time": 130, "feedback": 1, "tone": 5, "lodamp": 3, "mix": 2 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets et les refrains : un AC30 au bord de la saturation en simple bobinage au chevalet, grattage twist ou rock 'n' roll en accords courts; attaque plus fort dans les refrains pour les faire lever. Canal B pour le solo, l'intro et les petites mélodies entre les phrases : le Top Boost un peu plus mordant et plus fort, mais encore clean-ish; passe au micro manche pour une mélodie à la Shadows, avec du vibrato. L'écho court à bande (ECHO PLUS, 130 ms) donne le côté années 60; baisse son mix si ça brouille le rythme.",
+   "why": "Les groupes beat et twist français des années 60 jouaient sur des amplis à lampes de style Vox, avec un écho à bande et de la reverb, dans l'esprit des Shadows. Un AC30 à peine saturé donne le rythme des couplets et des refrains, et le Top Boost, avec un peu plus de gain, de middle et de volume, fait chanter le solo en gardant le côté clean des leads de l'époque. Le simple bobinage se rapproche des guitares de l'époque.",
+   "confidence": "low",
+   "warnings": ["La chanson n'a pas été trouvée dans la discographie de Danny Boy et ses Pénitents : l'interprète et l'enregistrement ne sont pas confirmés. Ce son suit le style rock et twist français des années 60."],
+   "sources": [
+    { "title": "Wikipedia: Danny Boy et ses Pénitents", "url": "https://en.wikipedia.org/wiki/Danny_Boy_et_ses_P%C3%A9nitents" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "1c3ca0e5-3948-40ae-8d83-968733051f51",
+   "createdAt": "2026-10-20T20:36:00.000Z",
+   "source": "manual",
+   "request": { "song": "Beautiful Sunday", "artist": "Daniel Boone", "part": "Grattage acoustique, couplets et refrains (A) / Intro et fills (B)" },
+   "original": {
+    "guitar": "Non documenté ; l'arrangement est mené par le piano de Daniel Boone, probablement avec des guitares acoustiques grattées",
+    "amp": "Non documenté",
+    "effects": "Non documentés",
+    "tuning": "Standard",
+    "notes": "Écrite par Daniel Boone et Rod McQueen, réalisée par Larry Page, parue en 1972 sur Penny Farthing (Mercury aux États-Unis) ; 15e au Billboard Hot 100. Une chanson pop enjouée et sautillante."
+   },
+   "pedal": {
+    "name": "SUNDAY G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x10", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "AC15", "cabinet": "VOX AC15", "gain": 4, "vrGain": 5.5, "treble": 4.5, "middle": 8.5, "bass": 4.5, "presence": 4.5, "volume": 9.5, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A : le piezo sonne déjà comme une acoustique, plus que la Tele : gratte en va-et-vient régulier, avec l'accent sur les temps 2 et 4, dans les couplets comme dans les refrains. Canal B : le lead pour l'intro, le pont instrumental et les petits fills entre les lignes de voix (la mélodie du refrain en notes simples), avec plus de middle et un peu plus de volume pour passer devant le piano. Le compressor égalise le grattage et donne du sustain aux notes ; si ça larsen, descends COMP Sens à 2,5.",
+   "why": "Le grattage enjoué de la chanson est la partie idéale pour un piezo. Un Fender blackface très clean garde le côté acoustique, avec treble et presence baissés et middle montés pour adoucir le côté nasillard, et plus de volume de canal pour compenser la sortie plus faible. Pour le lead, l'AC15 du canal B garde un point de gain de moins que sur la Tele pour que le piezo ne grésille pas, avec plus de middle et un demi-point de volume de plus pour que les notes ressortent.",
+   "confidence": "low",
+   "warnings": ["Aucune source ne documente les guitares du disque : le son est bâti selon le style. La chanson a très peu de guitare en avant : le canal A remplit l'arrangement avec la trame, et le lead du canal B est un ajout, pas une partie du disque."],
+   "sources": [
+    { "title": "Wikipedia: Beautiful Sunday (song)", "url": "https://en.wikipedia.org/wiki/Beautiful_Sunday_(song)" }
+   ]
+  }
+ ]
+}

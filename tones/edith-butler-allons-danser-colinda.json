@@ -1,0 +1,45 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "f128f9c8-04c0-4a36-9aa5-9e3c49d50e8c",
+   "createdAt": "2026-10-20T20:36:00.000Z",
+   "source": "manual",
+   "request": { "song": "Allons danser Colinda", "artist": "Édith Butler", "part": "Couplets et refrains (A) / Breaks et fills (B)" },
+   "original": {
+    "guitar": "Non documenté ; les guitaristes du disque ne sont pas crédités dans les sources trouvées",
+    "amp": "Non documenté",
+    "effects": "Non documenté",
+    "tuning": "Standard",
+    "notes": "Air cajun traditionnel (premier enregistrement par Guidry et LeBlanc en 1946, paroles attribuées à « Doc » Guidry). Édith Butler l'a repris sous le titre « Colinda » sur Party pour danser (1987), le dernier album de sa trilogie « Party »."
+   },
+   "pedal": {
+    "name": "COLIND",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 5, "presence": 6, "volume": 9.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : la rythmique two-step cajun des couplets et des refrains, la basse et l'accord en alternance (boom-chick), bien sec. Canal B : le lead. Il n'y a pas de solo de guitare documenté : joue sur B la mélodie de l'accordéon ou du violon dans l'intro et dans les breaks instrumentaux entre les couplets, et des petits fills entre les lignes de voix. Reste près de la mélodie, en doubles cordes et petits slides, et monte le tone à 9 si ça manque de mordant.",
+   "why": "La musique cajun repose sur une guitare rythmique sèche et percussive : le BLACK 2x12 clean avec la Tele en simple bobinage au chevalet donne une attaque nette, assez pleine pour porter aussi les refrains. Pour le lead, le tweed du canal B, à peine poussé, avec plus de middle et un peu plus de volume, fait chanter la mélodie de l'accordéon à la guitare sans sortir du style.",
+   "confidence": "low",
+   "warnings": ["Les sources trouvées ne documentent pas les guitares du disque : son bâti selon le style cajun et party. Si l'original est surtout acoustique, la version Godin s'en approche plus."],
+   "sources": [
+    { "title": "Wikipedia: Édith Butler", "url": "https://en.wikipedia.org/wiki/%C3%89dith_Butler" },
+    { "title": "Deezer : Édith Butler", "url": "https://www.deezer.com/artist/2365801" },
+    { "title": "AllMusic: Party Pour Danser", "url": "https://www.allmusic.com/album/party-pour-danser-mw0000704982" },
+    { "title": "The Traditional Tune Archive: Allons Danser Colinda", "url": "https://tunearch.org/wiki/Talk:Allons_Danser_Colinda" }
+   ]
+  }
+ ]
+}

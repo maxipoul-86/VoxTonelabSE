@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "5f4b3875-73e8-4092-a6cd-02290dfe4308",
+   "createdAt": "2026-10-20T20:30:00.000Z",
+   "source": "manual",
+   "request": { "song": "Une bonne bouteille de vin", "artist": "Rhéal LeBlanc", "part": "Couplets et refrains (A) / Mélodie et fills (B)" },
+   "original": {
+    "guitar": "Non documentée (aucune source trouvée pour cette chanson)",
+    "amp": "Non documenté. Chanson festive acadienne : probablement une guitare grattée claire, avec un peu plus de grain dans les refrains",
+    "effects": "Probablement une petite reverb seulement (non documenté)",
+    "tuning": "Standard (probablement)",
+    "notes": "Chanson festive d'artistes acadiens, avec un refrain à répondre en chœur. Rien n'est documenté sur l'enregistrement ni l'équipement."
+   },
+   "pedal": {
+    "name": "BOUTEI",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 4, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6.5 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un AC30 clair et chimey pour gratter les couplets et les refrains, au milieu (both, split) pour un son ouvert. Grattage en croches bien régulier, accents sur le 2 et le 4. Canal B : le lead, le Top Boost avec un peu plus de grain, de middle et de volume. Il n'y a probablement pas de solo de guitare : joue sur B la mélodie de l'accordéon ou du violon dans l'intro et le break instrumental, et des petits fills entre les lignes du refrain à répondre. Passe au micro chevalet pour B.",
+   "why": "Une chanson à répondre comme celle-là vit surtout du rythme : un AC30 clair donne un grattage brillant qui reste sous la voix. Le Top Boost de B, à peine poussé, avec plus de middle et de volume, fait ressortir la mélodie trad sans devenir rock, et une petite room garde le tout proche sans brouiller.",
+   "confidence": "low",
+   "warnings": ["Aucune source sur la guitare de cette chanson : c'est probablement surtout de la guitare grattée et de l'accordéon ou du violon. Le son est bâti pour le rythme; sur B, joue plutôt la mélodie de l'accordéon ou du violon qu'un solo rock."],
+   "sources": [
+    { "title": "La Passion du Vin: Le vin dans la chanson", "url": "https://www.lapassionduvin.com/autour-du-vin/46695-le-vin-dans-la-chanson?start=120" }
+   ]
+  }
+ ]
+}

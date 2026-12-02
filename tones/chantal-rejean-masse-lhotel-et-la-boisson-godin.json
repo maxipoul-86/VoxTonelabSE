@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "affd7d50-752a-459d-897f-82fa419f7612",
+   "createdAt": "2026-10-20T20:19:00.000Z",
+   "source": "manual",
+   "request": { "song": "L'hôtel et la boisson", "artist": "Chantal et Réjean Massé", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté",
+    "amp": "Non documenté",
+    "effects": "Non documenté. Probablement un slapback et de la reverb, le son country de party",
+    "tuning": "Standard",
+    "notes": "Chanson country enjouée sur le thème de la boisson, chantée en duo par Chantal et Réjean Massé. Aucune source trouvée sur l'enregistrement ou les musiciens."
+   },
+   "pedal": {
+    "name": "HOTEL G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 4, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour le rythme enjoué des couplets : grattage avec un accent sur le contretemps, la main droite un peu plus légère qu'avec la Tele. Canal B pour les fills et le solo : double cordes et bends. Descends COMP Sens à 2,5 si ça larsen.",
+   "why": "Le piezo ne fait pas de vrai crunch : le tweed du canal A, plus clean que sur la Tele, garde le rythme rebondissant, et l'AC30 Top Boost donne du mordant aux fills. Même recette que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés et middle montés pour adoucir le côté nasillard, un compressor léger pour le sustain et plus de volume de canal pour compenser la sortie plus faible. L'EQ de la guitare reste à plat; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Chanson non documentée : son country de party, à ajuster à l'oreille.", "Un piezo ne rend pas le grain d'un micro magnétique : les fills et le solo du canal B sonneront plus brillants et plus acoustiques, avec moins de sustain. Si le compressor fait larsen, descends COMP Sens à 2,5."],
+   "sources": []
+  }
+ ]
+}

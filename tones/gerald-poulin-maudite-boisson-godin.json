@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "1391536f-ceb4-4ac3-b518-192a5a0c079e",
+   "createdAt": "2026-10-20T20:21:00.000Z",
+   "source": "manual",
+   "request": { "song": "Maudite boisson", "artist": "Gérald Poulin", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté",
+    "amp": "Non documenté",
+    "effects": "Non documenté. Probablement un slapback et de la reverb, le son country de taverne",
+    "tuning": "Standard",
+    "notes": "Chanson country sur le thème de la boisson. Aucune source trouvée sur la chanson ou l'enregistrement; l'interprète est celui indiqué dans la playlist."
+   },
+   "pedal": {
+    "name": "BOISSN G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 4, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "UK BLUES", "cabinet": "UK H30 4x12", "gain": 5.5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets : basse alternée et accords sur le contretemps, avec une attaque un peu plus douce qu'avec la Tele. Canal B pour les fills et le solo : bends et double cordes honky-tonk; le compressor aide les notes à tenir. Descends COMP Sens à 2,5 si ça larsen.",
+   "why": "Le Bassman du canal A, plus clean que sur la Tele, garde le rythme lisible au piezo, et le crunch de style JTM45 avec beaucoup de middle fait mordre les fills sans grésiller. Même recette que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés et middle montés pour adoucir le côté nasillard, un compressor léger pour le sustain et plus de volume de canal pour compenser la sortie plus faible. L'EQ de la guitare reste à plat; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Ni la chanson ni l'interprète n'ont pu être documentés : son country de party, à ajuster à l'oreille.", "Un piezo ne rend pas le grain d'un micro magnétique : les fills et le solo du canal B sonneront plus brillants et plus acoustiques, avec moins de sustain. Si le compressor fait larsen, descends COMP Sens à 2,5."],
+   "sources": []
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "dc7f6dd6-81ea-44c2-bcf1-2156bf76b092",
+   "createdAt": "2026-10-20T20:13:00.000Z",
+   "source": "manual",
+   "request": { "song": "Every Little Thing", "artist": "Carlene Carter", "part": "Couplets et refrains (A) / Riffs et solo (B)" },
+   "original": {
+    "guitar": "Non documenté pour la pièce. Sur l'album Little Love Letters : John Jorgenson (guitare lead électrique et acoustique), Howie Epstein (guitares), Carlene Carter (guitares), Albert Lee et David Lindley (acoustique)",
+    "amp": "Non documenté. Son country-rock des années 90, clean brillant à crunch léger",
+    "effects": "Reverb de studio légère (style de l'époque, non documenté)",
+    "tuning": "Standard",
+    "notes": "Tirée de Little Love Letters (1993), réalisé par Howie Epstein. Écrite par Carlene Carter et Al Anderson (NRBQ). Une critique de Hot Press parle de riffs de guitare mélodiques par-dessus une guitare acoustique qui pousse."
+   },
+   "pedal": {
+    "name": "EVERY G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 3.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 4.5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3, "manual": 5, "mode": 1 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets et les refrains : accords ouverts et arpèges légers dans les couplets, accords pleins dans les refrains; le piezo colle bien à la guitare acoustique de la piste, alors reste en retrait. Canal B pour le lead : les riffs mélodiques entre les phrases de voix, l'intro et le break instrumental, avec plus de gain, de middle et de volume. Le compressor égalise l'attaque du piezo; s'il feedback, descends Sens à 2,5.",
+   "why": "Même AC30 Top Boost que la version Tele, ajusté pour le piezo : un point de gain en moins, treble et presence baissés et middle montés pour adoucir l'attaque, plus de volume de canal pour compenser la sortie plus faible, et un compressor léger pour le sustain. Sur B, le lead reste clean-ish pour que les riffs chantent sans grésiller. L'EQ de la guitare reste à plat.",
+   "confidence": "low",
+   "warnings": ["Les guitaristes de la pièce ne sont pas identifiés dans les sources trouvées : le son est bâti selon le style et les musiciens de l'album.", "Le piezo sonnera plus acoustique que les riffs électriques du disque; ça marche bien sur les couplets, moins sur les riffs les plus mordants."],
+   "sources": [
+    { "title": "Wikipedia: Little Love Letters", "url": "https://en.wikipedia.org/wiki/Little_Love_Letters" },
+    { "title": "Hot Press: Little Love Letters", "url": "https://www.hotpress.com/music/little-love-letters-551765" }
+   ]
+  }
+ ]
+}

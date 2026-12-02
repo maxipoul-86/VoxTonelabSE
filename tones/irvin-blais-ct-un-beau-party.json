@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "cee83904-0bf0-49ce-b5d0-a5682e9640e7",
+   "createdAt": "2026-10-20T20:18:00.000Z",
+   "source": "manual",
+   "request": { "song": "C't'un beau party", "artist": "Irvin Blais", "part": "Couplets et refrains (A) / Solo et licks (B)" },
+   "original": {
+    "guitar": "Non documentée (aucune source trouvée pour cette chanson)",
+    "amp": "Non documenté. Country-rock de party : probablement un crunch tweed pour les couplets et un crunch de style AC30 plus poussé pour les refrains et le solo",
+    "effects": "Probablement un delay slapback et une petite reverb (selon le style, non documenté)",
+    "tuning": "Standard (probablement)",
+    "notes": "Aucune source ne documente cette chanson ni l'équipement. Son bâti pour une chanson de party enjouée, comme le titre le laisse deviner."
+   },
+   "pedal": {
+    "name": "PARTY",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 7, "nr": 2.4 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 6.5, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 7.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6.5 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 100, "feedback": 1, "tone": 6, "mix": 2 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "humbucker", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets et les refrains : un Bassman qui craque, en humbucker au micro chevalet pour un rythme plein et rebondissant; le gain est gardé bas pour compenser les humbuckers. Accents sur le contretemps, et laisse sonner les accords ouverts dans les refrains pour faire chanter la salle. Canal B pour le solo, l'intro et les licks entre les phrases de voix : un crunch AC30 Top Boost avec plus de middle, un demi-point plus fort pour que le lead ressorte sans sauter.",
+   "why": "Une chanson de party a besoin d'un rythme qui pousse sans prendre toute la place : un tweed légèrement saturé avec un slapback court fait exactement ça, dans les couplets comme dans les refrains. Le Top Boost de B ajoute du mordant et un peu de volume pour le solo et les licks, et une petite room garde le tout serré dans la sono.",
+   "confidence": "low",
+   "warnings": ["Aucune source sur la guitare de cette chanson : si la trame fait déjà le gros du travail, baisse le volume de la guitare à 7 sur A et garde B pour le solo et les licks."],
+   "sources": [
+    { "title": "Viberate: Irvin Blais", "url": "https://www.viberate.com/artist/irvin-blais" }
+   ]
+  }
+ ]
+}

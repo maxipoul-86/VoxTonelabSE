@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "00529d9e-ba20-4415-9252-c04f013825e4",
+   "createdAt": "2026-10-20T20:06:00.000Z",
+   "source": "manual",
+   "request": { "song": "It's Now or Never", "artist": "Elvis Presley", "part": "Couplets et refrains (A) / Mélodie et fills (B)" },
+   "original": {
+    "guitar": "Scotty Moore et Hank Garland aux guitares (selon MusicBrainz) ; les guitares utilisées sur la chanson ne sont pas documentées",
+    "amp": "Non documenté ; probablement l'EchoSonic de Scotty Moore et un ampli clean de studio",
+    "effects": "Reverb de studio (style de l'époque, non documenté)",
+    "tuning": "Standard",
+    "notes": "Enregistré en avril 1960 (le 3 ou le 4 selon les sources) au RCA Studio B de Nashville, avec Floyd Cramer au piano, Bob Moore à la basse, Boots Randolph au saxophone et les Jordanaires. C'est une adaptation de « O Sole Mio » sur un rythme de beguine léger, où la guitare accompagne en arrière-plan."
+   },
+   "pedal": {
+    "name": "NOWNVR",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3, "vrGain": 5, "treble": 6, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4.5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 5, "presence": 6, "volume": 9, "nr": 2 },
+    "pedal": { "on": false, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "CHAMBER 1", "params": { "time": 3.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "neck", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : l'accompagnement clean des couplets et des refrains, en accords égrenés ou en petit motif de beguine ; joue doucement, la voix doit passer devant, et appuie un peu plus aux refrains qui montent (« It's now or never... »). Canal B : un lead clean, avec un peu plus de gain, de middle et un demi-point de volume. Il n'y a pas de solo de guitare sur le disque : sers-toi de B pour jouer la mélodie de « O Sole Mio » en notes simples dans un break instrumental, pour l'intro et pour les petits fills entre les phrases d'Elvis. Reste sur le micro du manche pour une mélodie chantante, et garde le volume de la guitare à 10.",
+   "why": "C'est une ballade à l'italienne : la guitare est clean et discrète, alors un Fender blackface très propre avec le micro du manche en single coil donne un son doux et clair. Sur B, le même ampli avec un peu plus de gain et de middle fait chanter la mélodie sans perdre le côté clean de 1960. La CHAMBER 1 rappelle la reverb des studios de Nashville en 1960 sans noyer l'accompagnement.",
+   "confidence": "low",
+   "warnings": ["La guitare est très discrète sur le disque (voix, chœurs et piano devant). Ce son est un accompagnement clean pour remplir l'arrangement avec la trame ; si la trame contient déjà la rythmique, joue moins de notes ou baisse le volume avec EXP 1."],
+   "sources": []
+  }
+ ]
+}

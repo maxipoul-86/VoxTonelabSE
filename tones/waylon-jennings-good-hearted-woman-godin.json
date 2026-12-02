@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "425a8b62-32ef-4cad-b9c6-76f50d114d5a",
+   "createdAt": "2026-10-20T20:17:00.000Z",
+   "source": "manual",
+   "request": { "song": "Good Hearted Woman", "artist": "Waylon Jennings", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Waylon Jennings sur sa Telecaster 1954 recouverte de cuir (micro chevalet simple), jouée au médiator avec un jeu rythmique très percussif",
+    "amp": "Non documenté pour cette chanson. Waylon jouait sur des Fender (un Super Reverb à la télé dans les années 60, un Super Six Reverb 1972 lui appartenait)",
+    "effects": "Le phaser est la signature de Waylon dans les années 70 (Maestro PS-1A, MXR Phase 90 et d'autres selon les sources), non documenté précisément pour cette chanson; reverb d'ampli",
+    "tuning": "Standard",
+    "notes": "Écrite par Waylon Jennings et Willie Nelson. Version originale de Waylon en 1972; la plus connue est le duo avec Willie Nelson de 1976 (Wanted! The Outlaws), un enregistrement live retravaillé en studio."
+   },
+   "pedal": {
+    "name": "GOODHW G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4.5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "pedal": { "on": true, "type": "BLK/ORG PHASE", "params": { "speed": 0.6, "depth": 5, "resonance": 2, "manual": 5, "type": 1, "order": 0 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3, "manual": 5, "mode": 1 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 2", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets : rythmique au médiator sur les cordes graves. Le piezo a une attaque sèche : gratte un peu moins fort qu'avec la Tele. Canal B pour les fills et le solo, avec plus de middle et de volume. Le phaser (PEDAL) reste lent; écrase PEDAL pour l'enlever si tu veux un son plus droit.",
+   "why": "Même Fender clean et même phaser que la version Tele, ajustés pour le piezo : moins de gain, treble et presence baissés et middle montés pour adoucir le côté nasillard, et plus de volume de canal pour compenser la sortie plus faible. L'EQ de la guitare reste à plat.",
+   "confidence": "low",
+   "warnings": ["Le phaser n'est pas documenté précisément sur cette chanson : c'est le son typique de Waylon dans les années 70. La case PEDAL sert au phaser, donc pas de compressor.", "Un piezo ne donne pas le twang d'une Telecaster au micro chevalet : attends-toi à un son plus acoustique."],
+   "sources": [
+    { "title": "Equipboard: Waylon Jennings' Gear", "url": "https://equipboard.com/pros/waylon-jennings" },
+    { "title": "Premier Guitar: Fender Waylon Jennings Phaser", "url": "https://www.premierguitar.com/gear/reviews/fender-waylon-jennings-phaser" }
+   ]
+  }
+ ]
+}

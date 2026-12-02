@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "050217cc-b69e-4642-b29b-1ba9f7d27e25",
+   "createdAt": "2026-10-20T20:20:00.000Z",
+   "source": "manual",
+   "request": { "song": "C'est dur d'être humble", "artist": "Billy Hunter", "part": "Couplets et refrains (A) / Fills et lead (B)" },
+   "original": {
+    "guitar": "Non documenté pour la version de Billy Hunter. L'original de Mac Davis est probablement porté par une guitare acoustique et un band country",
+    "amp": "Non documenté",
+    "effects": "Non documenté (probablement de la reverb seulement)",
+    "tuning": "Standard",
+    "notes": "Version française de « It's Hard to Be Humble » de Mac Davis (1980), une chanson country humoristique. Aucune source trouvée ne documente cette version ni l'interprète Billy Hunter."
+   },
+   "pedal": {
+    "name": "HUMBLE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 5, "presence": 6, "volume": 9.5, "nr": 2 },
+    "pedal": { "on": false, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : la rythmique country des couplets et des refrains, en boom-chick (la basse en alternance, puis l'accord) avec un palm mute léger ; gratte plus plein dans les refrains. Canal B : le lead, un clean country plus fort avec plus de middle. Pas de solo de guitare documenté : sers-toi de B pour un petit riff d'intro, les fills entre les phrases de la voix et la pause instrumentale (si elle est au fiddle ou au piano, rejoue-la à la guitare), en hybrid picking avec des bends sur la corde de si. Garde ça simple et rebondissant : c'est une chanson drôle, la voix et les paroles passent en premier. Écrase DELAY pour un slapback si tu fais des fills.",
+   "why": "Une chanson country humoristique à la Mac Davis repose sur une rythmique claire et entraînante. Le BLACK 2x12 avec la Tele en simple bobinage au chevalet donne le twang country. Le canal B garde le même ampli avec plus de gain, de middle et de volume : un lead country clean qui claque et ressort du mix sans saturer, dans l'esprit du chicken pickin'.",
+   "confidence": "low",
+   "warnings": ["L'original est probablement surtout acoustique : la Tele joue ici une rythmique électrique claire à la place. La version Godin est plus proche.", "L'interprète (Billy Hunter) n'a pas pu être vérifié dans les sources."],
+   "sources": []
+  }
+ ]
+}

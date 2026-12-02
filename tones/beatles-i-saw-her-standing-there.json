@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "bce7db9e-fa9f-4e8e-8381-fe12caad870e",
+   "createdAt": "2026-10-20T20:22:00.000Z",
+   "source": "manual",
+   "request": { "song": "I Saw Her Standing There", "artist": "The Beatles", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "George Harrison, Gretsch Duo Jet de 1957 (le solo) ; John Lennon, Rickenbacker 325 (une Gibson J-160E selon certains fans)",
+    "amp": "Vox AC30 pour Harrison et Vox AC15 pour Lennon (selon Guitar World, pour les sessions de Please Please Me)",
+    "effects": "Aucun",
+    "tuning": "Standard",
+    "notes": "Enregistré le 11 février 1963 aux studios EMI (Abbey Road), la chanson qui ouvre Please Please Me, avec le décompte de Paul au début. Le solo est joué par George Harrison."
+   },
+   "pedal": {
+    "name": "SAWHER",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC15TB", "cabinet": "VOX AC15", "gain": 5.5, "vrGain": 6, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 7, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": false, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : la rythmique rock 'n' roll des couplets, accords francs avec un léger palm mute. Canal B : le solo de George, avec plus de gain, de middle et un petit boost de volume pour qu'il passe devant. Le solo est court et bien attaqué : joue près du chevalet pour plus de mordant, puis reviens sur A.",
+   "why": "Même recette Vox que les sessions de Please Please Me : un AC15 qui craque pour la rythmique de Lennon et un AC30 plus gras pour le solo de Harrison sur sa Gretsch. Les micros splittés au chevalet donnent l'attaque claire des guitares à micros simples de l'époque. Pas d'effets : la prise est presque live.",
+   "confidence": "medium",
+   "warnings": [],
+   "sources": [
+    { "title": "Wikipedia: I Saw Her Standing There", "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There" },
+    { "title": "Guitar World: How the Beatles crafted the guitar and bass tones that forever changed the sound of rock music", "url": "https://www.guitarworld.com/features/the-beatles-guitar-bass-tones-legacy" }
+   ]
+  }
+ ]
+}

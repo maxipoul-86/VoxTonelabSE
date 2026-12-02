@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "c74aaeb2-0d43-4806-81ec-867e43c77ba8",
+   "createdAt": "2026-10-20T20:08:00.000Z",
+   "source": "manual",
+   "request": { "song": "It's Now or Never", "artist": "Elvis Presley", "part": "Couplets et refrains (A) / Mélodie et fills (B)" },
+   "original": {
+    "guitar": "Scotty Moore et Hank Garland aux guitares (selon MusicBrainz) ; les guitares utilisées sur la chanson ne sont pas documentées",
+    "amp": "Non documenté ; probablement l'EchoSonic de Scotty Moore et un ampli clean de studio",
+    "effects": "Reverb de studio (style de l'époque, non documenté)",
+    "tuning": "Standard",
+    "notes": "Enregistré en avril 1960 (le 3 ou le 4 selon les sources) au RCA Studio B de Nashville, avec Floyd Cramer au piano, Bob Moore à la basse, Boots Randolph au saxophone et les Jordanaires. C'est une adaptation de « O Sole Mio » sur un rythme de beguine léger, où la guitare accompagne en arrière-plan."
+   },
+   "pedal": {
+    "name": "NOWNVR G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4, "vrGain": 5, "treble": 4.5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9.5, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "CHAMBER 1", "params": { "time": 3.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A : l'accompagnement clean des couplets et des refrains, en accords égrenés ou en petit motif de beguine. Le piezo convient bien à cette ballade : joue doucement, au bout des doigts si tu veux, et laisse la voix devant. Canal B : un lead clean un peu plus fort pour la mélodie de « O Sole Mio » en notes simples (intro ou break instrumental) et les petits fills entre les phrases du chant. Le compressor léger donne du sustain aux notes ; si ça larsen, descends COMP Sens à 2,5.",
+   "why": "Même Fender blackface très clean que la version Tele, ajusté pour le piezo : treble et presence baissés et middle montés pour adoucir le côté nasillard, un compressor léger pour le sustain et plus de volume de canal pour compenser la sortie plus faible. Sur B, un peu plus de gain et de volume pour que la mélodie passe devant. Le côté acoustique du piezo va bien avec cette ballade.",
+   "confidence": "low",
+   "warnings": ["La guitare est très discrète sur le disque (voix, chœurs et piano devant). Ce son est un accompagnement clean pour remplir l'arrangement avec la trame ; si la trame contient déjà la rythmique, joue moins de notes ou baisse le volume avec EXP 1."],
+   "sources": []
+  }
+ ]
+}

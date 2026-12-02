@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "edceb878-7555-4300-9229-85819cc2e025",
+   "createdAt": "2026-10-20T20:25:00.000Z",
+   "source": "manual",
+   "request": { "song": "À toi que je pense", "artist": "Les Sultans", "part": "Couplets et refrains (A) / Solo et fills (B)" },
+   "original": {
+    "guitar": "Claude Reid et Denis Forcier aux guitares; modèles non documentés",
+    "amp": "Non documenté. Groupe yé-yé québécois influencé par la British Invasion : probablement un ampli à lampes clean à légèrement saturé",
+    "effects": "Probablement la reverb de l'ampli (non documenté)",
+    "tuning": "Standard",
+    "notes": "Un succès de 1967 des Sultans, groupe de Saint-Hyacinthe (1964-1968) mené par le chanteur Bruce Huard."
+   },
+   "pedal": {
+    "name": "ATOI",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 4, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 5, "presence": 6, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TREBLE BOOST", "params": { "drive": 4, "level": 6, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 2", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets et les refrains : un clean AC30 chaud en simple bobinage, position du milieu, accords en arpèges ou grattés légers à la manière des groupes de 1965-67; dans les refrains, gratte un peu plus fort pour que ça pousse. Canal B pour le solo et les petits fills entre les phrases : l'AC30 Top Boost juste au bord de la saturation, avec plus de middle et un peu plus fort; passe au micro chevalet pour le solo. Un peu de spring reverb et pas plus : c'est le son des groupes yé-yé.",
+   "why": "Les groupes yé-yé québécois copiaient la British Invasion : des amplis à lampes de style Vox, clean ou à peine saturés, avec la reverb de l'ampli. Un AC30 clean donne la chaleur des couplets et des refrains, et le Top Boost à peine saturé donne le mordant du solo sans perdre le son clean de l'époque. Le simple bobinage se rapproche des guitares de l'époque.",
+   "confidence": "low",
+   "warnings": ["L'enregistrement n'est pas documenté : ce son suit le style des groupes yé-yé du milieu des années 60. Si la piste a peu de guitare, reste sur A et joue léger."],
+   "sources": [
+    { "title": "Wikipedia: Les Sultans", "url": "https://en.wikipedia.org/wiki/Les_Sultans" }
+   ]
+  }
+ ]
+}

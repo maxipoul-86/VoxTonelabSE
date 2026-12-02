@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "467f6f5a-f54d-4add-a279-06fe218187cf",
+   "createdAt": "2026-10-20T20:15:00.000Z",
+   "source": "manual",
+   "request": { "song": "Le jour de ton retour", "artist": "Lévis Bouliane", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté",
+    "amp": "Non documenté",
+    "effects": "Non documenté. Probablement un slapback court et de la reverb à ressort, le son country-western classique",
+    "tuning": "Standard",
+    "notes": "Chanson de Lévis Bouliane, chanteur country québécois actif dès les années 50 (il enregistre Quand le soleil dit bonjour aux montagnes en 1955). Elle est répertoriée sous le titre J'attends le jour de ton retour. Année et arrangement non trouvés."
+   },
+   "pedal": {
+    "name": "RETOUR G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour le rythme des couplets : basse alternée et accord (le boom-chick), attaque un peu plus doucement qu'avec la Tele parce que le piezo claque. Canal B pour les fills et le solo : glissés et double cordes autour de la mélodie. Descends COMP Sens à 2,5 si ça larsen.",
+   "why": "Le rythme boom-chick du country-western sonne bien au piezo, avec l'AC30 clean qui garde l'attaque nette et le tweed qui épaissit les fills. Même recette que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés et middle montés pour adoucir le côté nasillard, un compressor léger pour le sustain et plus de volume de canal pour compenser la sortie plus faible. L'EQ de la guitare reste à plat; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Un piezo ne rend pas le grain d'un micro magnétique : les fills et le solo du canal B sonneront plus brillants et plus acoustiques, avec moins de sustain. Si le compressor fait larsen, descends COMP Sens à 2,5."],
+   "sources": [
+    { "title": "Letras : Lévis Bouliane", "url": "https://www.letras.com.br/levis-bouliane" }
+   ]
+  }
+ ]
+}

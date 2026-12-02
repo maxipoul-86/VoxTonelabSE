@@ -9,8 +9,10 @@ import { applyRecipe, defaultSetup, newId, readRecipe, recipeGuitarId, type Tone
 import { activeGuitar } from '../ai/guitar';
 import { programLabel } from '../tonelab/spec';
 import { backups, library, loadSettings, saveSettings, type AppSettings } from '../store/storage';
-import { learnedEdits, refineTone, type EngineResult } from '../ai/engine';
-import { findTone, parseTrack, type Track } from '../gig/match';
+import { generateTone, learnedEdits, refineTone, type EngineResult } from '../ai/engine';
+import { findTone, linkKey, parseTrack, songName, type Track } from '../gig/match';
+import { decodePlaylist, missingTones, parseM3u, playlistRows, playlistTracks } from '../gig/playlist';
+import { isPreset, noMatchTone, presetKey, presetsFor } from '../tonelab/presets';
 import { connectBridge, type BridgeHandle, type NowPlaying } from '../gig/bridge';
 
 export type ConnStatus = 'disconnected' | 'connecting' | 'connected' | 'error';
@@ -31,6 +33,18 @@ export interface AppState {
   library: ToneRecipe[];
   toast?: { text: string; kind: 'info' | 'error' | 'ok'; at: number };
   gig: GigState;
+  /** Making the playlist's missing tones with the AI (Gig screen). */
+  playlistJob?: PlaylistJob;
+}
+
+export interface PlaylistJob {
+  running: boolean;
+  done: number;
+  total: number;
+  /** "Song · guitar" being made now. */
+  current?: string;
+  /** Songs that could not be made, with the reason. */
+  failed: string[];
 }
 
 /** Following the player (Winamp or Spotify): bridge status, what's playing and which tone it got. */
@@ -42,6 +56,8 @@ export interface GigState {
   /** Why the tone may be the wrong one (matched by title only, not approved); see findTone. */
   toneDoubt?: string;
   otherGuitarToneId?: string;
+  /** The preset loaded because the track has no tone (see noMatchTone). */
+  fallbackId?: string;
   /** Time from the bridge seeing the track change to the pedal's ACK. */
   lastSwitchMs?: number;
 }
@@ -149,26 +165,93 @@ class Store {
   /** Find the track's tone for the guitar being played and load it into the edit buffer. */
   private async applyTrack(track: Track, changedAt?: number) {
     const { recipe, doubt, otherGuitar } = findTone(track, this.state.library, this.guitar.id, this.state.settings.trackLinks);
-    this.setGig({ track, toneId: recipe?.id, toneDoubt: doubt, otherGuitarToneId: otherGuitar?.id, lastSwitchMs: undefined });
-    if (!recipe || this.state.recipe?.id === recipe.id) return;
-    const sent = await this.loadRecipe(recipe);
+    // No tone for this track: a known sound (the clean preset by default) instead of whatever the last song left.
+    const fallback = recipe ? undefined : noMatchTone(this.guitar, this.state.settings.noMatchTone, this.state.settings.presetEdits);
+    this.setGig({ track, toneId: recipe?.id, toneDoubt: doubt, otherGuitarToneId: otherGuitar?.id, fallbackId: fallback?.id, lastSwitchMs: undefined });
+    const tone = recipe ?? fallback;
+    if (!tone || this.state.recipe?.id === tone.id) return;
+    const sent = await this.loadRecipe(tone);
     if (sent && changedAt) this.setGig({ lastSwitchMs: Date.now() - changedAt });
   }
 
-  /** Always use this tone for this track (null = back to automatic). */
+  /** Always use this tone for this track with the guitar being played (null = back to automatic). */
   linkTrack(key: string, recipeId: string | null) {
     const trackLinks = { ...this.state.settings.trackLinks };
-    if (recipeId) trackLinks[key] = recipeId;
-    else delete trackLinks[key];
+    // A link from before links were per guitar moves to the guitar its tone is for.
+    const legacy = trackLinks[key];
+    if (legacy) {
+      delete trackLinks[key];
+      const r = this.state.library.find((x) => x.id === legacy);
+      if (r) trackLinks[linkKey(recipeGuitarId(r), key)] = legacy;
+    }
+    const k = linkKey(this.guitar.id, key);
+    if (recipeId) trackLinks[k] = recipeId;
+    else delete trackLinks[k];
     this.updateSettings({ trackLinks });
     const track = this.state.gig.track;
     if (track?.key === key) void this.applyTrack(track);
   }
 
   /** Past edits made with the guitar being played now (habits differ per guitar). */
-  learned() {
-    const id = this.guitar.id;
-    return learnedEdits(this.state.library.filter((r) => recipeGuitarId(r) === id));
+  learned(guitarId = this.guitar.id) {
+    return learnedEdits(this.state.library.filter((r) => recipeGuitarId(r) === guitarId));
+  }
+
+  // ----- playlist: which songs have a tone, and making the missing ones -----
+
+  /** Open a .m3u / .m3u8; it is remembered until closed. */
+  openPlaylist(name: string, bytes: ArrayBuffer) {
+    const entries = parseM3u(decodePlaylist(bytes));
+    if (!entries.length) return this.toast(`No songs found in ${name}.`, 'error');
+    this.updateSettings({ playlist: { name: name.replace(/.m3u8?$/i, ''), entries } });
+    this.set({ playlistJob: undefined });
+  }
+
+  closePlaylist() {
+    this.stopTones = true;
+    this.updateSettings({ playlist: undefined });
+    this.set({ playlistJob: undefined });
+  }
+
+  private stopTones = false;
+
+  /**
+   * Make a tone with the AI for every playlist song that has none, for every guitar, one after the other. Each one is saved
+   * to the Library as soon as it is made, so stopping (or an error) keeps what is done and running it again picks up the rest.
+   */
+  async makeMissingTones() {
+    const { playlist, guitars, ai, trackLinks } = this.state.settings;
+    if (!playlist || this.state.playlistJob?.running) return;
+    if (!ai.apiKey) return this.toast('Add an API key in Settings to make tones.', 'error');
+    const ids = guitars.map((g) => g.id);
+    const todo = missingTones(playlistRows(playlistTracks(playlist.entries), this.state.library, ids, trackLinks), ids);
+    const job: PlaylistJob = { running: true, done: 0, total: todo.length, failed: [] };
+    this.stopTones = false;
+    let failedInARow = 0;
+    for (const { track, guitarId } of todo) {
+      if (this.stopTones) break;
+      const guitar = guitars.find((g) => g.id === guitarId)!;
+      const song = songName(track);
+      this.set({ playlistJob: { ...job, current: `${song} · ${guitar.name}` } });
+      try {
+        const { recipe } = await generateTone({ song, artist: track.artist }, { ai: this.state.settings.ai, guitar, rig: this.state.settings.rig, learned: this.learned(guitarId) });
+        await library.put(recipe);
+        await this.refreshLibrary();
+        job.done++;
+        failedInARow = 0;
+      } catch (e) {
+        job.failed.push(`${song} (${guitar.name}): ${(e as Error).message}`);
+        // Twice in a row is the key, the credit or the connection, not the song: stop rather than fail every song.
+        if (++failedInARow >= 2) break;
+      }
+    }
+    job.running = false;
+    if (this.state.settings.playlist === playlist) this.set({ playlistJob: { ...job } });
+    this.toast(`Made ${job.done} of ${job.total} tones${job.failed.length ? `, ${job.failed.length} failed` : ''}`, job.failed.length ? 'error' : 'ok');
+  }
+
+  stopMakingTones() {
+    this.stopTones = true;
   }
 
   // ----- MIDI -----
@@ -366,6 +449,7 @@ class Store {
     if (this.client) await this.readEditBuffer();
     const pedal = readRecipe(this.state.program);
     const parent = this.state.recipe;
+    if (parent && isPreset(parent.id)) return this.savePresetVersion(parent, pedal);
     const recipe: ToneRecipe = {
       id: newId(),
       createdAt: new Date().toISOString(),
@@ -388,6 +472,24 @@ class Store {
     await this.saveRecipe(recipe);
     this.set({ recipe, baseline: this.state.program });
     this.toast('Saved your version to the library', 'ok');
+  }
+
+  /** A quick preset edited on the panel replaces that preset for the guitar being played (it stays out of the Library). */
+  private savePresetVersion(preset: ToneRecipe, pedal: ToneRecipe['pedal']) {
+    const g = this.guitar;
+    const recipe: ToneRecipe = { ...preset, createdAt: new Date().toISOString(), source: 'edited', pedal, guitarId: g.id, guitarName: g.name };
+    this.updateSettings({ presetEdits: { ...this.state.settings.presetEdits, [presetKey(g.id, preset.id)]: recipe } });
+    this.set({ recipe, baseline: this.state.program });
+    this.toast(`Saved your version of the ${pedal.name} preset`, 'ok');
+  }
+
+  /** Back to the preset as it ships with the app, for the guitar being played, and load it. */
+  restorePreset(id: string) {
+    const presetEdits = { ...this.state.settings.presetEdits };
+    delete presetEdits[presetKey(this.guitar.id, id)];
+    this.updateSettings({ presetEdits });
+    const original = presetsFor(this.guitar).find((r) => r.id === id);
+    if (original) void this.loadRecipe(original);
   }
 
   async backupAll(download: (name: string, text: string) => void) {

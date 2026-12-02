@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "5afa3c90-ad3d-468e-93ff-5e03598bbe1b",
+   "createdAt": "2026-10-20T20:18:00.000Z",
+   "source": "manual",
+   "request": { "song": "Trois p'tits coups", "artist": "Johnny Farago", "part": "Couplets et refrains (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté (aucune source trouvée pour l'enregistrement)",
+    "amp": "Non documenté. Pop-rock de party : probablement une électrique clean à légèrement crunchée",
+    "effects": "Probablement de la reverb (non documenté)",
+    "tuning": "Standard",
+    "notes": "Johnny Farago (1944-1997), chanteur de Québec, reprenait le répertoire de ses idoles et mêlait rock et country. Le titre rappelle « Knock Three Times » (Tony Orlando & Dawn, 1970), mais aucune source trouvée ne confirme que c'en est une version française."
+   },
+   "pedal": {
+    "name": "3COUPS G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 3.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A : la rythmique sautillante des couplets et des refrains, accords courts sur le contretemps. Le piezo est percussif : étouffe légèrement avec la paume. Canal B : le lead, un peu plus de grain, de middle et de volume pour les fills rock'n'roll entre les lignes de voix et le break instrumental. Écrase DELAY pour un slapback de 120 ms sur les fills. Si ça larsen avec le compressor, baisse COMP Sens à 2,5.",
+   "why": "Même recette tweed que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter que le crunch devienne criard, treble et presence baissés et middle montés, un compressor léger pour le sustain des fills et plus de volume de canal pour compenser la sortie plus faible. L'égalisation de la guitare reste à plat ; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Aucune source ne documente l'arrangement : son bâti selon le style.", "Un piezo ne donne pas le crunch d'un micro magnétique : le lead du canal B sonnera plus brillant et plus léger que sur la Tele."],
+   "sources": [
+    { "title": "Letras : Johnny Farago, Trois p'tits coups", "url": "https://www.letras.com.br/farago-johnny/trois-ptits-coups" },
+    { "title": "Ville de Québec : Ici vécut Johnny Farago", "url": "https://www.ville.quebec.qc.ca/citoyens/patrimoine/personnalites/plaques-ici-vecut/epigraphes_fiche_farago.aspx" }
+   ]
+  }
+ ]
+}

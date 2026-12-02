@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "f56c35f2-f435-4014-ba13-ef3a68b1d4f9",
+   "createdAt": "2026-10-20T20:24:00.000Z",
+   "source": "manual",
+   "request": { "song": "Livin' on Love", "artist": "Alan Jackson", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Brent Mason, le seul crédité à la guitare électrique sur l'album Who I Am; Keith Stegall et Bruce Watkins à l'acoustique, Paul Franklin et John Hughey au steel",
+    "amp": "Non documenté. Son de session de Nashville du milieu des années 90 : Tele clean, compressée et claquante",
+    "effects": "Compression, reverb de studio, delay court (style de l'époque, non documenté)",
+    "tuning": "Standard",
+    "notes": "Tirée de Who I Am (1994), écrite par Alan Jackson seul, réalisée par Keith Stegall et enregistrée le 10 janvier 1994. Une chanson mid-tempo douce où le steel et l'acoustique prennent beaucoup de place."
+   },
+   "pedal": {
+    "name": "LIVIN",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3, "manual": 5, "mode": 1 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 130, "feedback": 1, "tone": 6, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets : accords clean et arpèges légers sur les deux micros, en laissant la place au steel et à l'acoustique de la piste. Canal B pour le solo à la Brent Mason : passe au micro chevalet, hybrid picking, double stops et bends à la pedal steel. Le compressor garde les notes égales comme sur le disque.",
+   "why": "Le son de Brent Mason dans les années 90 est une Telecaster clean, compressée et claquante : un Fender blackface clean avec un compressor léger s'en rapproche. Les deux micros en simple bobinage donnent un rythme rond et clair; le canal B ajoute un peu de grain et de middle pour le solo.",
+   "confidence": "low",
+   "warnings": [],
+   "sources": [
+    { "title": "Wikipedia: Who I Am (Alan Jackson album)", "url": "https://en.wikipedia.org/wiki/Who_I_Am_(Alan_Jackson_album)" },
+    { "title": "Wikipedia: Livin' on Love", "url": "https://en.wikipedia.org/wiki/Livin%27_on_Love" }
+   ]
+  }
+ ]
+}

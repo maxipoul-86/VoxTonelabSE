@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "41050850-51f7-4735-a4b1-d19294518bbd",
+   "createdAt": "2026-10-20T20:44:00Z",
+   "source": "manual",
+   "request": { "song": "Reel Cadonelia", "artist": "Traditionnel", "part": "Accompagnement (A) / Mélodie du violon (B)" },
+   "original": {
+    "guitar": "Guitare acoustique d'accompagnement (la version du fichier n'est pas identifiée)",
+    "amp": "Instrument acoustique",
+    "effects": "Aucun (musique traditionnelle acoustique)",
+    "tuning": "Standard",
+    "notes": "Aucun air nommé « Cadonelia » n'a été trouvé. C'est probablement « Le Calédonia » (Caledonia, mêmes lettres dans un autre ordre) : un reel canadien-français en ré majeur (D), 4e partie d'un quadrille populaire en Gaspésie, enregistré entre autres par Théodore Duguay, Gérard Lajoie et Jean-Marie Verret. Non confirmé. L'accordéon et le violon jouent la mélodie et la guitare fait le rythme d'accompagnement."
+   },
+   "pedal": {
+    "name": "CADONE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 3, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5, "vrGain": 5.5, "treble": 6, "middle": 7, "bass": 4.5, "presence": 6, "volume": 9.5, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Si c'est bien « Le Calédonia », c'est un reel en D. Canal A pour l'accompagnement : basse alternée sur les temps forts, grattage sec sur le contretemps, collé sur la podorythmie. Canal B pour le lead : joue la mélodie du violon à la guitare sur un tour ou deux, ou à l'unisson avec l'accordéon dans les derniers tours. En notes simples, aller-retour au médiator. L'AC30TB du canal B casse à peine, avec plus de middle et de volume pour passer à travers. Le compressor (PEDAL) reste allumé sur les deux canaux; pas de delay pour que le rythme reste serré.",
+   "why": "La guitare de ces reels est acoustique : un ampli très clair, un compressor léger et une reverb de pièce courte rapprochent ta Tele d'une acoustique grattée. Ici, un AC30 propre, un peu plus rond que le Twin, donne un grattage chaleureux de quadrille; les micros splittés en single coil gardent l'attaque claire. Pour la mélodie, un lead clean à crunch léger va mieux qu'un son saturé en trad : l'AC30TB du canal B, de la même famille que le canal A, ajoute du mordant, du middle et du volume pour que chaque note ressorte à côté de l'accordéon; le treble est un peu baissé pour que le Top Boost ne pique pas.",
+   "confidence": "low",
+   "warnings": ["Air non identifié avec certitude : « Cadonelia » ressemble à « Calédonia », mais rien ne le confirme. Vérifie la tonalité à l'oreille avant le show.", "Pièce instrumentale menée par l'accordéon et le violon : sur le disque, la guitare ne fait que l'accompagnement, et le lead du canal B reprend la mélodie du violon à la guitare. La pédale donne un grattage d'électrique clean, pas un vrai son d'acoustique : la Godin (piezo) s'en approche plus naturellement."],
+   "sources": [
+    { "title": "The Traditional Tune Archive: Annotation:Calédonia (Le)", "url": "https://ttadev.org/wiki/Talk:Calédonia_(Le)" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "5a77a996-2231-44ec-adf8-f7052f204bf3",
+   "createdAt": "2026-10-20T20:17:00.000Z",
+   "source": "manual",
+   "request": { "song": "Tape des mains", "artist": "Lucie Marotte", "part": "Couplets et refrains (A) / Riffs et break (B)" },
+   "original": {
+    "guitar": "Version de Lucie Marotte (suivie par le karaoké) : guitariste et guitare non documentés. Original des Beau-Marks (Montréal, 1960) : Ray Hutchinson à la guitare solo et Mike Robitaille à la rythmique; guitares non documentées",
+    "amp": "Non documenté",
+    "effects": "Non documentés; écho slapback et reverb typiques du rock 'n' roll de 1960 (style, non documenté)",
+    "tuning": "Standard",
+    "notes": "« Tape des mains » est la version française de « Clap Your Hands » des Beau-Marks (1960), un rock 'n' roll mené par le piano de Joey Frechette. Les Beau-Marks ont aussi enregistré une version française, « Frappe tes mains », avec plus de riffs de guitare. La version suivie ici est la reprise de Lucie Marotte, chanteuse québécoise de répertoire country et de danse; son arrangement n'est pas documenté."
+   },
+   "pedal": {
+    "name": "TAPE G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 4, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 5.5, "vrGain": 6, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets et les refrains : accords courts sur le contretemps, à la manière du piano du disque, avec un palm mute léger; lâche le palm mute dans les refrains. Canal B pour les petits riffs entre les phrases et pour le break instrumental, si la bande en a un : un peu plus de gain et un peu plus fort. Le piezo a une attaque sèche : attaque un peu plus doucement qu'avec la Tele. Le slapback de 110 ms donne le son rock 'n' roll de 1960; si ça larsen, descends COMP Sens à 2,5.",
+   "why": "Même recette Bassman et slapback que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés et middle montés pour adoucir le côté nasillard, un compressor léger pour le sustain et plus de volume de canal. L'EQ de la guitare reste à plat; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["L'arrangement de la reprise de Lucie Marotte et l'équipement des Beau-Marks ne sont pas documentés : son bâti selon le style.", "Un piezo ne reproduit pas tout à fait le crunch d'un micro magnétique : les riffs de B sonneront plus brillants et plus acoustiques."],
+   "sources": [
+    { "title": "Canadian Songwriters Hall of Fame: Clap Your Hands", "url": "https://www.cshf.ca/song/clap-your-hands" },
+    { "title": "Wikipedia: The Beau-Marks", "url": "https://en.wikipedia.org/wiki/The_Beau-Marks" },
+    { "title": "Karaoké CDG Québec : Lucie Marotte", "url": "https://www.karaokecdgquebec.com/fr/component/mymuse/product/20379-cd-g/cd-g-francais/lucie-marotte/64340-lucie-marotte" }
+   ]
+  }
+ ]
+}

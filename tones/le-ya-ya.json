@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "9bd43d44-80a9-469f-84fe-366939693306",
+   "createdAt": "2026-10-20T20:30:00.000Z",
+   "source": "manual",
+   "request": { "song": "Le Ya-Ya", "artist": "Joël Denis", "part": "Couplets et refrains (A) / Solo et licks (B)" },
+   "original": {
+    "guitar": "Non documenté",
+    "amp": "Non documenté. Yé-yé québécois du milieu des années 60 : probablement un ampli à lampes clean à légèrement saturé",
+    "effects": "Probablement la reverb de l'ampli (non documenté)",
+    "tuning": "Standard",
+    "notes": "Version québécoise de Ya Ya (Lee Dorsey, 1961), adaptée en français et chantée par Joël Denis vers 1964-1965; Mitsou l'a réenregistrée en 1994. En France, c'était le Ya Ya Twist de Petula Clark. La piste du playlist est en la."
+   },
+   "pedal": {
+    "name": "YAYA",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 7.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 6, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "La piste est en la. Canal A pour les couplets et les refrains : un tweed qui commence à graisser, en simple bobinage au chevalet; joue le groove rhythm and blues en accords courts sur le contretemps, ou le shuffle sur deux cordes graves. Canal B pour le solo et les petits licks entre les phrases (s'il y a un break de sax ou de piano sur la piste, joue-le à la guitare) : l'AC30 Top Boost, plus de mordant, de middle et de volume, mais encore clean-ish comme un lead yé-yé. Si tu veux le slapback rock 'n' roll, allume DELAY (110 ms).",
+   "why": "Ya Ya est un rhythm and blues de La Nouvelle-Orléans, et les versions yé-yé l'ont joué comme un rock léger et dansant. Un petit tweed qui commence à saturer donne le rythme rebondissant des couplets et des refrains, et un AC30 Top Boost un peu plus poussé, sans trop saturer, sert aux licks et au solo. Juste un peu de spring reverb, comme sur les disques de l'époque.",
+   "confidence": "low",
+   "warnings": ["L'original de Lee Dorsey repose surtout sur le piano, la section rythmique et les cuivres; la guitare de la version de Joël Denis n'est pas documentée. Ce son est une rythmique de style yé-yé.", "La piste peut aussi suivre la version de Mitsou (1994), plus dance : dans ce cas, reste sur A et joue des accords courts."],
+   "sources": [
+    { "title": "Wikipedia: Ya Ya (Lee Dorsey song)", "url": "https://en.wikipedia.org/wiki/Ya_Ya_(Lee_Dorsey_song)" },
+    { "title": "Musée McCord Stewart : liste des chansons", "url": "https://www.musee-mccord-stewart.ca/app/uploads/2015/07/musique_liste_chansons_fr_en.pdf" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "0dfe68f9-ebef-43c7-9d7e-3caaabc5641b",
+   "createdAt": "2026-10-20T20:12:00.000Z",
+   "source": "manual",
+   "request": { "song": "Que la lune est belle ce soir", "artist": "Julie Daraîche", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté. Country québécois de la fin des années 70 : probablement guitare acoustique, guitare électrique et steel guitar",
+    "amp": "Non documenté",
+    "effects": "Non documenté. Probablement de la reverb",
+    "tuning": "Standard",
+    "notes": "Tirée de l'album Un verre sur la table et Que la lune est belle ce soir, sacré album country de l'année au premier gala de l'ADISQ en 1979. Julie Daraîche, la reine du country québécois, l'a réenregistrée plus tard pour 30 ans de succès volume 2. Le fichier de la playlist est une trame karaoké."
+   },
+   "pedal": {
+    "name": "LUNEBL",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3, "vrGain": 5, "treble": 6, "middle": 5.5, "bass": 5, "presence": 6, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5.5, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "SPRING 2", "params": { "time": 4, "mix": 2.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "neck", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour l'accompagnement : micro manche en simple bobinage, arpèges doux ou grattage léger. Canal B pour les fills et le solo : imite la steel guitar avec des bends sur la corde de si et des swells, en attaquant la note avec la pédale d'expression au minimum puis en montant le volume doucement.",
+   "why": "Une ballade country langoureuse demande un clean doux et rond : un Fender blackface au micro manche en simple bobinage. Le tweed du canal B ajoute du middle et un peu de grain pour que les fills chantent par-dessus la trame. Une spring reverb un peu plus présente donne l'ambiance de soirée de la chanson.",
+   "confidence": "low",
+   "warnings": ["Les parties de steel guitar ne peuvent pas être reproduites telles quelles : imite-les avec des bends et des swells de volume à la pédale d'expression."],
+   "sources": [
+    { "title": "Wikipedia: Julie Daraîche", "url": "https://en.wikipedia.org/wiki/Julie_Dara%C3%AEche" },
+    { "title": "Noovo Moi : Julie Daraîche, grande dame du country, est décédée", "url": "https://www.noovomoi.ca/en-vedette/julie-daraiche-grande-dame-country-decedee.html" }
+   ]
+  }
+ ]
+}

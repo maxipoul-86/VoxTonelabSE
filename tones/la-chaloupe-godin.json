@@ -1,0 +1,45 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "5b8de0aa-53c5-4489-a8ee-2f5d58219e58",
+   "createdAt": "2026-10-20T20:52:00.000Z",
+   "source": "manual",
+   "request": { "song": "La chaloupe", "artist": "Lendemain de veille", "part": "Couplets et refrains (A) / Fills et mélodies (B)" },
+   "original": {
+    "guitar": "Non documentée pour cette chanson. Dans le groupe, Marc-André Rioux chante et joue de la guitare acoustique; sur l'album On s'en vient ! (2024), la guitare électrique est d'Alexandre Caron, avec Sylvain Pouliot à la pedal steel et Stéphane Déraspe au banjo",
+    "amp": "Non documenté. Néo-trad country (« rock agricole ») : probablement une électrique claire et twangy, un peu poussée pour les fills, par-dessus l'acoustique grattée",
+    "effects": "Non documentés. Probablement un slapback court et une petite reverb, selon le style",
+    "tuning": "Standard (probablement)",
+    "notes": "Lendemain de veille est un groupe de Beauharnois / St-Louis-de-Gonzague (formé en 2008) qui mêle country francophone, folklore et néo-trad : violon, banjo, mandoline, lap steel et accordéon autour des guitares. « La chaloupe » n'apparaît pas dans les listes de pistes trouvées pour 1000 bouteilles (2017), Le party est pogné (2021), On s'en vient ! (2024) ni Le pied cassé (2025) : probablement un single. Une chanson de party sur la bière, selon le compte TikTok du groupe."
+   },
+   "pedal": {
+    "name": "CHALOU G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BOUTIQUE CL", "cabinet": "BLACK 2x12", "gain": 3, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 4, "vrGain": 5.5, "treble": 5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9.5, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets et les refrains : le piezo dans un clean Dumble rond, c'est ce qui se rapproche le plus de l'acoustique grattée de Marc-André Rioux. Gratte en croches régulières avec des accents sur le contretemps. Canal B pour les fills à la twang entre les phrases de voix et pour reprendre à la guitare la mélodie des breaks de violon : un Bassman avec beaucoup de middle, un peu plus fort. Attaque un peu plus doucement qu'avec la Tele; si le corps de la guitare larsen, baisse COMP Sens à 2,5.",
+   "why": "Dans Lendemain de veille, l'acoustique et le violon portent le rythme : le piezo de la Godin est taillé pour ça. Le Boutique CL donne un clean plein et doux, avec treble et presence baissés et middle montés pour enlever le côté nasillard; le compressor égalise le grattage. Sur B, le Bassman ajoute un peu de grain pour les fills et les mélodies, avec un point de gain en moins que pour la Tele pour éviter que ça grésille. L'EQ de la guitare reste à plat; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Aucune source ne décrit la guitare de cette chanson : le son est bâti à partir du style du groupe (néo-trad country, guitare acoustique grattée et électrique twangy).", "Le piezo ne donne pas le twang d'un micro de Telecaster : les fills du canal B sonneront plus acoustiques. Pour les parties d'électrique du disque, la version Tele (CHALOU) est plus proche."],
+   "sources": [
+    { "title": "Wikipédia: Lendemain de veille (groupe)", "url": "https://fr.wikipedia.org/wiki/Lendemain_de_veille_(groupe)" },
+    { "title": "SOCAN Magazine: Lendemain de veille", "url": "https://www.socanmagazine.ca/?p=52994" },
+    { "title": "Bandcamp: On s'en vient !, Lendemain de veille", "url": "https://lendemaindeveille.bandcamp.com/album/on-sen-vient" },
+    { "title": "TikTok: La Chaloupe chanson", "url": "https://www.tiktok.com/discover/la-chaloupe-chanson" }
+   ]
+  }
+ ]
+}

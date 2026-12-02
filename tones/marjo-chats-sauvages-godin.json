@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "e9d30eff-3452-45f6-80f4-b36060cf8305",
+   "createdAt": "2026-10-20T21:00:00.000Z",
+   "source": "manual",
+   "request": { "song": "Chats sauvages", "artist": "Marjo", "part": "Couplets et refrains (A) / Solo et fills (B)" },
+   "original": {
+    "guitar": "Jean Millaire (guitariste de Marjo et co-auteur sur l'album)",
+    "amp": "Non documenté. Rock québécois du milieu des années 80 : clean avec chorus pour les couplets, crunch style Marshall pour les refrains et le solo",
+    "effects": "Chorus, overdrive pour le solo, delay stéréo, reverb hall (style de l'époque, non documenté)",
+    "tuning": "Standard",
+    "notes": "Le grand succès de Celle qui va (1986), le premier album solo de Marjo, enregistré avec Jean Millaire chez Kébec-Disc."
+   },
+   "pedal": {
+    "name": "CHATS G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "UK '80S", "cabinet": "UK T75 4x12", "gain": 6, "vrGain": 6, "treble": 4.5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": true, "type": "STEREO CHORUS", "params": { "speed": 0.6, "depth": 3, "manual": 5, "mix": 3 } },
+    "delay": { "on": true, "type": "STEREO DELAY", "params": { "time": 400, "feedback": 2.5, "tone": 5, "ducking": 3, "mix": 2 } },
+    "reverb": { "on": true, "type": "HALL 1", "params": { "time": 5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets et les refrains : clean avec chorus, en arpèges ou en accords tenus dans les couplets; le piezo brille déjà, alors gratte en douceur, puis attaque plus fort dans les refrains rock. Canal B pour le solo et les fills : crunch style JCM800 avec beaucoup de middle, un peu plus fort. Écrase MOD pour enlever le chorus pendant le solo s'il rend le crunch trop flou, et rallume-le en revenant sur A. Le compressor remplace l'overdrive de la version Tele pour le sustain du solo; si ça larsen, descends COMP Sens à 2,5.",
+   "why": "Même recette que la version Tele (clean avec chorus pour les couplets et les refrains, JCM800 pour le solo, delay stéréo et reverb hall), ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés et middle montés contre le côté nasillard, et un compressor à la place de l'overdrive, qui deviendrait criard sur un piezo. L'égalisation de la guitare reste à plat; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Un piezo ne peut pas reproduire le crunch épais et le sustain du solo à l'humbucker : les refrains et le solo sonneront plus légers et plus acoustiques. Pour le solo, garde des bends courts et beaucoup de vibrato."],
+   "sources": [
+    { "title": "L'Encyclopédie canadienne : Marjo", "url": "https://thecanadianencyclopedia.ca/fr/article/marjo" },
+    { "title": "The Canadian Encyclopedia: Marjo", "url": "https://thecanadianencyclopedia.ca/en/article/marjo-emc" },
+    { "title": "Noovo Moi : Marjo", "url": "https://www.noovomoi.ca/en-vedette/artistes/article/marjo/" }
+   ]
+  }
+ ]
+}

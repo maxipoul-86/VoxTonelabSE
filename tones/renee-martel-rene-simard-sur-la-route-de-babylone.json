@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "623171e5-e2d6-4bad-aa61-93d241c2c774",
+   "createdAt": "2026-10-20T20:10:00.000Z",
+   "source": "manual",
+   "request": { "song": "Sur la route de Babylone", "artist": "Renée Martel et René Simard", "part": "Couplets et refrains (A) / Mélodie et fills (B)" },
+   "original": {
+    "guitar": "Non documenté pour la version de Renée Martel et René Simard",
+    "amp": "Non documenté",
+    "effects": "Non documenté. Production pop de la fin des années 70 : probablement de la reverb de studio",
+    "tuning": "Standard",
+    "notes": "Version française de Rivers of Babylon (The Melodians, 1970), rendue célèbre par Boney M en 1978. La même année, Renée Martel et René Simard font ensemble l'album de duos Souvenirs de vacances; la présence de cette chanson sur l'album n'a pas pu être confirmée, et elle est aussi listée au répertoire solo de René Simard. Pop au rythme reggae léger, chantée en duo."
+   },
+   "pedal": {
+    "name": "ROUTEB",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 5, "presence": 6, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets et les refrains : accords courts et étouffés sur le contretemps (le « skank » du reggae), au micro chevalet. Canal B pour le lead : il n'y a pas de solo de guitare connu, alors joue sur B la mélodie du refrain dans l'intro et dans le break instrumental, et quelques petits fills entre les phrases du duo. Notes tenues, un peu de vibrato, sans en mettre trop. Garde la main droite légère sur A : c'est la trame qui porte le rythme.",
+   "why": "Rivers of Babylon est une pop à saveur reggae : un clean Fender brillant au micro chevalet en simple bobinage rend les accords étouffés courts et précis, sur les couplets comme sur les refrains. Le canal B, un AC30 avec un peu plus de gain, de middle et de volume, fait chanter la mélodie au-dessus des voix sans saturer. Une plate reverb rappelle la production de studio de la fin des années 70.",
+   "confidence": "low",
+   "warnings": ["La guitare n'est pas documentée sur cette version et la chanson repose surtout sur les voix et la trame : le son proposé est un rythme clean qui s'insère sans prendre de place."],
+   "sources": [
+    { "title": "The Canadian Encyclopedia: Renée Martel", "url": "https://thecanadianencyclopedia.ca/en/article/renee-martel-emc" }
+   ]
+  }
+ ]
+}

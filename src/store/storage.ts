@@ -4,23 +4,39 @@
 import { recipeGuitarId, type ToneRecipe } from '../tonelab/recipe';
 import { DEFAULT_GUITAR, DEFAULT_GUITARS, DEFAULT_RIG, FIRST_GUITAR_ID, type GuitarProfile, type RigProfile } from '../ai/guitar';
 import { DEFAULT_MODELS, type AiSettings } from '../ai/providers';
+import type { Playlist } from '../gig/playlist';
+import type { PresetEdits } from '../tonelab/presets';
 
 const DB_NAME = 'tonelab-se';
 const DB_VERSION = 1;
 const RECIPES = 'recipes';
 const BACKUPS = 'backups';
 
+/** One connection for the whole session: opening one per call left hundreds open while adding the starter tones. */
+let db: Promise<IDBDatabase> | null = null;
+
 function openDb(): Promise<IDBDatabase> {
-  return new Promise((resolve, reject) => {
+  db ??= new Promise<IDBDatabase>((resolve, reject) => {
     const req = indexedDB.open(DB_NAME, DB_VERSION);
     req.onupgradeneeded = () => {
       const db = req.result;
       if (!db.objectStoreNames.contains(RECIPES)) db.createObjectStore(RECIPES, { keyPath: 'id' });
       if (!db.objectStoreNames.contains(BACKUPS)) db.createObjectStore(BACKUPS, { keyPath: 'createdAt' });
     };
-    req.onsuccess = () => resolve(req.result);
+    req.onsuccess = () => {
+      // Another tab upgrading the database: let it, and reopen on the next call.
+      req.result.onversionchange = () => {
+        req.result.close();
+        db = null;
+      };
+      resolve(req.result);
+    };
     req.onerror = () => reject(req.error);
+  }).catch((e) => {
+    db = null;
+    throw e;
   });
+  return db;
 }
 
 async function tx<T>(store: string, mode: IDBTransactionMode, fn: (s: IDBObjectStore) => IDBRequest<T>): Promise<T> {
@@ -36,6 +52,17 @@ async function tx<T>(store: string, mode: IDBTransactionMode, fn: (s: IDBObjectS
 export const library = {
   all: () => tx<ToneRecipe[]>(RECIPES, 'readonly', (s) => s.getAll() as IDBRequest<ToneRecipe[]>).then((r) => r.sort((a, b) => b.createdAt.localeCompare(a.createdAt))),
   put: (r: ToneRecipe) => tx(RECIPES, 'readwrite', (s) => s.put(r)),
+  /** Save many tones in one transaction: all of them or none. */
+  async putMany(recipes: ToneRecipe[]): Promise<void> {
+    const t = (await openDb()).transaction(RECIPES, 'readwrite');
+    const s = t.objectStore(RECIPES);
+    for (const r of recipes) s.put(r);
+    await new Promise<void>((resolve, reject) => {
+      t.oncomplete = () => resolve();
+      t.onerror = () => reject(t.error);
+      t.onabort = () => reject(t.error ?? new Error('Saving the tones was cancelled.'));
+    });
+  },
   remove: (id: string) => tx(RECIPES, 'readwrite', (s) => s.delete(id)),
   /** Delete every saved tone, all guitars. */
   clear: () => tx(RECIPES, 'readwrite', (s) => s.clear()),
@@ -63,7 +90,7 @@ export const library = {
   async importJson(text: string): Promise<number> {
     const data = JSON.parse(text);
     if (data?.kind !== 'tonelab-se-library' || !Array.isArray(data.recipes)) throw new Error('Not a Tonelab library file.');
-    for (const r of data.recipes) await library.put(r);
+    await library.putMany(data.recipes);
     return data.recipes.length;
   },
 };
@@ -84,8 +111,14 @@ export interface AppSettings {
   libraryShowAll?: boolean;
   /** Load each Winamp or Spotify track's tone as it starts (Gig screen). */
   gigFollow?: boolean;
-  /** Track key (see parseTrack) -> recipe id, for tracks the automatic match gets wrong. */
+  /** linkKey(guitar id, track key) -> recipe id, for tracks the automatic match gets wrong. Older links are by track key alone. */
   trackLinks?: Record<string, string>;
+  /** The gig's playlist (.m3u), to see which songs have a tone for each guitar. */
+  playlist?: Playlist;
+  /** Guitar id -> preset id loaded when a gig track has no tone; "" keeps the current sound. Unset = the clean preset. */
+  noMatchTone?: Record<string, string>;
+  /** The player's versions of the quick presets ("Save my version" on a preset), see presets.ts. */
+  presetEdits?: PresetEdits;
   rig: RigProfile;
   midiChannel: number;
   lastPortName?: string;

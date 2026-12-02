@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "a2782fa2-f9f5-448c-bbb9-4f071a64a8b1",
+   "createdAt": "2026-10-20T20:41:00.000Z",
+   "source": "manual",
+   "request": { "song": "Johnny B. Goode", "artist": "Chuck Berry", "part": "Rythmique boogie (A) / Intro et solo (B)" },
+   "original": {
+    "guitar": "Chuck Berry sur une Gibson ES-350T (micros P-90), probablement celle de 1957 selon Killer Guitar Rigs",
+    "amp": "Non documenté pour la session (probablement un petit ampli à lampes poussé)",
+    "effects": "Aucun effet; ambiance du studio Chess",
+    "tuning": "Standard",
+    "notes": "Enregistré chez Chess à Chicago le 6 janvier 1958, sorti en 1958. Willie Dixon à la basse, Fred Below à la batterie, piano attribué à Lafayette Leake. L'intro en double cordes est devenue le modèle du solo rock 'n' roll."
+   },
+   "pedal": {
+    "name": "GOODE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5.5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 7.5, "nr": 2.4 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 7, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "CHAMBER 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un petit tweed graveleux pour le boogie quinte-sixte des couplets, avec un palm mute léger. Canal B pour l'intro, les fills et le solo en double cordes : un Bassman plus poussé, avec plus de middle et un peu plus de volume. Tire le bouton de tonalité (simple bobinage) pour te rapprocher des P-90 de l'ES-350T. Attaque fort les double cordes et laisse-les sonner un peu sales.",
+   "why": "Chuck Berry jouait une Gibson à P-90 dans un petit ampli poussé, sans effets : un son graveleux et brillant. En simple bobinage, la Tele se rapproche des P-90; le petit tweed donne le grain pour la rythmique, et le Bassman pousse plus fort pour les double cordes. Une chambre légère remplace l'ambiance du studio Chess.",
+   "confidence": "medium",
+   "warnings": ["Le fichier de la playlist est une version « retro » qui n'est pas l'original : vérifie la tonalité (l'original est en si bémol) avant de jouer."],
+   "sources": [
+    { "title": "Wikipedia: Johnny B. Goode", "url": "https://en.wikipedia.org/wiki/Johnny_B._Goode" },
+    { "title": "Guitar World: How Chuck Berry wrote Johnny B. Goode", "url": "https://www.guitarworld.com/artists/how-chuck-berry-wrote-johnny-b-goode-and-created-first-rock-and-roll-guitar-hero" },
+    { "title": "Killer Guitar Rigs: Chuck Berry guitar rig on Johnny B. Goode", "url": "https://killerguitarrigs.com/chuck-berry-guitar-rig/" }
+   ]
+  }
+ ]
+}

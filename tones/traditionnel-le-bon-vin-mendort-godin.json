@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "1e2e34d5-3b69-4d90-be67-fd2e9d89a7b4",
+   "createdAt": "2026-10-20T20:09:00.000Z",
+   "source": "manual",
+   "request": { "song": "Le bon vin m'endort", "artist": "Traditionnel", "part": "Couplets et refrains (A) / Mélodie et fills (B)" },
+   "original": {
+    "guitar": "Non documenté : chanson traditionnelle, souvent accompagnée à la guitare acoustique; la bande de karaoké utilisée n'est pas créditée",
+    "amp": "Non documenté (accompagnement acoustique probable)",
+    "effects": "Non documenté",
+    "tuning": "Standard",
+    "notes": "Chanson à boire traditionnelle de la francophonie (« le bon vin m'endort, l'amour me réveille »), chantée en groupe. Aucune version de référence documentée."
+   },
+   "pedal": {
+    "name": "BONVIN G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x10", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 4, "vrGain": 5.5, "treble": 4.5, "middle": 8.5, "bass": 4.5, "presence": 4.5, "volume": 9.5, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 2", "params": { "time": 2.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets et les refrains : basse sur le premier temps et l'accord après. Canal B pour le lead : la mélodie du refrain à la guitare dans l'intro ou sur un tour instrumental, et de petits fills quand la salle chante, avec plus de middle et de volume. Gratte un peu plus doucement qu'avec la Tele : le piezo a une attaque sèche. L'EQ de la Godin reste à plat.",
+   "why": "Le piezo de la Godin fait déjà le son d'acoustique qu'on attend pour cette chanson. Ampli très clair, treble et presence baissés et middle montés pour adoucir le côté nasillard, compressor léger pour égaliser le grattage, et une reverb de pièce. Pour le lead, l'AC30 du canal B garde un point de gain de moins que sur la Tele pour que le piezo ne grésille pas, avec plus de middle et un demi-point de volume de plus pour que les notes ressortent.",
+   "confidence": "low",
+   "warnings": ["Le piezo sonne déjà comme une acoustique branchée; la case PEDAL sert au compressor, comme sur la Tele. Si le corps de la Godin feedback près des moniteurs, baisse COMP Sens à 2,5 ou le volume du canal."],
+   "sources": []
+  }
+ ]
+}

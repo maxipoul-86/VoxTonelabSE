@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "33a37bf5-0b1f-4734-b322-835d8f2abbd6",
+   "createdAt": "2026-10-20T20:10:00.000Z",
+   "source": "manual",
+   "request": { "song": "That's All Right", "artist": "Elvis Presley", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Scotty Moore, Gibson ES-295 (micros P-90), jouée aux doigts dans le style de Chet Atkins et Merle Travis ; Elvis à la guitare acoustique",
+    "amp": "Petit ampli Fender tweed, un Champ selon une source (non confirmé) ; l'EchoSonic est venu plus tard",
+    "effects": "Slapback à bande du studio Sun de Sam Phillips",
+    "tuning": "Standard",
+    "notes": "Enregistré le 5 juillet 1954 au studio Sun de Memphis, avec Bill Black à la contrebasse et sans batterie. Premier single d'Elvis, une reprise d'Arthur Crudup."
+   },
+   "pedal": {
+    "name": "ALLRGT",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x8", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x8", "gain": 6, "vrGain": 6, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 2.5 } },
+    "reverb": { "on": false, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : la rythmique des couplets. Scotty joue des basses au pouce avec des accords sur les cordes aiguës : pince légèrement et laisse le slapback faire rebondir. Canal B : le solo, avec un peu plus de gain, de middle et de volume pour qu'il passe devant. Il n'y a pas de batterie sur le disque, c'est ta main droite qui fait le groove. Pour plus de mordant dans le solo, mets le sélecteur au chevalet.",
+   "why": "Une hollow body à P-90 dans un petit ampli tweed qui commence à casser, avec un slapback court et fort : c'est le son Sun de 1954. Le TWEED 1x12 avec le cabinet TWEED 1x8 imite un petit Champ, et les micros splittés en position du milieu donnent un son simple, rond et claquant. Pas de reverb : le relief vient du slapback, comme sur le disque.",
+   "confidence": "medium",
+   "warnings": ["L'ampli exact de 1954 n'est pas confirmé (un Fender Champ selon une seule source). Le slapback du disque est fort ; si la trame est rapide, essaie le time entre 100 et 130 ms."],
+   "sources": [
+    { "title": "Vintage Guitar: Scotty Moore's Gibson ES-295", "url": "https://www.vintageguitar.com/22152/scotty-moores-gibson-es-295/" },
+    { "title": "Elvis Information Network: Scotty Moore recalls the day he recorded 'That's All Right'", "url": "https://elvisinfonet.com/sun2004.html" },
+    { "title": "Guitar.com: How to sound like Scotty Moore", "url": "https://guitar.com/guides/essential-guide/sound-like-scotty-moore/" }
+   ]
+  }
+ ]
+}

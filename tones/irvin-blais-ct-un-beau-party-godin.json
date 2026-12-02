@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "77c49cf9-e10f-4aaa-9898-0cab64ddfe66",
+   "createdAt": "2026-10-20T20:20:00.000Z",
+   "source": "manual",
+   "request": { "song": "C't'un beau party", "artist": "Irvin Blais", "part": "Couplets et refrains (A) / Solo et licks (B)" },
+   "original": {
+    "guitar": "Non documentée (aucune source trouvée pour cette chanson)",
+    "amp": "Non documenté. Country-rock de party : probablement un crunch tweed pour les couplets et un crunch de style AC30 plus poussé pour les refrains et le solo",
+    "effects": "Probablement un delay slapback et une petite reverb (selon le style, non documenté)",
+    "tuning": "Standard (probablement)",
+    "notes": "Aucune source ne documente cette chanson ni l'équipement. Son bâti pour une chanson de party enjouée, comme le titre le laisse deviner."
+   },
+   "pedal": {
+    "name": "PARTY G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 4, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 6, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 100, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets et les refrains : gratte franc mais pas trop fort, le piezo réagit vite à l'attaque; laisse sonner les accords ouverts dans les refrains. Canal B pour le solo, l'intro et les licks entre les phrases de voix, avec plus de middle pour que ça morde sans grésiller. Le compressor remplace le punch des humbuckers et donne du sustain; si ça larsen, baisse COMP Sens à 2,5.",
+   "why": "Même recette tweed et AC30 que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le côté criard, treble et presence baissés, middle montés et plus de volume de canal pour compenser la sortie plus faible. L'EQ de la guitare reste à plat; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Aucune source sur la guitare de cette chanson : si la trame fait déjà le gros du travail, baisse le volume de la guitare à 7 sur A et garde B pour le solo et les licks.", "Le piezo ne donne pas le twang ni le crunch épais d'un micro magnétique : attends-toi à une attaque plus brillante et plus acoustique, surtout sur les licks du canal B."],
+   "sources": [
+    { "title": "Viberate: Irvin Blais", "url": "https://www.viberate.com/artist/irvin-blais" }
+   ]
+  }
+ ]
+}

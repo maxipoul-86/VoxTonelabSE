@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "26a7be96-c572-4d5e-9db4-6fd834d58335",
+   "createdAt": "2026-10-20T20:18:00.000Z",
+   "source": "manual",
+   "request": { "song": "Nos jeux d'enfants", "artist": "Lucie Marotte", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Version de Lucie Marotte (suivie par le karaoké) : non documentée. Chanson country popularisée par Renée Martel (compilation Mes 25 plus grands succès country); guitaristes non crédités dans les sources trouvées",
+    "amp": "Non documenté. Country québécois de la fin des années 60 : probablement un clean de type Fender avec de la reverb",
+    "effects": "Reverb à ressort (style, non documenté)",
+    "tuning": "Standard",
+    "notes": "Lucie Marotte est une chanteuse québécoise de répertoire country et de danse; cette pièce est une reprise. L'année de la version de Renée Martel n'est pas confirmée (un catalogue indique 1969)."
+   },
+   "pedal": {
+    "name": "JEUX",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5.5, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 2", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets : un clean de Twin, basse alternée et accord (boom-chick) à la manière du country des années 60. Canal B pour les fills entre les phrases et le solo s'il y en a un : un tweed qui craque un peu, plus de middle, pour que les notes chantent. Joue les fills dans les trous de la voix, pas par-dessus.",
+   "why": "Aucune source ne documente la guitare de cette chanson; c'est la recette country québécoise de l'époque. Un clean de Fender brillant avec de la spring reverb pour le rythme, et un petit tweed en léger crunch pour les fills. Les micros splittés au chevalet donnent le twang d'une Telecaster.",
+   "confidence": "low",
+   "warnings": ["Ni la version de Lucie Marotte ni celle de Renée Martel ne sont documentées : son bâti selon le style country de l'époque."],
+   "sources": [
+    { "title": "Karaoké CDG Québec : Lucie Marotte", "url": "https://www.karaokecdgquebec.com/fr/component/mymuse/product/20379-cd-g/cd-g-francais/lucie-marotte/64340-lucie-marotte" },
+    { "title": "Amazon Music : Renée Martel, Nos jeux d'enfants", "url": "https://music.amazon.com/tracks/B07DLPCVXF" }
+   ]
+  }
+ ]
+}

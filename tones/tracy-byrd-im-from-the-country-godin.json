@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "f716d425-e0e1-49fa-9383-0355bb098907",
+   "createdAt": "2026-10-20T20:23:00.000Z",
+   "source": "manual",
+   "request": { "song": "I'm from the Country", "artist": "Tracy Byrd", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Larry Byrom à la guitare électrique sur la pièce-titre (crédits de la compilation Keepers); Brent Mason, Steve Gibson et Randy Scruggs aussi à l'électrique sur l'album",
+    "amp": "Non documenté. Son de session de Nashville de la fin des années 90 : crunch country-rock",
+    "effects": "Compression, slapback court, reverb légère (style, non documenté)",
+    "tuning": "Standard",
+    "notes": "Pièce-titre de I'm from the Country (1998). Un blues de douze mesures rapide, avec guitare électrique, fiddle et quelques touches d'orgue Hammond."
+   },
+   "pedal": {
+    "name": "COUNTR G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 4.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "UK BLUES", "cabinet": "UK H30 4x12", "gain": 6, "vrGain": 6, "treble": 5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3, "manual": 5, "mode": 1 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour le shuffle blues des couplets. Le piezo a une attaque sèche : gratte un peu plus doucement qu'avec la Tele et étouffe légèrement. Canal B pour le solo et les réponses au fiddle : double stops et bends courts, plus faciles à faire sonner sur un piezo que les longues notes tenues. Si le compressor fait feedbacker la guitare, descends Sens à 2,5.",
+   "why": "Même recette tweed et JTM45 que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés et middle montés pour adoucir le côté nasillard, et plus de volume de canal pour compenser la sortie plus faible. L'EQ de la guitare reste à plat.",
+   "confidence": "low",
+   "warnings": ["Un piezo ne reproduit pas le crunch épais et le twang d'un micro magnétique : le solo sonnera plus brillant et avec moins de sustain."],
+   "sources": [
+    { "title": "Wikipedia: I'm from the Country", "url": "https://en.wikipedia.org/wiki/I%27m_from_the_Country" },
+    { "title": "Wikipedia: I'm from the Country (song)", "url": "https://en.wikipedia.org/wiki/I%27m_from_the_Country_(song)" },
+    { "title": "Wikipedia: Keepers: Greatest Hits", "url": "https://en.wikipedia.org/wiki/Keepers:_Greatest_Hits" }
+   ]
+  }
+ ]
+}

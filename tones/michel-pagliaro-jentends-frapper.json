@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "927a0a2e-0b9d-46f8-b31c-e1ef3e04c9e2",
+   "createdAt": "2026-10-20T20:15:00.000Z",
+   "source": "manual",
+   "request": { "song": "J'entends frapper", "artist": "Michel Pagliaro", "part": "Couplets et refrains (A) / Solo et licks (B)" },
+   "original": {
+    "guitar": "Michel Pagliaro, chanteur et guitariste; la guitare de l'enregistrement n'est pas documentée",
+    "amp": "Non documenté. Pop-rock du début des années 70 : probablement un ampli à lampes en légère saturation",
+    "effects": "Non documenté; probablement juste la reverb de l'ampli ou du studio",
+    "tuning": "Standard",
+    "notes": "Single RCA Victor de 1972 (face B : Chez moi), un gros succès au Québec, intronisé au Panthéon des auteurs et compositeurs canadiens en 2010. La piste du playlist est en la."
+   },
+   "pedal": {
+    "name": "FRAPPE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 7.5, "nr": 2.4 },
+    "channelB": { "amp": "UK 68P", "cabinet": "UK T75 4x12", "gain": 7, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "La piste est en la. Canal A pour les couplets et les refrains : un crunch AC30 léger en simple bobinage (bouton de tone tiré), accords ouverts qui sonnent; attaque plus fort dans les refrains. Canal B pour le solo et les licks entre les phrases : un Plexi plus chaud, plus de middle et un peu plus fort; repousse le bouton de tone pour revenir en humbucker si tu veux plus de gras. Attaque avec la main droite : à volume 7-8 sur la guitare, A redevient presque clean pour les couplets plus doux.",
+   "why": "Le pop-rock québécois du début des années 70 sonne comme un ampli à lampes qui commence à saturer, sans effets à part un peu de reverb. Un AC30 en crunch léger donne le mordant des couplets et des refrains, et un Plexi plus poussé sert au solo et aux licks. Le simple bobinage garde l'attaque claire de l'époque.",
+   "confidence": "low",
+   "warnings": ["La guitare et l'ampli de l'enregistrement de 1972 ne sont pas documentés : ce son est bâti d'après le style de l'époque."],
+   "sources": [
+    { "title": "Wikipedia: Michel Pagliaro", "url": "https://en.wikipedia.org/wiki/Michel_Pagliaro" },
+    { "title": "Canadian Songwriters Hall of Fame: Michel Pagliaro", "url": "https://www.cshf.ca/songwriter/michel-pagliaro/" }
+   ]
+  }
+ ]
+}

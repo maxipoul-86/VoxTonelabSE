@@ -47,6 +47,11 @@ describe('prompt and schema', () => {
   it('schema restricts amps to the 16 models', () => {
     expect(TONE_SCHEMA.properties.pedal.properties.channelA.properties.amp.enum).toHaveLength(16);
   });
+  it('never offers the ACOUSTIC effect, which distorts on this rig', () => {
+    expect(TONE_SCHEMA.properties.pedal.properties.pedal.properties.type.enum).toContain('COMP');
+    expect(TONE_SCHEMA.properties.pedal.properties.pedal.properties.type.enum).not.toContain('ACOUSTIC');
+    expect(tonelabMenu()).not.toContain('- ACOUSTIC:');
+  });
 });
 
 describe('model output coercion', () => {

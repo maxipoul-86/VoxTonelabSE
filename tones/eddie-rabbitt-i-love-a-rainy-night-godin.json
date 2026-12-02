@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "92c83a95-9c6e-4c4c-8222-db0b1d7b9410",
+   "createdAt": "2026-10-20T20:21:00.000Z",
+   "source": "manual",
+   "request": { "song": "I Love a Rainy Night", "artist": "Eddie Rabbitt", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Larry Byrom (guitares électriques) et Norbert Putnam selon les crédits de l'album Horizon, Eddie Rabbitt à l'acoustique; pas de détail par pièce",
+    "amp": "Non documenté. Son de studio country-pop de 1980",
+    "effects": "Compression légère, slapback court, reverb à plaque de studio (style de l'époque, non documenté)",
+    "tuning": "Standard",
+    "notes": "Tirée de Horizon (1980), numéro un country et pop en 1981. Le rythme est porté par les claquements de mains et la percussion de Farrell Morris; la guitare électrique fait un rythme étouffé à saveur rockabilly."
+   },
+   "pedal": {
+    "name": "RAINY G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC15TB", "cabinet": "VOX AC15", "gain": 3.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3, "manual": 5, "mode": 1 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets : rythme étouffé et rebondissant sur les claquements de mains. Avec le piezo, étouffe un peu plus fort et gratte plus doucement qu'avec la Tele. Canal B pour le solo et les fills. Le slapback de 120 ms sert aux deux canaux; si le compressor fait feedbacker le corps de la guitare, descends Sens à 2,5.",
+   "why": "Même recette AC15 et AC30 que la version Tele, ajustée pour le piezo : un point de gain en moins, treble et presence baissés et middle montés pour adoucir le côté nasillard, et plus de volume de canal pour compenser la sortie plus faible. L'EQ de la guitare reste à plat.",
+   "confidence": "low",
+   "warnings": ["Le palm mute sur un piezo sonne plus « plunk » qu'avec des micros magnétiques : le rythme étouffé sera plus acoustique que sur le disque."],
+   "sources": [
+    { "title": "Wikipedia: I Love a Rainy Night", "url": "https://en.wikipedia.org/wiki/I_Love_a_Rainy_Night" },
+    { "title": "Wikipedia: Horizon (Eddie Rabbitt album)", "url": "https://en.wikipedia.org/wiki/Horizon_(Eddie_Rabbitt_album)" },
+    { "title": "Sessiondays: 1980 Eddie Rabbitt, Horizon", "url": "https://sessiondays.com/2017/09/06/1980-eddie-rabbitt-horizon/" }
+   ]
+  }
+ ]
+}

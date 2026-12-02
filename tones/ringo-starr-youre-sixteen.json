@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "a6c69601-53e6-4ac9-8422-1fb56aa3e4a0",
+   "createdAt": "2026-10-20T20:30:00.000Z",
+   "source": "manual",
+   "request": { "song": "You're Sixteen", "artist": "Ringo Starr", "part": "Couplets et refrains (A) / Solo et fills (B)" },
+   "original": {
+    "guitar": "Jimmy Calvert à la guitare électrique (selon The Beatles Bible) ; modèle non documenté",
+    "amp": "Non documenté",
+    "effects": "Reverb de studio (style de l'époque, non documenté)",
+    "tuning": "Standard",
+    "notes": "Reprise de Johnny Burnette (1960), tirée de l'album Ringo (1973), réalisé par Richard Perry. Piste de base enregistrée le 5 mars 1973 aux Sunset Sound Recorders de Los Angeles, avec Nicky Hopkins au piano, Klaus Voormann à la basse et Harry Nilsson aux chœurs. Le solo est un « mouth sax » de Paul McCartney (une imitation de saxophone avec la bouche)."
+   },
+   "pedal": {
+    "name": "SIXTN",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 6.5, "vrGain": 6, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : le shuffle rock 'n' roll des couplets et des refrains, accords courts avec un léger palm mute ; le piano mène, alors reste simple, et lâche un peu le palm mute dans les refrains. Canal B : le solo, si tu reprends à la guitare la mélodie du « mouth sax » de McCartney, et de petits fills entre les phrases : plus de gain et de middle, et un peu plus fort, pour que la mélodie chante.",
+   "why": "C'est un rock 'n' roll de 1960 réenregistré en 1973 : un tweed qui craque légèrement donne la rythmique, et un TWEED 4x10 plus gras porte la mélodie du solo. Une petite plaque rappelle la production propre de Richard Perry.",
+   "confidence": "low",
+   "warnings": ["Le solo du disque n'est pas à la guitare (c'est un « mouth sax ») et le piano mène l'arrangement : ce son est une rythmique rock 'n' roll utile avec la trame, et le canal B te permet de jouer la mélodie du solo si tu veux."],
+   "sources": [
+    { "title": "Wikipedia: You're Sixteen", "url": "https://en.wikipedia.org/wiki/You%27re_Sixteen" },
+    { "title": "The Beatles Bible: You're Sixteen", "url": "https://www.beatlesbible.com/people/ringo-starr/songs/youre-sixteen/" }
+   ]
+  }
+ ]
+}

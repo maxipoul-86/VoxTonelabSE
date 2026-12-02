@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "3831026c-8ac1-4821-ba6c-45c596d21cb9",
+   "createdAt": "2026-10-20T20:46:00.000Z",
+   "source": "manual",
+   "request": { "song": "Ce n'est qu'un rêve", "artist": "Sweet People", "part": "Couplets et refrains (A) / Mélodie (B)" },
+   "original": {
+    "guitar": "Non documenté",
+    "amp": "Non documenté. Variété instrumentale de la fin des années 70 et des années 80 : claviers et orchestre au premier plan, guitare clean discrète",
+    "effects": "Probablement chorus, delay et grosse reverb de studio (style de l'époque, non documenté)",
+    "tuning": "Standard",
+    "notes": "Sweet People est le groupe du Suisse Alain Morisod, formé en 1977 (Et les oiseaux chantaient, 1980). Des catalogues créditent aussi Ce n'est qu'un rêve à Alain Morisod seul; date de sortie non confirmée."
+   },
+   "pedal": {
+    "name": "REVE G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BOUTIQUE CL", "cabinet": "BLACK 2x12", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "BOUTIQUE CL", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": true, "type": "STEREO CHORUS", "params": { "speed": 0.5, "depth": 3, "manual": 5, "mix": 3.5 } },
+    "delay": { "on": true, "type": "STEREO DELAY", "params": { "time": 380, "feedback": 2.5, "tone": 5, "ducking": 4, "mix": 2 } },
+    "reverb": { "on": true, "type": "HALL 2", "params": { "time": 5, "mix": 2.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets et les refrains : un clean très doux avec chorus, delay et reverb hall; arpèges lents et accords tenus, en arrière des claviers. Canal B pour la mélodie et les petits fills, un peu plus fort : l'intro, les ponts instrumentaux ou les lignes jouées par les claviers. Le compressor donne aux notes de la mélodie le sustain que le piezo n'a pas; si ça larsen dans les silences, descends COMP Sens à 2,5. Joue aux doigts pour adoucir l'attaque.",
+   "why": "Même recette que la version Tele (clean Dumble, chorus, delay stéréo, reverb hall), ajustée pour le piezo : treble et presence baissés et middle montés pour enlever le côté nasillard, et un compressor léger pour faire chanter la mélodie. Un piezo clean avec chorus donne un son proche d'une guitare acoustique produite, qui se fond bien dans ce style.",
+   "confidence": "low",
+   "warnings": ["La chanson repose surtout sur les claviers, l'orchestre et la voix; la guitare n'est pas documentée."],
+   "sources": [
+    { "title": "Wikipedia: Alain Morisod", "url": "https://en.wikipedia.org/wiki/Alain_Morisod" }
+   ]
+  }
+ ]
+}

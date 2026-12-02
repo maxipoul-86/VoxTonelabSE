@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "4e8317b8-e5f1-4151-82e1-bff8a15a8c95",
+   "createdAt": "2026-10-20T20:11:00.000Z",
+   "source": "manual",
+   "request": { "song": "Jeter un sort", "artist": "Laurence Jalbert", "part": "Riff, couplets et refrains (A) / Solo (B)" },
+   "original": {
+    "guitar": "Non documenté (musiciens de l'album non crédités dans les sources trouvées)",
+    "amp": "Non documenté. Reprise rock : probablement un crunch style Marshall pour le riff et un lead plus saturé",
+    "effects": "Non documenté; probablement une saturation d'ampli et un peu de reverb de studio",
+    "tuning": "Standard",
+    "notes": "Single tiré de ...et j'espère (2001), en nomination au Félix de l'album pop-rock en 2002. C'est une version française de What the Hell I Got, le succès de Michel Pagliaro de 1975."
+   },
+   "pedal": {
+    "name": "SORT G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "UK 68P", "cabinet": "UK T75 4x12", "gain": 5, "vrGain": 5.5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "channelB": { "amp": "UK '80S", "cabinet": "UK T75 4x12", "gain": 6.5, "vrGain": 6, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 350, "feedback": 2, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour le riff, les couplets et les refrains : un crunch Plexi avec beaucoup de middle; étouffe les cordes graves avec la paume pour que le piezo ne claque pas trop. Canal B pour le solo et les licks, un peu plus fort. Le compressor remplace l'overdrive de la version Tele : sur un piezo, un overdrive devient criard. Si ça larsen entre les phrases, descends COMP Sens à 2,5 ou baisse le volume de la guitare.",
+   "why": "Même recette Plexi et JCM800 que la version Tele, avec un point de gain en moins pour éviter le grésillement du piezo, treble et presence baissés et middle montés pour épaissir le son. Le compressor donne le sustain que le piezo n'a pas, et le volume de canal compense sa sortie plus faible.",
+   "confidence": "low",
+   "warnings": ["Ce riff rock vit du crunch épais des micros magnétiques : au piezo, il sonnera plus léger et plus acoustique. Pour un son plus rock, prends la Tele."],
+   "sources": [
+    { "title": "Wikipedia: Laurence Jalbert", "url": "https://en.wikipedia.org/wiki/Laurence_Jalbert" },
+    { "title": "Wikipedia: Michel Pagliaro", "url": "https://en.wikipedia.org/wiki/Michel_Pagliaro" }
+   ]
+  }
+ ]
+}

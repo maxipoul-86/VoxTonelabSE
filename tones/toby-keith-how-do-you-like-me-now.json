@@ -6,7 +6,7 @@
    "id": "d4b7f1a2-8e3c-4c57-b2d9-6a1e9f4c8b3d",
    "createdAt": "2026-10-17T12:30:00.000Z",
    "source": "manual",
-   "request": { "song": "How Do You Like Me Now?!", "artist": "Toby Keith", "part": "Couplets (A) / Refrains et solo (B)" },
+   "request": { "song": "How Do You Like Me Now?!", "artist": "Toby Keith", "part": "Couplets et refrains (A) / Solo et fills (B)" },
    "original": {
     "guitar": "Jerry McPherson (électrique, selon une source; les crédits de l'album mentionnent aussi Brent Rowan et B. James Lowry); Brent Mason au solo selon une source, sur Telecaster",
     "amp": "Non documenté. Country-rock de Nashville fin des années 90 : couplets propres façon Fender, refrains crunch façon Marshall; Brent Mason : Tele propre et très compressée, avec un peu de saturation",
@@ -18,7 +18,7 @@
     "name": "NOW",
     "chain": "M-D-R",
     "activeChannel": "A",
-    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4.5, "vrGain": 5, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 7.5, "nr": 2 },
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 7.5, "nr": 2 },
     "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 6.5, "vrGain": 6, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
     "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
     "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
@@ -28,8 +28,8 @@
     "exp2": "OFF"
    },
    "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
-   "tips": "Canal A pour les couplets plus tranquilles : propre et compressé. Canal B pour les gros refrains et le solo : un crunch qui mord. Pour des refrains encore plus lourds, pousse le bouton de tonalité (humbucker). Pour le solo à la Brent Mason, reste en simple bobinage, monte la tonalité à 9 : hybrid picking, roulements de banjo et bends à la pedal steel.",
-   "why": "Cette chanson, c'est du country-rock : les couplets restent propres et compressés, puis les refrains frappent avec un vrai crunch rock. Un AC30 poussé couvre à la fois les refrains et un solo plus poilu, et une petite reverb de pièce garde le tout serré.",
+   "tips": "Canal A pour les couplets et les refrains : propre et compressé, qui craque quand tu creuses. Joue léger dans les couplets plus tranquilles et attaque fort dans les gros refrains; pour des refrains encore plus lourds, pousse le bouton de tonalité (humbucker), et retire-le avant le solo. Canal B pour le solo et les fills : un crunch AC30 qui mord, plus de middle et un peu plus fort. Pour le solo à la Brent Mason, reste en simple bobinage, monte la tonalité à 9 : hybrid picking, roulements de banjo et bends à la pedal steel.",
+   "why": "Cette chanson, c'est du country-rock : les couplets restent propres et compressés, puis les refrains frappent avec un crunch rock. Un Fender juste au bord de la saturation passe de l'un à l'autre selon ton attaque (et le humbucker pour les refrains les plus lourds), un AC30 poussé donne au solo son mordant, et une petite reverb de pièce garde le tout serré.",
    "confidence": "low",
    "sources": [
     { "title": "Wikipedia: How Do You Like Me Now?!", "url": "https://en.wikipedia.org/wiki/How_Do_You_Like_Me_Now%3F!" },

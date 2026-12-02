@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "e7723529-b281-4c99-a364-283756d2f331",
+   "createdAt": "2026-10-20T20:47:00.000Z",
+   "source": "manual",
+   "request": { "song": "Runaround Sue", "artist": "Dion", "part": "Couplets et refrains (A) / Solo de sax et fills (B)" },
+   "original": {
+    "guitar": "Selon Dion : Mickey « Guitar » Baker à la guitare solo et Bucky Pizzarelli à la rythmique; guitares non documentées",
+    "amp": "Non documenté",
+    "effects": "Ambiance du studio (non documenté)",
+    "tuning": "Standard",
+    "notes": "Enregistré chez Bell Sound à New York, sorti en septembre 1961 sur Laurie (n° 1 aux États-Unis). Doo-wop porté par les voix des Del-Satins, les claquements de mains et le sax de Buddy Lucas; la guitare reste en arrière."
+   },
+   "pedal": {
+    "name": "SUE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8, "nr": 2 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "CHAMBER 1", "params": { "time": 3.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "both", "coils": "humbucker", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un blackface clair pour la rythmique des couplets et des refrains; accents sur le 2 et le 4 avec les claquements de mains, et accords courts, un peu plus appuyés aux refrains. Les deux micros en humbucker donnent une rythmique ronde à la années 60. Canal B : le son lead, un tweed chaud qui commence à peine à craquer, avec plus de middle et un demi-point de volume. Sur le disque, c'est le sax de Buddy Lucas qui fait le solo : reprends-le à la guitare sur B, au micro chevalet, et sers-toi aussi de B pour les petits fills entre les phrases du chant.",
+   "why": "Les sessions new-yorkaises du début des années 60 avaient des guitares claires et rondes, en arrière des voix, avec l'écho du studio. Un blackface propre avec les deux humbuckers rend ce son sur A. Pour le lead, un tweed qui commence à craquer donne du corps aux notes simples tout en restant assez clean pour le style doo-wop.",
+   "confidence": "low",
+   "warnings": ["Il y a peu de guitare sur le disque : c'est surtout les voix, les claquements de mains et le sax. Ce son est une rythmique claire pour accompagner; le canal B est un son lead pour le solo de sax repris à la guitare et les fills."],
+   "sources": [
+    { "title": "Wikipedia: Runaround Sue", "url": "https://en.wikipedia.org/wiki/Runaround_Sue" },
+    { "title": "Scott K Fish: Panama Francis, the story behind Runaround Sue", "url": "https://scottkfish.com/2016/01/14/panama-francis-the-story-behind-runaround-sue/" }
+   ]
+  }
+ ]
+}

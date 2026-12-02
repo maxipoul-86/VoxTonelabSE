@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "3ce5fa0e-c550-4591-a7bd-9dcf59feb778",
+   "createdAt": "2026-10-20T20:01:00.000Z",
+   "source": "manual",
+   "request": { "song": "Mille après mille", "artist": "Willie Lamothe", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté. Probablement une rythmique acoustique, une électrique pour les fills et une steel guitar, comme dans le country du début des années 70",
+    "amp": "Non documenté",
+    "effects": "Non documenté. Probablement un slapback court et de la reverb à ressort, le son country de l'époque",
+    "tuning": "Standard",
+    "notes": "Version française de Mile After Mile, écrite par Gerry Joly en 1969 dans le nord de l'Ontario et popularisée en anglais par Orval Prophet. Willie Lamothe l'enregistre en 1972 sur l'album Le soleil se lève avec papa Willie; le 45 tours suit en décembre. Chanson de route au tempo entraînant, intronisée au Panthéon des auteurs et compositeurs canadiens en 2016."
+   },
+   "pedal": {
+    "name": "MILLE G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour le rythme des couplets : basse alternée et accord (le boom-chick). Le piezo claque fort : attaque un peu plus doucement qu'avec la Tele. Canal B pour les fills et le solo : double cordes et bends à la steel guitar; le compressor aide les notes à tenir. Garde le slapback sur les deux canaux pour le côté « route ».",
+   "why": "Un rythme country entraînant se joue très bien au piezo : le Fender clean garde le grattage net et percussif, et le tweed du canal B donne un peu de corps aux fills. Même recette que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés et middle montés pour adoucir le côté nasillard, un compressor léger pour le sustain et plus de volume de canal pour compenser la sortie plus faible. L'EQ de la guitare reste à plat; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Un piezo ne rend pas le grain d'un micro magnétique : les fills et le solo du canal B sonneront plus brillants et plus acoustiques, avec moins de sustain. Si le compressor fait larsen, descends COMP Sens à 2,5."],
+   "sources": [
+    { "title": "Canadian Songwriters Hall of Fame: Mille après mille", "url": "https://www.cshf.ca/song-induction-mille-apres-mille-gerry-jolly/" },
+    { "title": "Wikipedia: Mile After Mile", "url": "https://en.wikipedia.org/wiki/Mile_After_Mile" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "17c4a919-363c-479d-9af1-a144f3a62ea7",
+   "createdAt": "2026-10-20T20:50:00.000Z",
+   "source": "manual",
+   "request": { "song": "Le petit restaurant du coin", "artist": "Joël Denis", "part": "Couplets et refrains (A) / Solo et fills (B)" },
+   "original": {
+    "guitar": "Non documenté (musiciens d'accompagnement non trouvés)",
+    "amp": "Non documenté. Yé-yé québécois des années 60 : probablement un ampli à lampes clean et brillant pour l'accompagnement, un crunch léger pour le solo",
+    "effects": "Probablement la reverb de l'ampli (non documenté)",
+    "tuning": "Standard",
+    "notes": "Joël Denis (Denis Laplante), vedette québécoise dès le début des années 60, coanimateur de Jeunesse d'aujourd'hui avec Pierre Lalonde et interprète du Ya Ya (1965). Aucune source trouvée sur cette chanson : année, original ou adaptation et musiciens inconnus. Le fichier karaoké du playlist est crédité aux Million-Airs; aucun lien trouvé entre ce groupe et Joël Denis."
+   },
+   "pedal": {
+    "name": "RESTO",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets et les refrains : un clean blackface brillant en simple bobinage au chevalet, grattage léger et sautillant, accent sur le contretemps, en arrière de la voix. Canal B pour le solo et les petits fills entre les phrases de voix : l'AC30 Top Boost en crunch léger, plus de middle et de volume; s'il n'y a pas de solo de guitare sur la piste, prends le break instrumental (orgue, sax ou cuivres) à la guitare. Si tu veux un côté plus rock 'n' roll, allume DELAY pour un slapback de 120 ms.",
+   "why": "Les disques yé-yé québécois des années 60 mettent la voix devant, avec des guitares d'ampli à lampes clean ou à peine saturées et de la spring reverb. Un clean brillant reste derrière la voix pour les couplets et les refrains, et un AC30 Top Boost mord juste assez pour un solo ou des fills. Le simple bobinage se rapproche des guitares de l'époque.",
+   "confidence": "low",
+   "warnings": ["Aucune source trouvée sur cette chanson de Joël Denis : ce son suit le style yé-yé des années 60. Écoute la piste et ajuste le gain si l'arrangement est plus rock ou plus doux."],
+   "sources": [
+    { "title": "Noovo Moi : Joël Denis à l'émission Zénith", "url": "https://www.noovomoi.ca/en-vedette/joel-denis-emission-zenith.html" },
+    { "title": "Musée McCord Stewart : liste des chansons", "url": "https://www.musee-mccord-stewart.ca/app/uploads/2015/07/musique_liste_chansons_fr_en.pdf" }
+   ]
+  }
+ ]
+}

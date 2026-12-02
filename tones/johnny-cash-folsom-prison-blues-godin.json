@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "32aea3b4-b4be-45b9-9c2f-7569500d2655",
+   "createdAt": "2026-10-20T20:15:00.000Z",
+   "source": "manual",
+   "request": { "song": "Folsom Prison Blues", "artist": "Johnny Cash", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Luther Perkins sur une Fender Esquire 1953 (un seul micro chevalet simple), cordes graves étouffées avec la paume : le boom-chicka-boom des Tennessee Two",
+    "amp": "Non documenté. Probablement un petit ampli Fender de l'époque, joué clean",
+    "effects": "Aucun effet sur la guitare à part l'ambiance du studio Sun (non documenté)",
+    "tuning": "Standard",
+    "notes": "Enregistré chez Sun à Memphis en 1955 (les sources donnent le 22 mars ou le 30 juillet), sorti en décembre 1955, avec Marshall Grant à la contrebasse. La version live d'At Folsom Prison (1968) garde le même son de Luther Perkins."
+   },
+   "pedal": {
+    "name": "FOLSOM G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 3, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 3.5, "vrGain": 5, "treble": 4.5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3, "manual": 5, "mode": 1 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 100, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A : le boom-chicka-boom des couplets, basse alternée et accord étouffé. Sur le piezo, la paume étouffe moins bien qu'avec des micros magnétiques : appuie un peu plus et gratte plus doucement. Canal B pour le solo de Luther sur les cordes graves, un peu plus fort. Le compressor arrondit les attaques sèches du piezo.",
+   "why": "Même tweed clean que la version Tele, ajusté pour le piezo : treble et presence baissés et middle montés pour enlever le côté nasillard, plus de volume de canal pour compenser la sortie plus faible, et un compressor léger pour égaliser l'attaque. Le gain reste bas : le son de Luther est clean.",
+   "confidence": "medium",
+   "warnings": ["Le palm mute sur un piezo donne un son plus « plunk » et moins sourd que l'Esquire de Luther Perkins. Ça reste reconnaissable, mais moins percussif."],
+   "sources": [
+    { "title": "Johnny Cash Infocenter: Folsom Prison Blues", "url": "https://johnny-cash-infocenter.com/discography/recordings/takes/24/" },
+    { "title": "Premier Guitar: Luther Perkins' Johnny Cash guitars", "url": "https://www.premierguitar.com/videos/luther-perkins-johnny-cash-guitars" },
+    { "title": "Born to Listen: July 30, Johnny Cash recorded Folsom Prison Blues in 1955", "url": "https://borntolisten.com/2017/07/30/july-30-johnny-cash-recorded-folsom-prison-blues-in-1955/" }
+   ]
+  }
+ ]
+}

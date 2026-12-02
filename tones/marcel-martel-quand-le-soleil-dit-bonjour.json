@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "82fc7e68-7359-44cc-be96-6114146ebfc5",
+   "createdAt": "2026-10-20T20:02:00.000Z",
+   "source": "manual",
+   "request": { "song": "Quand le soleil dit bonjour aux montagnes", "artist": "Marcel Martel", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté pour la version de Marcel Martel",
+    "amp": "Non documenté",
+    "effects": "Non documenté. Probablement un peu de reverb, le son country-western des années 50 et 60",
+    "tuning": "Standard",
+    "notes": "Version française de When the Sun Says Hello to the Mountains. Selon une discographie de collectionneur, Lévis Bouliane l'enregistre en français dès 1955 et Lucille Starr en fait une version bilingue la même année; Renée Martel et Patrick Norman l'ont aussi reprise. Aucune source trouvée ne confirme la version de Marcel Martel. Le fichier de la playlist est une trame karaoké."
+   },
+   "pedal": {
+    "name": "SOLEIL",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3, "vrGain": 5, "treble": 6, "middle": 5.5, "bass": 5, "presence": 6, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 5, "vrGain": 5.5, "treble": 6, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "SPRING 2", "params": { "time": 3.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour l'accompagnement des couplets : position du milieu en simple bobinage, grattage doux ou accords arpégés sur le temps. Canal B pour les fills entre les phrases et le solo mélodique : un AC30 qui s'arrondit quand tu attaques plus fort. Joue la mélodie simplement, avec des glissés et un petit vibrato, à la manière des vieux disques country-western.",
+   "why": "Une ballade country-western demande un clean rond et propre, sans gros effet : le Fender blackface sur la position du milieu en simple bobinage donne un son doux et clair. Le canal B, un AC30 avec un peu plus de gain et de middle, fait chanter les fills sans les durcir. Une spring reverb légère suffit pour l'ambiance.",
+   "confidence": "low",
+   "warnings": ["L'interprète de la playlist (Marcel Martel) n'a pas pu être confirmé pour cette chanson; la plus ancienne version française trouvée est celle de Lévis Bouliane (1955). Le son est bâti pour le style country-western de l'époque.", "La trame karaoké n'a probablement pas de guitare lead : le canal B sert aux fills et au solo si tu veux en ajouter."],
+   "sources": [
+    { "title": "Wikipedia: Marcel Martel (musician)", "url": "https://en.wikipedia.org/wiki/Marcel_Martel_(musician)" },
+    { "title": "The Canadian Encyclopedia: Marcel Martel", "url": "https://thecanadianencyclopedia.ca/en/article/marcel-martel-emc" }
+   ]
+  }
+ ]
+}

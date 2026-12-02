@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "c43e4d6c-5aa7-45bc-9d51-66a868f6b9a6",
+   "createdAt": "2026-10-20T20:05:00.000Z",
+   "source": "manual",
+   "request": { "song": "Bad Moon Rising", "artist": "Creedence Clearwater Revival", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "John Fogerty sur une Gibson Les Paul Custom noire (humbuckers) : selon Fogerty, c'est la première chose qu'il a enregistrée avec (1969), après le vol de sa Gibson ES-175",
+    "amp": "Contradictoire : Fogerty dit qu'il jouait presque seulement sur des amplis Kustom à l'époque; Guitar World parle d'un Fender Twin pour cette chanson",
+    "effects": "Aucun effet notable; un peu d'ambiance de studio (non documenté)",
+    "tuning": "Un ton plus bas selon Guitar World (formes de E, sonne en D)",
+    "notes": "Tiré de Green River (1969). L'intro et les couplets reposent sur les accords D, A, G hachés à la main droite; un court solo au milieu."
+   },
+   "pedal": {
+    "name": "MOON",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4.5, "vrGain": 5, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 7.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 6.5, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 7.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "bridge", "coils": "humbucker", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un blackface style Twin juste au bord de la saturation pour les accords hachés des couplets; étouffe les cordes entre les coups pour le côté sautillant. Canal B pour le court solo : un tweed style Bassman qui craque un peu plus, avec plus de middle. Reste sur le micro chevalet en humbucker, comme la Les Paul Custom de Fogerty. Si l'intro sonne trop sale, baisse le volume de la guitare à 8.",
+   "why": "La Les Paul Custom de Fogerty dans un ampli clair et brillant (Kustom ou Twin, selon les sources) donne un son propre avec juste un peu de mordant. Le blackface rend ce mordant sans trop de gain, et le tweed pousse un peu plus pour le solo. Pas d'effets au disque à part un peu d'ambiance, donc juste une reverb de pièce légère.",
+   "confidence": "medium",
+   "warnings": ["Fogerty jouait probablement un ton plus bas (formes de E). Accorde-toi un ton plus bas pour les mêmes doigtés, ou joue en D, A, G en accordage standard : ça sonne dans la même tonalité."],
+   "sources": [
+    { "title": "Vintage Guitar: John Fogerty interview", "url": "https://www.vintageguitar.com/2814/john-fogerty" },
+    { "title": "Guitar World: John Fogerty, Travelin' Band", "url": "https://www.guitarworld.com/features/john-fogerty-creedence-clearwater-revival-travelin-band" },
+    { "title": "Equipboard: John Fogerty", "url": "https://equipboard.com/john-fogerty" }
+   ]
+  }
+ ]
+}

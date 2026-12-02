@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "6f94f915-4242-4517-a721-563ce040b8a4",
+   "createdAt": "2026-10-20T20:12:00.000Z",
+   "source": "manual",
+   "request": { "song": "Un soir sans toi", "artist": "Jean Chamberland", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Non documenté (aucune source trouvée pour cette chanson ni pour l'artiste)",
+    "amp": "Non documenté",
+    "effects": "Non documenté",
+    "tuning": "Standard (probablement)",
+    "notes": "Aucune source trouvée. Son bâti pour une ballade sentimentale, comme le titre le laisse deviner : clean doux sur les couplets, lead chantant sur B."
+   },
+   "pedal": {
+    "name": "SANSTO",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 7.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 6, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 5, "presence": 6, "volume": 7, "nr": 2.4 },
+    "pedal": { "on": false, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 380, "feedback": 2, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "HALL 1", "params": { "time": 3.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "neck", "coils": "humbucker", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : les accords et les arpèges doux des couplets, au micro manche. Canal B : le solo ou les mélodies entre les couplets, avec un léger crunch pour le sustain. Si l'original a un delay sur le solo, écrase DELAY (380 ms). Écoute la piste avant le show : si c'est plutôt un country rythmé, passe au micro chevalet en simple bobinage pour plus de twang.",
+   "why": "Sans source, on part d'un AC30 propre, chaud et polyvalent, qui marche autant pour une ballade pop que pour du country doux. L'AC30TB poussé donne un lead chantant au micro manche sans trop de gain, et la hall reverb donne de l'espace à une ballade.",
+   "confidence": "low",
+   "warnings": ["Chanson et artiste introuvables dans les sources (le nom Jean Chamberland n'a pas pu être vérifié) : vérifie le style de l'original avant le show et ajuste le gain, le micro et les effets."],
+   "sources": []
+  }
+ ]
+}

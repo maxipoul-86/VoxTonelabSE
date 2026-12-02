@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "1ab6b582-f6d5-4dc4-9366-3597db419e29",
+   "createdAt": "2026-10-20T20:16:00.000Z",
+   "source": "manual",
+   "request": { "song": "Trois p'tits coups", "artist": "Johnny Farago", "part": "Couplets et refrains (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté (aucune source trouvée pour l'enregistrement)",
+    "amp": "Non documenté. Pop-rock de party : probablement une électrique clean à légèrement crunchée",
+    "effects": "Probablement de la reverb (non documenté)",
+    "tuning": "Standard",
+    "notes": "Johnny Farago (1944-1997), chanteur de Québec, reprenait le répertoire de ses idoles et mêlait rock et country. Le titre rappelle « Knock Three Times » (Tony Orlando & Dawn, 1970), mais aucune source trouvée ne confirme que c'en est une version française."
+   },
+   "pedal": {
+    "name": "3COUPS",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 4.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 6, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 5, "presence": 6, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": false, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : la rythmique sautillante des couplets et des refrains, accords courts sur le contretemps et palm mute léger. Canal B : le lead, un Bassman plus gras et plus fort pour les fills rock'n'roll à la Elvis entre les lignes de voix et pour le break instrumental (s'il y a un solo de sax ou de piano sur la piste, joue-le à la guitare). Double stops et petits bends rockabilly. Écrase DELAY pour un slapback de 120 ms sur les fills. Baisse le volume de la guitare à 8 pour nettoyer le son sans changer de canal.",
+   "why": "Pour une chanson de party de Farago, un petit tweed au bord du crunch donne une rythmique vivante qui passe bien dans un mix avec backing tracks, couplets comme refrains. Le Bassman (TWEED 4x10) du canal B, avec plus de gain, de middle et de volume, fait ressortir les fills et le solo, et la Tele en simple bobinage au chevalet garde le claquant.",
+   "confidence": "low",
+   "warnings": ["Aucune source ne documente l'arrangement : la guitare est probablement surtout rythmique. Si l'original est plus pop que rock, baisse le gain d'un point sur les deux canaux."],
+   "sources": [
+    { "title": "Letras : Johnny Farago, Trois p'tits coups", "url": "https://www.letras.com.br/farago-johnny/trois-ptits-coups" },
+    { "title": "Ville de Québec : Ici vécut Johnny Farago", "url": "https://www.ville.quebec.qc.ca/citoyens/patrimoine/personnalites/plaques-ici-vecut/epigraphes_fiche_farago.aspx" }
+   ]
+  }
+ ]
+}

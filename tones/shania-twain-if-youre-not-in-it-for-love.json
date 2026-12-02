@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "f1b7464c-c91e-442a-8094-96fef4e384af",
+   "createdAt": "2026-10-20T20:01:00.000Z",
+   "source": "manual",
+   "request": { "song": "If You're Not in It for Love (I'm Outta Here!)", "artist": "Shania Twain", "part": "Couplets et riff (A) / Solo (B)" },
+   "original": {
+    "guitar": "Dan Huff et Brent Rowan aux guitares électriques (Rowan crédité au solo selon Sessiondays), Billy Crain à la slide, Larry Byrom à l'acoustique, Paul Franklin à la pedal steel (selon les notes de pochette citées par Wikipedia)",
+    "amp": "Non documenté. Production de Mutt Lange au milieu des années 90 : crunch country-rock serré et poli",
+    "effects": "Non documentés; probablement un delay court et une petite pièce, le son de studio de l'époque",
+    "tuning": "Standard",
+    "notes": "Quatrième extrait de The Woman in Me, sorti le 15 novembre 1995; écrit par Shania Twain et Mutt Lange, réalisé par Lange. Fiddle, harmonica et handclaps dans l'arrangement."
+   },
+   "pedal": {
+    "name": "OUTTA",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 6, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 6.5, "nr": 2.4 },
+    "channelB": { "amp": "UK BLUES", "cabinet": "UK H30 4x12", "gain": 6.5, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 5, "presence": 6, "volume": 7, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "bridge", "coils": "humbucker", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour le riff et les couplets : un crunch serré sur le humbucker chevalet, joué en palm mute avec des coupures nettes. Baisse le volume de la guitare à 8 si les couplets sont trop chargés. Canal B pour le solo : un peu plus de gain et de middle pour chanter par-dessus le band. Écrase PEDAL (Tube OD) si tu veux plus de sustain sur les notes tenues.",
+   "why": "Les guitares des disques de Mutt Lange sont serrées, polies et pas très saturées : un AC30 Top Boost en crunch modéré donne le mordant sans brouiller les accords. Pour le solo, un crunch de style JTM45 avec plus de middle ressort dans le mix. Un delay court et une petite pièce gardent le son sec et en avant.",
+   "confidence": "low",
+   "warnings": ["La slide de Billy Crain : joue-la au bottleneck sur le canal B, ou imite-la avec des glissés et des bends."],
+   "sources": [
+    { "title": "Wikipedia: (If You're Not in It for Love) I'm Outta Here!", "url": "https://en.wikipedia.org/wiki/(If_You%27re_Not_in_It_for_Love)_I%27m_Outta_Here!" },
+    { "title": "Sessiondays: Shania Twain, (If You're Not In It For Love) I'm Outta Here!", "url": "https://sessiondays.com/?p=115095" }
+   ]
+  }
+ ]
+}

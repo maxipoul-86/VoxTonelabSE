@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "527bdc48-12a8-4ead-b17f-ac888f679468",
+   "createdAt": "2026-10-20T20:22:00.000Z",
+   "source": "manual",
+   "request": { "song": "Les p'tits bars de la Beauce", "artist": "Flo Gagné", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Non documentée (aucune source trouvée pour cette chanson)",
+    "amp": "Non documenté. Country de bar à la honky-tonk : probablement une Tele claire dans un ampli Fender et un petit tweed poussé pour les solos",
+    "effects": "Probablement un delay slapback, une reverb à ressort et une compression légère (selon le style, non documenté)",
+    "tuning": "Standard (probablement)",
+    "notes": "Aucune source trouvée sur cette chanson, son enregistrement ni l'équipement. Son bâti pour une chanson country de bar québécoise."
+   },
+   "pedal": {
+    "name": "BEAUCE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 6.5, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un blackface clair et compressé, au micro chevalet en single, pour le shuffle ou le two-step des couplets : basse alternée sur les cordes graves et accord sur le contretemps. Canal B : un petit tweed qui craque pour le solo et les fills honky-tonk; monte la tonalité à 9. Hybrid picking et petits bends à la pedal steel, c'est le son des p'tits bars.",
+   "why": "Le son country de bar, c'est une Tele au micro chevalet dans un Fender clair avec un compressor et un slapback court : du twang qui claque sans saturer. Pour le solo, un tweed de style Deluxe poussé donne du grain et du sustain tout en gardant le côté country.",
+   "confidence": "low",
+   "warnings": ["Aucune source sur la guitare de cette chanson : si l'arrangement est surtout au violon ou au clavier, reste sur A pour le rythme et utilise B seulement pour un court fill."],
+   "sources": []
+  }
+ ]
+}

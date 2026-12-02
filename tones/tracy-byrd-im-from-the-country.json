@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "364c577a-f4c0-4205-95a5-5102252d6294",
+   "createdAt": "2026-10-20T20:22:00.000Z",
+   "source": "manual",
+   "request": { "song": "I'm from the Country", "artist": "Tracy Byrd", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Larry Byrom à la guitare électrique sur la pièce-titre (crédits de la compilation Keepers); Brent Mason, Steve Gibson et Randy Scruggs aussi à l'électrique sur l'album",
+    "amp": "Non documenté. Son de session de Nashville de la fin des années 90 : crunch country-rock",
+    "effects": "Compression, slapback court, reverb légère (style, non documenté)",
+    "tuning": "Standard",
+    "notes": "Pièce-titre de I'm from the Country (1998). Un blues de douze mesures rapide, avec guitare électrique, fiddle et quelques touches d'orgue Hammond."
+   },
+   "pedal": {
+    "name": "COUNTR",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 5.5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 7.5, "nr": 2.4 },
+    "channelB": { "amp": "UK BLUES", "cabinet": "UK H30 4x12", "gain": 7, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3, "manual": 5, "mode": 1 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets : le shuffle blues de douze mesures sur les cordes graves, palm mute léger et accents sur le contretemps. Canal B pour le solo et les réponses au fiddle : bends, double stops et un peu de chicken pickin'. Monte le tone à 9 pour le solo.",
+   "why": "Un blues country rapide de Nashville : un Bassman tweed poussé donne le rythme gras qui roule, et un crunch de style JTM45 mord pour le solo. Le simple bobinage garde le twang de la Tele, avec un peu plus de gain pour compenser la sortie plus faible. Compressor et slapback court comme sur les disques de session de l'époque.",
+   "confidence": "low",
+   "warnings": [],
+   "sources": [
+    { "title": "Wikipedia: I'm from the Country", "url": "https://en.wikipedia.org/wiki/I%27m_from_the_Country" },
+    { "title": "Wikipedia: I'm from the Country (song)", "url": "https://en.wikipedia.org/wiki/I%27m_from_the_Country_(song)" },
+    { "title": "Wikipedia: Keepers: Greatest Hits", "url": "https://en.wikipedia.org/wiki/Keepers:_Greatest_Hits" }
+   ]
+  }
+ ]
+}

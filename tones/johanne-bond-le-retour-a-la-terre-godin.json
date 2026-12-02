@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "f5254aa4-eb2b-4642-9619-f4a92e2e7372",
+   "createdAt": "2026-10-20T20:26:00.000Z",
+   "source": "manual",
+   "request": { "song": "Le retour à la terre", "artist": "Johanne Bond", "part": "Couplets et refrains (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté (aucune source trouvée pour cette chanson ni pour l'interprète)",
+    "amp": "Non documenté",
+    "effects": "Non documenté",
+    "tuning": "Standard (probablement)",
+    "notes": "Aucune source trouvée pour cette chanson ni pour une chanteuse nommée Johanne Bond. Son bâti pour une chanson country-folk de party, comme le titre le laisse deviner."
+   },
+   "pedal": {
+    "name": "RTERRE G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC15", "cabinet": "VOX AC15", "gain": 3, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC15TB", "cabinet": "VOX AC15", "gain": 4.5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A : les couplets et les refrains en accords grattés, attaque légère. Canal B : le lead, avec un peu plus de grain, de middle et de volume. Sans solo de guitare documenté, joue sur B un riff d'intro, des fills entre les lignes de voix et le break instrumental. Si c'est plus folk que country, reste surtout sur A avec des fills discrets. Si ça larsen avec le compressor, baisse COMP Sens à 2,5.",
+   "why": "Même recette AC15 que la version Tele, ajustée pour le piezo : un point de gain en moins, treble et presence baissés et middle montés pour adoucir le côté nasillard, un compressor léger pour le sustain des notes et plus de volume de canal. Le canal B a un demi-point de volume de plus pour que le lead ressorte sans sauter. L'égalisation de la guitare reste à plat ; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Chanson et interprète introuvables dans les sources : vérifie le style de l'original avant le show."],
+   "sources": []
+  }
+ ]
+}

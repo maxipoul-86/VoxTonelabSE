@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "abb6db47-6443-41a4-9674-78c478b2748f",
+   "createdAt": "2026-10-20T20:16:00.000Z",
+   "source": "manual",
+   "request": { "song": "Vole colombe", "artist": "Lévis Bouliane", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté",
+    "amp": "Non documenté",
+    "effects": "Non documenté. Probablement un slapback court et de la reverb à ressort, le son country québécois classique",
+    "tuning": "Standard",
+    "notes": "Chanson de Lévis Bouliane, répertoriée dans sa discographie. Aucune information trouvée sur l'année, l'arrangement ou les musiciens."
+   },
+   "pedal": {
+    "name": "COLOMB",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 6, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour le rythme : accords francs au micro chevalet et basse alternée. Canal B pour les fills et le solo : un AC30 Top Boost avec du mordant, pour des licks country en double cordes et de petits bends. Si la trame n'a pas de solo de guitare, utilise B pour les refrains.",
+   "why": "Sans information sur l'enregistrement, c'est la recette country québécoise classique : un Fender clean au micro chevalet en simple bobinage pour le twang, et un AC30 Top Boost un peu poussé pour les fills. Le slapback court et la spring reverb donnent le son country sans brouiller le jeu.",
+   "confidence": "low",
+   "warnings": ["Chanson non documentée : son bâti d'après le style de Lévis Bouliane. Écoute la trame et ajuste le gain du canal B selon qu'il y a un solo ou non."],
+   "sources": [
+    { "title": "Letras : Lévis Bouliane", "url": "https://www.letras.com.br/levis-bouliane" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "7101576e-05db-4fe8-adfc-a360c6a2f169",
+   "createdAt": "2026-10-20T20:20:00.000Z",
+   "source": "manual",
+   "request": { "song": "Maudite boisson", "artist": "Gérald Poulin", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté",
+    "amp": "Non documenté",
+    "effects": "Non documenté. Probablement un slapback et de la reverb, le son country de taverne",
+    "tuning": "Standard",
+    "notes": "Chanson country sur le thème de la boisson. Aucune source trouvée sur la chanson ou l'enregistrement; l'interprète est celui indiqué dans la playlist."
+   },
+   "pedal": {
+    "name": "BOISSN",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "channelB": { "amp": "UK BLUES", "cabinet": "UK H30 4x12", "gain": 6.5, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets : un Bassman qui grogne juste assez, palm mute léger, basse alternée et accords sur le contretemps. Canal B pour les fills et le solo : un crunch de style JTM45 plus épais, pour des bends et des double cordes honky-tonk. Monte le tone de la guitare à 9 pour le solo si ça manque de claquant.",
+   "why": "Une chanson country de taverne veut un rythme graveleux mais lisible : un Bassman tweed au micro chevalet en simple bobinage fait le travail. Le crunch de style JTM45 du canal B épaissit les leads sans tomber dans le rock. Le slapback et une touche de spring reverb gardent le côté country.",
+   "confidence": "low",
+   "warnings": ["Ni la chanson ni l'interprète n'ont pu être documentés : son country de party, à ajuster à l'écoute de la trame."],
+   "sources": []
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "ab4b0101-5971-419a-867e-a24885909114",
+   "createdAt": "2026-10-20T20:44:00.000Z",
+   "source": "manual",
+   "request": { "song": "Wagon Wheel", "artist": "Darius Rucker", "part": "Couplets acoustiques (A) / Fills et solo électrique (B)" },
+   "original": {
+    "guitar": "Arrangement mené par la guitare acoustique, avec violon, banjo et mandoline ; guitares électriques par des musiciens de session (non crédités dans les sources trouvées)",
+    "amp": "Non documenté. Électrique : son clean nashvillien moderne, ampli de style Fender",
+    "effects": "Non documentés. Pour l'électrique : compressor, slapback, reverb à ressort (style du genre)",
+    "tuning": "Standard",
+    "notes": "Tiré de True Believers (mai 2013), réalisé par Frank Rogers, enregistré à Blackbird Studios, au Pool House et à Charleston Sound. Voix d'accompagnement de Lady Antebellum."
+   },
+   "pedal": {
+    "name": "WAGON G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x10", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "AC15TB", "cabinet": "VOX AC30", "gain": 4, "vrGain": 5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 130, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A : la chanson repose sur une guitare acoustique grattée, et le piezo sonne déjà comme une acoustique, bien plus que le clean de la Tele. Gratte la progression de quatre accords avec un va-et-vient léger et régulier. Canal B : les fills et le solo, avec un peu de gain ; allume DELAY pour le slapback en passant sur B. Laisse de la place au violon et au banjo : licks courts, double stops et bends façon pedal steel. Si ça larsen, descends COMP Sens à 2,5.",
+   "why": "Le piezo est la meilleure source pour la partie acoustique principale : un Fender blackface très clean, avec treble et presence baissés et middle montés pour adoucir le côté nasillard, et plus de volume de canal pour compenser la sortie plus faible. Le compressor du slot PEDAL, le même que sur la Tele, égalise le grattage. Sur B, l'AC15TB qui casse à peine donne un peu de mordant aux fills.",
+   "confidence": "low",
+   "warnings": ["Les fills et le solo électriques sonneront plus acoustiques qu'avec une Telecaster : un piezo ne reproduit pas le twang d'un micro magnétique."],
+   "sources": [
+    { "title": "Wikipedia: True Believers (Darius Rucker album)", "url": "https://en.wikipedia.org/wiki/True_Believers_(Darius_Rucker_album)" },
+    { "title": "Songfacts: Wagon Wheel", "url": "https://dev-www.songfacts.com/facts/darius-rucker/wagon-wheel" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "972a2a75-188d-43aa-855e-ee264198fab5",
+   "createdAt": "2026-10-20T20:20:00.000Z",
+   "source": "manual",
+   "request": { "song": "Si j'étais millionnaire", "artist": "Lucie Marotte", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Version de Lucie Marotte (suivie par le karaoké) : non documentée. Les Classels (1970) : guitaristes et guitares non documentés. Original de CCR : John Fogerty, guitare non confirmée pour cette pièce",
+    "amp": "Non documenté. Époque CCR : amplis Kustom (non confirmé pour cette chanson)",
+    "effects": "Aucun effet notable documenté; reverb légère (style)",
+    "tuning": "Standard",
+    "notes": "Adaptation française de « Bad Moon Rising » de Creedence Clearwater Revival (John Fogerty, 1969), popularisée au Québec par Les Classels en 1970. La version suivie ici est la reprise de Lucie Marotte; son arrangement n'est pas documenté. Le riff d'intro en accords et le petit solo viennent de la version de CCR (voir aussi le son « Bad Moon Rising » de CCR dans la bibliothèque)."
+   },
+   "pedal": {
+    "name": "MILLIO",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 6.5, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour le riff d'intro et les couplets : un tweed qui craque à peine, accords francs et rythme qui avance, à la manière de CCR. Canal B pour le petit solo : plus de gain et de middle, avec un léger saut de volume voulu pour passer au-dessus de la bande. Attaque avec le médiator près du chevalet pour le claquant.",
+   "why": "La chanson vient de « Bad Moon Rising », un rock roots au son clair qui craque un peu, avec de la spring reverb. Un Bassman en léger crunch sur des micros splittés au chevalet donne ce mordant sans saturer; le canal B pousse juste assez pour le solo. Aucune source ne documente l'équipement des Classels ni de Lucie Marotte.",
+   "confidence": "low",
+   "warnings": ["L'équipement des Classels et l'arrangement de Lucie Marotte ne sont pas documentés : son bâti à partir du style de la version de CCR."],
+   "sources": [
+    { "title": "Bide & Musique : Si j'étais millionnaire (Les Classels)", "url": "https://www.bide-et-musique.com/song/27353.html" },
+    { "title": "La Boîte à chansons : Les Classels, Si j'étais millionnaire", "url": "https://www.boiteachansons.net/en/partitions/les-classels/si-j-etais-millionnaire" },
+    { "title": "Karaoké CDG Québec : Lucie Marotte", "url": "https://www.karaokecdgquebec.com/fr/component/mymuse/product/20379-cd-g/cd-g-francais/lucie-marotte/64340-lucie-marotte" }
+   ]
+  }
+ ]
+}

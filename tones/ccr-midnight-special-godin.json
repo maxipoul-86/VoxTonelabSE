@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "05065a3e-1a7a-4d44-bf45-2f2ed3167cdf",
+   "createdAt": "2026-10-20T20:20:00.000Z",
+   "source": "manual",
+   "request": { "song": "Midnight Special", "artist": "Creedence Clearwater Revival", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "John Fogerty; à partir de Willy and the Poor Boys, il aurait enregistré surtout avec ses deux Les Paul Custom (humbuckers), dont une modifiée en 3/4 avec un Bigsby (selon Equipboard)",
+    "amp": "Non documenté pour cette chanson (Fogerty jouait presque seulement sur des Kustom à l'époque)",
+    "effects": "Aucun effet notable; un peu de reverb de studio (non documenté)",
+    "tuning": "Probablement standard",
+    "notes": "Reprise de la chanson folk traditionnelle associée à Lead Belly, sur Willy and the Poor Boys (1969). Rythmique swamp-rock mi-tempo, avec des fills de guitare et un solo."
+   },
+   "pedal": {
+    "name": "MIDNIT G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 4, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 6, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour la rythmique des couplets : étouffe légèrement et gratte un peu plus doucement qu'avec la Tele, le piezo claque vite. Canal B pour les fills et le solo, avec un peu plus de volume pour passer devant. Le compressor (PEDAL) donne du sustain aux notes du solo; si ça larsen, descends COMP Sens à 2,5. L'EQ de la guitare reste à plat.",
+   "why": "Même recette tweed et AC30 que la version Tele, ajustée pour le piezo : un point de gain en moins, treble et presence baissés et middle montés pour adoucir l'attaque, plus de volume de canal, et un compressor léger à la place du sustain des humbuckers.",
+   "confidence": "low",
+   "warnings": ["Un piezo ne reproduit pas tout à fait le grain et le corps d'un micro magnétique : ça sonnera plus brillant et plus acoustique, avec une attaque plus sèche. Ça va bien pour la rythmique, un peu moins pour les leads plus saturés."],
+   "sources": [
+    { "title": "Wikipedia: Willy and the Poor Boys", "url": "https://en.wikipedia.org/wiki/Willy_and_the_Poor_Boys" },
+    { "title": "Equipboard: Creedence Clearwater Revival, Willy and the Poor Boys", "url": "https://equipboard.com/albums/creedence-clearwater-revival-willy-and-the-poor-boys" },
+    { "title": "Grunge: CCR made Midnight Special a classic cover", "url": "https://www.grunge.com/2230735/creedence-clearwater-revival-midnight-special-classic-cover/" }
+   ]
+  }
+ ]
+}

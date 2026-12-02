@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "2ec75195-d312-4ea3-b8bf-3b00e2ccbd29",
+   "createdAt": "2026-10-20T20:18:00.000Z",
+   "source": "manual",
+   "request": { "song": "Twist and Shout", "artist": "The Beatles", "part": "Couplets, montée et finale (A) / Riff et break (B)" },
+   "original": {
+    "guitar": "George Harrison, Gretsch Duo Jet de 1957 ; John Lennon, Rickenbacker 325 (une Gibson J-160E selon certains fans)",
+    "amp": "Vox AC30 pour Harrison et Vox AC15 pour Lennon (selon Guitar World, pour les sessions de Please Please Me)",
+    "effects": "Aucun",
+    "tuning": "Standard",
+    "notes": "Enregistré le 11 février 1963 aux studios EMI (Abbey Road), à la toute fin de la journée d'enregistrement de Please Please Me, avec la voix éraillée de Lennon. La chanson a été popularisée par les Isley Brothers."
+   },
+   "pedal": {
+    "name": "SHOUT",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC15TB", "cabinet": "VOX AC15", "gain": 5.5, "vrGain": 6, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 7, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": false, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : le riff à la « La Bamba » des couplets en accords secs et bien rythmés, et aussi la montée « Ahh... » et la finale : attaque plus fort au médiator pour qu'elles poussent. Canal B : le son lead, plus de gain et de middle et un demi-point de volume. Il n'y a pas de vrai solo de guitare sur le disque : sers-toi de B pour la petite descente d'intro, les fills entre les phrases de Lennon et le break instrumental, où tu peux jouer le riff en notes simples ou en double-stops. Le son vient de l'énergie de la prise live.",
+   "why": "En 1963, les Beatles jouaient des guitares à micros simples dans des Vox AC15 et AC30 poussés juste assez pour craquer. L'AC15TB donne la rythmique de Lennon sur A ; l'AC30TB de Harrison, plus gras, avec plus de gain et de middle, fait ressortir les notes simples sur B. Pas d'effets, comme sur le disque : le son est brut et direct.",
+   "confidence": "medium",
+   "warnings": [],
+   "sources": [
+    { "title": "Guitar World: How the Beatles crafted the guitar and bass tones that forever changed the sound of rock music", "url": "https://www.guitarworld.com/features/the-beatles-guitar-bass-tones-legacy" },
+    { "title": "The Beatles Bible forum: Gibson J-160E", "url": "https://www.beatlesbible.com/fab-forum/recording-and-musicology/gibson-j-160e/" }
+   ]
+  }
+ ]
+}

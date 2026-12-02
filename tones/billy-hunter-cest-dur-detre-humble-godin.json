@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "5aed8257-c7b9-4e78-aba6-7541db33798a",
+   "createdAt": "2026-10-20T20:22:00.000Z",
+   "source": "manual",
+   "request": { "song": "C'est dur d'être humble", "artist": "Billy Hunter", "part": "Couplets et refrains (A) / Fills et lead (B)" },
+   "original": {
+    "guitar": "Non documenté pour la version de Billy Hunter. L'original de Mac Davis est probablement porté par une guitare acoustique et un band country",
+    "amp": "Non documenté",
+    "effects": "Non documenté (probablement de la reverb seulement)",
+    "tuning": "Standard",
+    "notes": "Version française de « It's Hard to Be Humble » de Mac Davis (1980), une chanson country humoristique. Aucune source trouvée ne documente cette version ni l'interprète Billy Hunter."
+   },
+   "pedal": {
+    "name": "HUMBLE G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9.5, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A : la rythmique country des couplets et des refrains, en boom-chick ou en accords grattés ; c'est le son qui se rapproche le plus de l'acoustique de l'original. Canal B : le lead, un clean plus fort avec plus de grain et de middle. Pas de solo de guitare documenté : sers-toi de B pour un petit riff d'intro, les fills entre les phrases de la voix et la pause instrumentale (si elle est au fiddle ou au piano, rejoue-la à la guitare). Garde ça rebondissant, la voix passe en premier. Si ça larsen avec le compressor, baisse COMP Sens à 2,5.",
+   "why": "L'original est probablement acoustique, alors le piezo est un bon choix. Même recette que la version Tele (BLACK 2x12 clean sur A, le même ampli plus poussé pour le lead sur B), ajustée : un point de gain en moins, treble et presence baissés et middle montés pour adoucir le côté nasillard, un compressor léger et plus de volume de canal. L'égalisation de la guitare reste à plat ; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["L'interprète (Billy Hunter) n'a pas pu être vérifié dans les sources."],
+   "sources": []
+  }
+ ]
+}

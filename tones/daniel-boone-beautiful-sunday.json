@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "42d2e924-3878-47ac-9500-cd7f5c725dbc",
+   "createdAt": "2026-10-20T20:34:00.000Z",
+   "source": "manual",
+   "request": { "song": "Beautiful Sunday", "artist": "Daniel Boone", "part": "Grattage clean, couplets et refrains (A) / Intro et fills (B)" },
+   "original": {
+    "guitar": "Non documenté ; l'arrangement est mené par le piano de Daniel Boone, probablement avec des guitares acoustiques grattées",
+    "amp": "Non documenté",
+    "effects": "Non documentés",
+    "tuning": "Standard",
+    "notes": "Écrite par Daniel Boone et Rod McQueen, réalisée par Larry Page, parue en 1972 sur Penny Farthing (Mercury aux États-Unis) ; 15e au Billboard Hot 100. Une chanson pop enjouée et sautillante."
+   },
+   "pedal": {
+    "name": "SUNDAY",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x10", "gain": 3, "vrGain": 5, "treble": 6, "middle": 5, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC15", "cabinet": "VOX AC15", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : la chanson repose sur un grattage enjoué ; un clean très propre, les deux micros splittés en simple bobinage, et le compressor (PEDAL) qui égalise les coups. Gratte en va-et-vient régulier, avec l'accent sur les temps 2 et 4, dans les couplets comme dans les refrains. Canal B : le lead. Le disque n'a pas de solo de guitare : joue la mélodie du refrain en notes simples dans l'intro et le pont instrumental, et de petits fills entre les lignes de voix. Plus de middle et un demi-point de volume de plus pour passer devant le piano ; le compressor reste allumé sur les deux canaux et donne du sustain aux notes.",
+   "why": "Une chanson pop de 1972 menée par le piano et le grattage : sans guitariste acoustique dans le groupe, un grattage clean et compressé dans un ampli très clean couvre la partie principale, les micros splittés en position du milieu donnent la source la moins « électrique », et une reverb de pièce légère ajoute de l'air. Pour le lead, l'AC15 du canal B, poussé juste au bord de la saturation avec plus de middle, donne une mélodie ronde et chantante qui reste dans l'esprit pop léger de la chanson, sans distorsion.",
+   "confidence": "low",
+   "warnings": ["Aucune source ne documente les guitares du disque : le son est bâti selon le style. La chanson a très peu de guitare en avant : le canal A remplit l'arrangement avec la trame, et le lead du canal B est un ajout, pas une partie du disque.", "Si le disque a des guitares acoustiques, la pédale donne un grattage d'électrique clean, pas un vrai son d'acoustique : la Godin (piezo) s'en approche plus naturellement."],
+   "sources": [
+    { "title": "Wikipedia: Beautiful Sunday (song)", "url": "https://en.wikipedia.org/wiki/Beautiful_Sunday_(song)" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "f2745d41-302d-4491-8432-21235ca845e0",
+   "createdAt": "2026-10-20T20:04:00.000Z",
+   "source": "manual",
+   "request": { "song": "Un coin du ciel", "artist": "Marcel Martel", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Accompagnement de guitare dépouillé (selon le Panthéon des auteurs et compositeurs canadiens); guitariste et instrument non crédités, probablement une guitare acoustique",
+    "amp": "Non documenté",
+    "effects": "Aucun documenté",
+    "tuning": "Standard",
+    "notes": "Écrite et enregistrée par Marcel Martel en 1952 (78 tours Apex), peu après sa sortie du sanatorium. Ballade country-western à la voix nasillarde, dans l'esprit de Jimmie Rodgers et Hank Williams. Renée Martel en a fait un grand succès en 1981. Intronisée au Panthéon des auteurs et compositeurs canadiens en 2018. Le fichier de la playlist est une trame karaoké."
+   },
+   "pedal": {
+    "name": "CIEL",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC15", "cabinet": "VOX AC15", "gain": 3.5, "vrGain": 5, "treble": 6, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5.5, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "neck", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour l'accompagnement : micro manche en simple bobinage, grattage léger avec une basse alternée, comme sur les vieux 78 tours. Canal B pour les fills et le solo : un tweed qui se réchauffe sous les doigts. Si la trame suit l'arrangement plus complet de Renée Martel (1981), utilise B pour les phrases de guitare entre les couplets.",
+   "why": "Le disque original est une guitare dépouillée derrière la voix : un AC15 clean au micro manche en simple bobinage donne un son chaud mais défini, proche d'une guitare amplifiée des années 50. Le tweed du canal B ajoute un peu de grain et de middle pour que les fills ressortent du mix. Juste une spring reverb, rien d'autre.",
+   "confidence": "low",
+   "warnings": ["L'accompagnement de 1952 est probablement acoustique : la Godin (programme CIEL G) sera plus proche pour le rythme."],
+   "sources": [
+    { "title": "Canadian Songwriters Hall of Fame: Un coin du ciel", "url": "https://www.cshf.ca/song/un-coin-du-ciel/" },
+    { "title": "SOCAN Magazine: Canadian Songwriters Hall of Fame to induct Marcel Martel's Un coin du ciel", "url": "https://www.socanmagazine.ca/news/canadian-songwriters-hall-of-fame-to-induct-marcel-martels-un-coin-du-ciel" }
+   ]
+  }
+ ]
+}

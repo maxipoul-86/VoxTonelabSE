@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "83750f19-9581-445d-8273-83c93f5ae03e",
+   "createdAt": "2026-10-20T20:29:00.000Z",
+   "source": "manual",
+   "request": { "song": "Mountain Music", "artist": "Alabama", "part": "Couplets (A) / Riffs et solo (B)" },
+   "original": {
+    "guitar": "Jeff Cook à la guitare lead (et au fiddle) selon les crédits de l'album; modèle de guitare non documenté",
+    "amp": "Non documenté. Son country-rock sudiste du début des années 80",
+    "effects": "Reverb de studio (non documenté)",
+    "tuning": "Standard",
+    "notes": "Pièce-titre de Mountain Music (1982), enregistrée à The Music Mill à Nashville, réalisée par Alabama et Harold Shedd. Selon Randy Owen, le solo de batterie laisse à Jeff Cook le temps de passer de la guitare au fiddle."
+   },
+   "pedal": {
+    "name": "MOUNT G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "UK BLUES", "cabinet": "UK H30 4x12", "gain": 4.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "UK 68P", "cabinet": "UK H30 4x12", "gain": 6, "vrGain": 6, "treble": 5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3, "manual": 5, "mode": 1 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Pour l'intro lente, baisse le volume de la guitare à 7. Canal A pour les couplets rapides : rythme crunch qui roule; le piezo a une attaque sèche, gratte un peu plus doucement qu'avec la Tele. Canal B pour les riffs et la partie instrumentale, avec plus de gain et de middle. Le compressor aide le sustain; s'il feedback, descends Sens à 2,5.",
+   "why": "Même recette JTM45 et Plexi que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés et middle montés pour adoucir le côté nasillard, plus de volume de canal pour compenser la sortie plus faible, et un compressor léger pour le sustain. L'EQ de la guitare reste à plat.",
+   "confidence": "low",
+   "warnings": ["La guitare et l'ampli de Jeff Cook sur cette pièce ne sont pas documentés : son bâti selon le style.", "Un piezo ne reproduit pas le crunch épais d'un humbucker : les riffs rock sonneront plus brillants et plus légers que sur le disque."],
+   "sources": [
+    { "title": "Wikipedia: Mountain Music (Alabama album)", "url": "https://en.wikipedia.org/wiki/Mountain_Music_(Alabama_album)" },
+    { "title": "American Songwriter: On this day in 1982, Alabama released Mountain Music", "url": "https://americansongwriter.com/on-this-day-in-1982-alabama-released-a-no-1-hit-that-took-three-years-to-write-and-features-a-few-appalachian-references/?nb=1" }
+   ]
+  }
+ ]
+}

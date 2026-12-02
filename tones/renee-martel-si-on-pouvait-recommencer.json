@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "74184ffd-f822-4928-881a-b1c54e15efcc",
+   "createdAt": "2026-10-20T20:08:00.000Z",
+   "source": "manual",
+   "request": { "song": "Si on pouvait recommencer", "artist": "Renée Martel", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté",
+    "amp": "Non documenté",
+    "effects": "Non documenté. Probablement de la reverb de studio, comme sur les ballades country de l'époque",
+    "tuning": "Standard",
+    "notes": "Un des succès country de Renée Martel des années 70 et 80; la compilation Mes 25 plus grands succès country crédite Gibbson et Martel comme auteurs (probablement une adaptation française). Ballade country au tempo moyen. La date de première parution n'a pas été trouvée."
+   },
+   "pedal": {
+    "name": "RECOMM",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8, "nr": 2 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 6, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 7, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "both", "coils": "humbucker", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets : position du milieu en humbucker, accords arpégés ou grattage doux. Canal B pour le solo et les fills, un Bassman qui grogne un peu : joue des phrases lentes avec des bends à la steel guitar. La pédale d'expression contrôle le volume : pour imiter une steel, attaque la note avec le volume au minimum puis monte-le doucement.",
+   "why": "Une ballade country demande un clean chaud et rond : un Fender blackface en humbucker sur la position du milieu donne de la douceur sans perdre la définition. Le Bassman du canal B ajoute du middle et un peu de grain pour que le solo chante. Une plate reverb légère rappelle les productions des années 70.",
+   "confidence": "low",
+   "warnings": ["Ni l'équipement ni l'arrangement original ne sont documentés : son bâti pour une ballade country de Renée Martel, où la guitare accompagne surtout la voix."],
+   "sources": [
+    { "title": "Deezer : Renée Martel, Mes 25 plus grands succès country", "url": "https://www.deezer.com/album/65382022" },
+    { "title": "CTV News: Quebec country singer Renée Martel dies at age 74", "url": "https://www.ctvnews.ca/montreal/article/quebec-country-singer-renee-martel-dies-at-age-74/" }
+   ]
+  }
+ ]
+}

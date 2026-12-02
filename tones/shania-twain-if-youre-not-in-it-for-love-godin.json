@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "657188b7-f176-4b2f-b2c1-7fe1e402ab3f",
+   "createdAt": "2026-10-20T20:02:00.000Z",
+   "source": "manual",
+   "request": { "song": "If You're Not in It for Love (I'm Outta Here!)", "artist": "Shania Twain", "part": "Couplets et riff (A) / Solo (B)" },
+   "original": {
+    "guitar": "Dan Huff et Brent Rowan aux guitares électriques (Rowan crédité au solo selon Sessiondays), Billy Crain à la slide, Larry Byrom à l'acoustique, Paul Franklin à la pedal steel (selon les notes de pochette citées par Wikipedia)",
+    "amp": "Non documenté. Production de Mutt Lange au milieu des années 90 : crunch country-rock serré et poli",
+    "effects": "Non documentés; probablement un delay court et une petite pièce, le son de studio de l'époque",
+    "tuning": "Standard",
+    "notes": "Quatrième extrait de The Woman in Me, sorti le 15 novembre 1995; écrit par Shania Twain et Mutt Lange, réalisé par Lange. Fiddle, harmonica et handclaps dans l'arrangement."
+   },
+   "pedal": {
+    "name": "OUTTA G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 4.5, "vrGain": 5.5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "channelB": { "amp": "UK BLUES", "cabinet": "UK H30 4x12", "gain": 5.5, "vrGain": 6, "treble": 5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour le riff et les couplets : palm mute et coupures nettes. Le piezo a une attaque sèche, alors gratte un peu plus doucement qu'avec la Tele. Canal B pour le solo, avec un peu plus de gain et de middle. Le compressor donne du sustain aux notes tenues; si ça larsen, descends COMP Sens à 2,5.",
+   "why": "Même recette que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés et middle montés pour adoucir le côté nasillard, plus de volume de canal pour compenser la sortie plus faible. Le compressor remplace l'overdrive, qui devient criard sur un piezo. L'EQ de la guitare reste à plat.",
+   "confidence": "low",
+   "warnings": ["Un piezo ne peut pas reproduire complètement le crunch épais d'un micro magnétique : attends-toi à une attaque plus brillante et plus acoustique. Le riff sonnera plus léger que sur le disque.","La slide de Billy Crain : imite-la avec des glissés et des bends sur le canal B."],
+   "sources": [
+    { "title": "Wikipedia: (If You're Not in It for Love) I'm Outta Here!", "url": "https://en.wikipedia.org/wiki/(If_You%27re_Not_in_It_for_Love)_I%27m_Outta_Here!" },
+    { "title": "Sessiondays: Shania Twain, (If You're Not In It For Love) I'm Outta Here!", "url": "https://sessiondays.com/?p=115095" }
+   ]
+  }
+ ]
+}

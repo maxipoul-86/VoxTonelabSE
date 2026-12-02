@@ -10,6 +10,7 @@
   "scripts": {
     "dev": "vite --host",
     "build": "tsc && vite build",
+    "build:single": "tsc && vite build --mode single",
     "preview": "vite preview --host",
     "typecheck": "tsc",
     "test": "vitest run",

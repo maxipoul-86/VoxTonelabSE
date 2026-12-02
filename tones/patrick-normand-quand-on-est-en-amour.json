@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "8fe0ba4d-5ffd-4b59-bbe0-7b664d266e0a",
+   "createdAt": "2026-10-20T20:04:00.000Z",
+   "source": "manual",
+   "request": { "song": "Quand on est en amour", "artist": "Patrick Norman", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Non documenté pour l'enregistrement. Patrick Norman est reconnu comme guitariste, mais les sources trouvées ne disent pas qui joue la guitare sur le disque ni avec quoi",
+    "amp": "Non documenté. Ballade country-pop du milieu des années 80 : guitare électrique clean, probablement très propre",
+    "effects": "Probablement chorus et reverb, typiques des ballades de l'époque (non documenté)",
+    "tuning": "Standard",
+    "notes": "Chanson-titre de l'album Quand on est en amour (1984, étiquette Star), vendu à plus de 250 000 exemplaires ; chanson de l'année au gala Métrostar de 1986. Écrite par Yvon Éthier (le vrai nom de Patrick Norman) et Robert Laurin selon les sources."
+   },
+   "pedal": {
+    "name": "ENAMOU",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8, "nr": 2 },
+    "channelB": { "amp": "BOUTIQUE OD", "cabinet": "BLACK 2x12", "gain": 6, "vrGain": 6, "treble": 6, "middle": 6.5, "bass": 5, "presence": 6, "volume": 7, "nr": 2.4 },
+    "pedal": { "on": false, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": true, "type": "STEREO CHORUS", "params": { "speed": 0.8, "depth": 4, "manual": 5, "mix": 3.5 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 380, "feedback": 2, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "neck", "coils": "humbucker", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : les arpèges et les accords clairs des couplets, avec un chorus léger. Joue doux et laisse sonner les cordes. Canal B : le solo mélodique, plus chantant et avec plus de sustain. Écrase DELAY pour le solo (380 ms, quelques répétitions) et coupe-le après. Si B ressort trop ou pas assez dans le mix, ajuste son volume par demi-point.",
+   "why": "Une ballade country-pop des années 80 demande un clean riche avec un peu de chorus : le BLACK 2x12 au micro manche en humbucker donne un son chaud et rond. Pour le solo, l'overdrive de style Dumble chante sans devenir agressif, et un delay modéré ajoute de l'espace comme sur les disques de l'époque.",
+   "confidence": "low",
+   "warnings": ["Les sources trouvées ne documentent ni l'équipement ni le guitariste du disque : le chorus et le delay sont choisis selon le style de l'époque. Coupe le chorus (MOD) si l'original sonne plus sec.", "L'artiste s'écrit Patrick Norman (pas « Normand »)."],
+   "sources": [
+    { "title": "Wikipedia: Patrick Norman (singer)", "url": "https://en.wikipedia.org/wiki/Patrick_Norman_(singer)" },
+    { "title": "L'Encyclopédie canadienne : Patrick Norman", "url": "https://thecanadianencyclopedia.ca/en/article/patrick-norman-emc" },
+    { "title": "Noovo Moi : Patrick Norman, Quand on est en amour (performance)", "url": "https://www.noovomoi.ca/en-vedette/patrick-norman-quand-on-est-en-amour-voir-la-performance.html" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "95de1ba5-b7e5-4b5e-83f1-77841125bbf7",
+   "createdAt": "2026-10-20T20:24:00.000Z",
+   "source": "manual",
+   "request": { "song": "I Saw Her Standing There", "artist": "The Beatles", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "George Harrison, Gretsch Duo Jet de 1957 (le solo) ; John Lennon, Rickenbacker 325 (une Gibson J-160E selon certains fans)",
+    "amp": "Vox AC30 pour Harrison et Vox AC15 pour Lennon (selon Guitar World, pour les sessions de Please Please Me)",
+    "effects": "Aucun",
+    "tuning": "Standard",
+    "notes": "Enregistré le 11 février 1963 aux studios EMI (Abbey Road), la chanson qui ouvre Please Please Me, avec le décompte de Paul au début. Le solo est joué par George Harrison."
+   },
+   "pedal": {
+    "name": "SAWHER G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC15TB", "cabinet": "VOX AC15", "gain": 4.5, "vrGain": 5.5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 6, "vrGain": 6, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": false, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A : la rythmique rock 'n' roll des couplets ; le piezo a une attaque sèche, alors gratte un peu moins fort qu'avec la Tele et étouffe légèrement. Canal B : le solo de George, avec plus de gain, de middle et un petit boost de volume. Le compressor aide les notes du solo à tenir ; si ça larsen, descends COMP Sens à 2,5.",
+   "why": "Même recette Vox que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés et middle montés pour adoucir le côté nasillard, un compressor léger pour le sustain et plus de volume de canal pour compenser la sortie plus faible. L'égalisation de la guitare reste à plat ; tout se règle sur le Tonelab.",
+   "confidence": "medium",
+   "warnings": ["Le son des Beatles vient de guitares électriques à micros magnétiques dans des Vox qui craquent : un piezo sonnera plus brillant et plus acoustique, avec moins de grain dans le crunch. Gratte plus doucement pour éviter que ça grésille."],
+   "sources": [
+    { "title": "Wikipedia: I Saw Her Standing There", "url": "https://en.wikipedia.org/wiki/I_Saw_Her_Standing_There" },
+    { "title": "Guitar World: How the Beatles crafted the guitar and bass tones that forever changed the sound of rock music", "url": "https://www.guitarworld.com/features/the-beatles-guitar-bass-tones-legacy" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "18f135cd-202a-4512-a94f-2a17310759b0",
+   "createdAt": "2026-10-20T20:16:00.000Z",
+   "source": "manual",
+   "request": { "song": "Ma blonde", "artist": "Irvin Blais", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Non documentée (aucune source trouvée pour cette chanson)",
+    "amp": "Non documenté. Country québécois : probablement un ampli Fender clair pour le rythme et un tweed un peu poussé pour les solos",
+    "effects": "Probablement un delay slapback, une reverb à ressort et une compression légère (selon le style, non documenté)",
+    "tuning": "Standard (probablement)",
+    "notes": "Aucune source ne documente cette chanson ni l'équipement. Son bâti à partir du country contemporain pour lequel Irvin Blais est connu."
+   },
+   "pedal": {
+    "name": "BLONDE G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 130, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "SPRING 2", "params": { "time": 3.5, "mix": 2.2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A : clair et compressé pour les couplets; le piezo sonne déjà comme une acoustique, alors arpèges et grattage léger vont tout seuls. Canal B pour le solo : le tweed avec plus de middle pour arrondir les notes. Attaque un peu plus doucement qu'avec la Tele. Si le corps de la guitare larsen, baisse COMP Sens à 2,5.",
+   "why": "Même recette blackface et tweed que la version Tele, ajustée pour le piezo : un point de gain en moins, treble et presence baissés et middle montés pour enlever le côté nasillard, plus de volume de canal pour compenser la sortie plus faible. Pour une chanson douce, le piezo est même un bon choix. L'EQ de la guitare reste à plat; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Aucune source sur la guitare de cette chanson : si c'est une ballade où la guitare reste en arrière-plan, joue seulement le canal A en arpèges et garde B pour un court fill entre les couplets.", "Le piezo ne donne pas le twang ni le crunch épais d'un micro magnétique : attends-toi à une attaque plus brillante et plus acoustique, surtout sur les licks du canal B."],
+   "sources": [
+    { "title": "Viberate: Irvin Blais", "url": "https://www.viberate.com/artist/irvin-blais" }
+   ]
+  }
+ ]
+}

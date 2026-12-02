@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { findTone, normalize, parseTrack, songTitle, suggestTones } from './match';
+import { findTone, linkKey, normalize, parseTrack, songTitle, suggestTones } from './match';
 import type { ToneRecipe } from '../tonelab/recipe';
 
 const library: ToneRecipe[] = JSON.parse(readFileSync('tones/all-tones.json', 'utf8')).recipes;
@@ -80,7 +80,7 @@ describe('findTone', () => {
 
   it('suggests tones by the same artist, then similar titles', () => {
     expect(suggestTones(track('Toby Keith - Red Solo Cup'), library, TELE).map(name).sort()).toEqual(['NOW', 'TOBY']);
-    expect(suggestTones(track('Creedence - Lodi Blues'), library, TELE).map(name)).toEqual(['LODI']);
+    expect(suggestTones(track('Somebody - Lodi Blues'), library, TELE).map(name)).toEqual(['LODI']);
     expect(suggestTones(track('Nobody - Nothing Alike'), library, TELE)).toEqual([]);
   });
 
@@ -93,6 +93,23 @@ describe('findTone', () => {
     const m = findTone(cover, library, TELE);
     expect(m.doubt).toMatch(/^the tone is for /);
     expect(findTone(cover, library, TELE, { [cover.key]: m.recipe!.id }).doubt).toBeUndefined();
+  });
+
+  it('finds a title spelled a little differently, as a close match', () => {
+    const m = findTone(parseTrack({ title: 'MERCURY BLUSE    LA', file: 'Mercury Bluse.mp3' }), library, TELE);
+    expect(name(m.recipe)).toBe('MERC');
+    expect(m.doubt).toBe('the tone is for “Mercury Blues”');
+  });
+
+  it('keeps links per guitar', () => {
+    const t = track('Some Band - Unknown Song');
+    const toby = library.find((r) => r.pedal.name === 'TOBY')!;
+    const mercG = library.find((r) => r.pedal.name === 'MERC G')!;
+    const links = { [linkKey(TELE, t.key)]: toby.id, [linkKey(GODIN, t.key)]: mercG.id };
+    expect(name(findTone(t, library, TELE, links).recipe)).toBe('TOBY');
+    expect(name(findTone(t, library, GODIN, links).recipe)).toBe('MERC G');
+    // A link from before links were per guitar, to a Tele tone, does not load on the Godin.
+    expect(findTone(t, library, GODIN, { [t.key]: toby.id }).recipe).toBeUndefined();
   });
 
   it('lets a manual link win', () => {

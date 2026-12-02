@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "921956e5-5a1a-45f2-ad37-e4f4b0dffa2a",
+   "createdAt": "2026-10-20T20:05:00.000Z",
+   "source": "manual",
+   "request": { "song": "Oh Lonesome Me", "artist": "The Kentucky Headhunters", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Greg Martin à la guitare lead, Richard Young à la rythmique (selon Wikipedia); modèles de guitares non documentés pour ce disque",
+    "amp": "Non documenté. Southern rock et country-rock : crunch de style Marshall poussé, probablement",
+    "effects": "Non documentés; son assez sec, pas d'effet évident",
+    "tuning": "Standard",
+    "notes": "Reprise de Don Gibson, piste 9 de Pickin' on Nashville (Mercury, 1989), enregistré au Sound Shop à Nashville et réalisé par le groupe. Orgue Hammond B-3 de Richard Ripani. Sorti en single en mai 1990, n° 8 au palmarès country."
+   },
+   "pedal": {
+    "name": "LONESM",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "UK 68P", "cabinet": "UK H30 4x12", "gain": 6, "vrGain": 6.5, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 6.5, "nr": 2.4 },
+    "channelB": { "amp": "UK 68P", "cabinet": "UK H30 4x12", "gain": 7.5, "vrGain": 7, "treble": 6.5, "middle": 7, "bass": 5, "presence": 6, "volume": 7, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "bridge", "coils": "humbucker", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets : un crunch Plexi gras pour le boogie, accords en double cordes et palm mute léger. Canal B pour le solo : plus de gain et de middle, attaque fort et laisse les bends sonner. Le solo est très blues-rock : pentatonique, double stops et vibrato large. Baisse le volume de la guitare à 7-8 pour éclaircir le crunch sans changer de canal.",
+   "why": "Les Kentucky Headhunters jouent le country de Don Gibson comme un band de southern rock : un ampli britannique poussé sur humbucker donne le grain et le punch. Le même Plexi sur les deux canaux, avec plus de gain et de middle sur B, garde un son cohérent entre la rythmique et le solo.",
+   "confidence": "low",
+   "warnings": [],
+   "sources": [
+    { "title": "Wikipedia: Pickin' on Nashville", "url": "https://en.wikipedia.org/wiki/Pickin%27_on_Nashville" },
+    { "title": "Wikipedia: The Kentucky Headhunters", "url": "https://en.wikipedia.org/wiki/The_Kentucky_Headhunters" }
+   ]
+  }
+ ]
+}

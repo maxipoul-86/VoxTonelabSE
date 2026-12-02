@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "0fe5e41f-f04e-4690-b15d-a0bb230a8b22",
+   "createdAt": "2026-10-20T20:21:00.000Z",
+   "source": "manual",
+   "request": { "song": "Quand j'aime une fois j'aime pour toujours", "artist": "Francis Cabrel", "part": "Couplets et refrains (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Probablement une guitare acoustique en accompagnement (la chanson est une ballade folk); guitares de la version de Cabrel non documentées",
+    "amp": "Aucun pour l'acoustique (captée au micro). Les fills électriques, s'il y en a, ne sont pas documentés",
+    "effects": "Reverb de studio (non documenté)",
+    "tuning": "Standard",
+    "notes": "Chanson de Richard Desjardins, reprise par Francis Cabrel. La piste du playlist est la version de Cabrel. Les sources ne s'entendent pas sur l'album où sa reprise est parue en premier; il l'a aussi chantée en tournée (Trobador Tour)."
+   },
+   "pedal": {
+    "name": "JAIME1 G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BOUTIQUE CL", "cabinet": "BLACK 2x12", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "BOUTIQUE OD", "cabinet": "BLACK 2x12", "gain": 5, "vrGain": 5.5, "treble": 4.5, "middle": 8.5, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 380, "feedback": 2, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "ROOM 2", "params": { "time": 3.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "C'est la chanson idéale pour la Godin : le piezo sonne déjà acoustique. Canal A pour les couplets et les refrains : un clean très propre, en arpèges ou au pouce, un peu plus plein dans les refrains. Canal B pour le lead : de petits fills chantants entre les lignes de voix, et un solo sur la mélodie du couplet si tu fais un pont instrumental, avec un overdrive Dumble doux, plus de middle et un peu plus de volume. Joue peu de notes et laisse-les sonner avec du vibrato. Pour le solo, tu peux allumer le DELAY (déjà réglé à 380 ms) au footswitch. Le compressor léger (PEDAL) égalise le grattage; si ça larsen dans les silences, descends COMP Sens à 2,5.",
+   "why": "Une ballade folk accompagnée à la guitare acoustique : le piezo de la Godin donne directement l'attaque et la brillance des cordes acoustiques. Un clean Dumble très propre, peu de gain, treble et presence baissés et middle montés enlèvent le côté nasillard, et une reverb de pièce discrète garde le côté intime. Pour le lead, le BOUTIQUE OD du canal B, le canal overdrive du même ampli Dumble, garde un point de gain de moins que sur la Tele pour que le piezo ne grésille pas, avec plus de middle pour arrondir les notes.",
+   "confidence": "low",
+   "warnings": ["Les guitares de la version de Cabrel ne sont pas documentées : les fills et le solo du canal B sont un ajout dans l'esprit de la chanson.", "Un piezo n'a pas le sustain d'un micro magnétique : le lead overdrive sonne plus sec qu'avec la Tele. Tiens les notes avec du vibrato plutôt que de monter le gain."],
+   "sources": [
+    { "title": "allAfrica : article sur Francis Cabrel (2024)", "url": "https://fr.allafrica.com/stories/202410210525.html" },
+    { "title": "Lyreka: Francis Cabrel, L'essentiel 1977-2007", "url": "https://www.lyreka.com/album/francis-cabrel-lessentiel-1977-2007" }
+   ]
+  }
+ ]
+}

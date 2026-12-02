@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "796d907c-c2e7-48fa-9dae-ddde3798e7ea",
+   "createdAt": "2026-10-20T20:38:00.000Z",
+   "source": "manual",
+   "request": { "song": "Rivers of Babylon", "artist": "Boney M.", "part": "Couplets et refrains (A) / Mélodie et fills (B)" },
+   "original": {
+    "guitar": "Musiciens de session de Frank Farian, non crédités dans les sources trouvées",
+    "amp": "Non documenté",
+    "effects": "Non documentés ; reverb de studio (style de l'époque)",
+    "tuning": "Standard",
+    "notes": "Reprise des Melodians (1970), réalisée par Frank Farian, enregistrée en 1977 et sortie le 3 avril 1978 avec « Brown Girl in the Ring » en face B. Un rythme reggae-pop où la guitare fait surtout le contretemps."
+   },
+   "pedal": {
+    "name": "BABYLN",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC15TB", "cabinet": "VOX AC30", "gain": 5, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2 },
+    "pedal": { "on": false, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : le skank reggae des couplets et des refrains ; accords courts sur le contretemps, étouffés tout de suite avec la main gauche. Dans les refrains, gratte un peu plus fort, mais garde le contretemps. Canal B : le lead. Le disque n'a pas de solo de guitare connu : sers-toi de B pour jouer la mélodie du refrain en intro, les petites réponses entre les phrases de la voix et la pause instrumentale (la ligne de clavier rejouée à la guitare). Joue la mélodie dans l'aigu, avec un vibrato léger.",
+   "why": "Le disque est du reggae-pop très produit : une guitare clean et brillante qui pique le contretemps. Un Fender blackface clean au micro du chevalet en single coil donne ce claquant. Sur B, l'AC15TB avec plus de gain, de middle et de volume donne une mélodie chantante qui passe au-dessus des voix sans saturer. Une petite plaque rappelle la production de studio de la fin des années 70.",
+   "confidence": "low",
+   "warnings": ["Les guitaristes du disque ne sont pas crédités et la guitare est discrète sous les voix et les claviers : ce son est un skank clean utile avec la trame."],
+   "sources": [
+    { "title": "Wikipedia: Rivers of Babylon", "url": "https://en.wikipedia.org/wiki/Rivers_of_Babylon" },
+    { "title": "Wikipedia: Nightflight to Venus", "url": "https://en.wikipedia.org/wiki/Nightflight_to_Venus" }
+   ]
+  }
+ ]
+}

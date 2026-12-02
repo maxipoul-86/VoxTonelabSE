@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "2e964949-9e04-410b-8dad-e195e89bfe6b",
+   "createdAt": "2026-10-20T20:06:00.000Z",
+   "source": "manual",
+   "request": { "song": "J'ai un amour qui ne veut pas mourir", "artist": "Renée Martel", "part": "Couplets et refrains (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté pour la version de Renée Martel. L'original, Never Ending Song of Love (Delaney & Bonnie, 1971), est porté par des guitares acoustiques grattées",
+    "amp": "Non documenté",
+    "effects": "Non documenté",
+    "tuning": "Standard",
+    "notes": "Version française de Never Ending Song of Love de Delaney Bramlett, texte français de Renée Martel. Disque d'or en 1972 et chanson-titre de l'album Un amour qui ne veut pas mourir. Reprise en 2021 avec Paul Daraîche sur Contre vents et marées."
+   },
+   "pedal": {
+    "name": "AMOUR",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5.5, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour le grattage des couplets et des refrains, avec le compressor (COMP) dans la case PEDAL pour égaliser les coups : position du milieu en simple bobinage, grattage régulier en croches avec un accent sur le contretemps. Canal B pour les fills et le solo : le compressor reste allumé et donne du sustain aux notes, rien à écraser en changeant de canal.",
+   "why": "La chanson repose sur un grattage acoustique joyeux : un Fender clean en simple bobinage avec un compressor léger donne un grattage brillant et égal sans changer de guitare. Pour les fills, un petit tweed légèrement poussé donne un lead country chaleureux. Une spring reverb légère colle le tout.",
+   "confidence": "low",
+   "warnings": ["La chanson est portée par des guitares acoustiques : la pédale donne un grattage d'électrique clean, pas un vrai son d'acoustique.", "Pour un vrai son de guitare acoustique, la Godin (programme AMOUR G) sera plus naturelle."],
+   "sources": [
+    { "title": "L'Encyclopédie canadienne : Renée Martel", "url": "https://thecanadianencyclopedia.ca/fr/article/renee-martel-emc" },
+    { "title": "BAnQ : Références vidéo Renée Martel", "url": "https://www.banq.qc.ca/sites/default/files/2024-06/References_video_Renee_Martel.pdf" }
+   ]
+  }
+ ]
+}

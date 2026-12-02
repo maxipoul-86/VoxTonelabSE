@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "881944f7-1a4f-4e6e-a7b8-ec75382a6f44",
+   "createdAt": "2026-10-20T20:46:00.000Z",
+   "source": "manual",
+   "request": { "song": "C'est bon pour le moral", "artist": "La Compagnie créole", "part": "Couplets et refrains (A) / Riffs et lead (B)" },
+   "original": {
+    "guitar": "Arthur Apatou et José Sébéloué, les guitaristes du groupe ; modèles de guitare non documentés",
+    "amp": "Non documenté. Pop antillaise du début des années 80 : guitare clean, sèche et funky",
+    "effects": "Probablement de la compression (non documenté)",
+    "tuning": "Standard",
+    "notes": "Sorti en 1983, vendu à environ 500 000 exemplaires selon Wikipédia. Daniel Vangarde a produit plusieurs disques du groupe."
+   },
+   "pedal": {
+    "name": "MORAL G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 4.5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A : la rythmique funky des couplets et des refrains, petits accords courts et étouffés sur les cordes aiguës. Le piezo est très percussif : attaque plus doucement qu'avec la Tele. Canal B : le lead, avec plus de grain, de middle et de volume : l'intro, les riffs de cuivres ou de clavier rejoués à la guitare, les fills entre les phrases et la pause instrumentale. Si ça larsen avec le compressor, baisse COMP Sens à 2,5.",
+   "why": "Même recette clean et compressor que la version Tele (AC30TB plus poussé pour le lead sur B), ajustée pour le piezo : un point de gain en moins, treble et presence baissés et middle montés pour adoucir le côté nasillard, et assez de volume de canal pour compenser la sortie plus faible. L'égalisation de la guitare reste à plat ; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Un piezo n'a pas le son funky et sec d'une électrique entre deux micros : la rythmique sonnera plus acoustique. Ça reste efficace en party."],
+   "sources": [
+    { "title": "Wikipedia: La Compagnie Créole", "url": "https://en.wikipedia.org/wiki/La_Compagnie_Cr%C3%A9ole" }
+   ]
+  }
+ ]
+}

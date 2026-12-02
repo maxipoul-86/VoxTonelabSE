@@ -24,11 +24,14 @@ const channel = {
   additionalProperties: false,
 };
 
+/** Effects the tone engine never picks: ACOUSTIC distorts the amp on this rig (a clean amp with COMP does the job). */
+export const UNUSED_EFFECTS: readonly string[] = ['ACOUSTIC'];
+
 const effect = (slot: (typeof SLOT_KEYS)[number]) => ({
   type: 'object',
   properties: {
     on: { type: 'boolean' },
-    type: { type: 'string', enum: EFFECT_SLOTS[slot].types.map((t) => t.name) },
+    type: { type: 'string', enum: EFFECT_SLOTS[slot].types.map((t) => t.name).filter((n) => !UNUSED_EFFECTS.includes(n)) },
     params: {
       type: 'object',
       description: 'Parameter key -> value in display units, keys and ranges exactly as listed for the chosen type',

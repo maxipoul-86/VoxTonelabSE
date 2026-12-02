@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "57136133-cb61-4ec1-b232-a497cb6cda97",
+   "createdAt": "2026-10-20T20:16:00.000Z",
+   "source": "manual",
+   "request": { "song": "Good Hearted Woman", "artist": "Waylon Jennings", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Waylon Jennings sur sa Telecaster 1954 recouverte de cuir (micro chevalet simple), jouée au médiator avec un jeu rythmique très percussif",
+    "amp": "Non documenté pour cette chanson. Waylon jouait sur des Fender (un Super Reverb à la télé dans les années 60, un Super Six Reverb 1972 lui appartenait)",
+    "effects": "Le phaser est la signature de Waylon dans les années 70 (Maestro PS-1A, MXR Phase 90 et d'autres selon les sources), non documenté précisément pour cette chanson; reverb d'ampli",
+    "tuning": "Standard",
+    "notes": "Écrite par Waylon Jennings et Willie Nelson. Version originale de Waylon en 1972; la plus connue est le duo avec Willie Nelson de 1976 (Wanted! The Outlaws), un enregistrement live retravaillé en studio."
+   },
+   "pedal": {
+    "name": "GOODHW",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 5.5, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": true, "type": "BLK/ORG PHASE", "params": { "speed": 0.6, "depth": 5, "resonance": 2, "manual": 5, "type": 1, "order": 0 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3, "manual": 5, "mode": 1 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 2", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets : rythmique au médiator sur les cordes graves avec beaucoup d'attaque, à la Waylon. Canal B pour les fills et le solo, avec un peu plus de gain et de middle. Le phaser (PEDAL) est lent et discret : c'est le « swoosh » de Waylon; si tu le trouves de trop sur les couplets, écrase PEDAL pour l'enlever.",
+   "why": "Le son de Waylon, c'est une Telecaster au micro chevalet dans un Fender clean, avec un phaser lent qui fait bouger les notes. Le BLACK 2x12 donne le clean brillant et le simple bobinage garde le twang de la Tele. Sur B, plus de gain fait craquer un peu les fills.",
+   "confidence": "low",
+   "warnings": ["Le phaser n'est pas documenté précisément sur cette chanson : c'est le son typique de Waylon dans les années 70. La case PEDAL sert au phaser, donc pas de compressor sur ce programme."],
+   "sources": [
+    { "title": "Equipboard: Waylon Jennings' Gear", "url": "https://equipboard.com/pros/waylon-jennings" },
+    { "title": "Premier Guitar: Fender Waylon Jennings Phaser", "url": "https://www.premierguitar.com/gear/reviews/fender-waylon-jennings-phaser" }
+   ]
+  }
+ ]
+}

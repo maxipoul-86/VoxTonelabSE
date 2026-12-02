@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "439a7071-957f-4032-a1f3-e7225ca69e1e",
+   "createdAt": "2026-10-20T20:00:00.000Z",
+   "source": "manual",
+   "request": { "song": "Mille après mille", "artist": "Willie Lamothe", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté. Probablement une rythmique acoustique, une électrique pour les fills et une steel guitar, comme dans le country du début des années 70",
+    "amp": "Non documenté",
+    "effects": "Non documenté. Probablement un slapback court et de la reverb à ressort, le son country de l'époque",
+    "tuning": "Standard",
+    "notes": "Version française de Mile After Mile, écrite par Gerry Joly en 1969 dans le nord de l'Ontario et popularisée en anglais par Orval Prophet. Willie Lamothe l'enregistre en 1972 sur l'album Le soleil se lève avec papa Willie; le 45 tours suit en décembre. Chanson de route au tempo entraînant, intronisée au Panthéon des auteurs et compositeurs canadiens en 2016."
+   },
+   "pedal": {
+    "name": "MILLE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 6, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour le rythme des couplets : accords ouverts au micro chevalet, attaque franche et basse alternée sur le temps (le boom-chick). Canal B pour les fills et le solo : un tweed qui grogne un peu quand tu attaques fort, pour des licks en double cordes, des bends à la steel guitar et du hybrid picking. Garde le slapback sur les deux canaux : c'est lui qui donne le côté « route » au son.",
+   "why": "Un Fender blackface clean au micro chevalet en simple bobinage donne le twang country du début des années 70. Pour les fills, un petit tweed poussé ajoute du grain sans perdre le claquant. Le slapback court et une touche de spring reverb, c'est la signature du country de l'époque, même si l'équipement exact du disque n'est pas documenté.",
+   "confidence": "low",
+   "warnings": ["La chanson est portée surtout par la voix, la steel guitar et la trame, et la guitare électrique du disque n'est pas documentée : le son proposé est le plus proche pour un rythme country et des fills."],
+   "sources": [
+    { "title": "Canadian Songwriters Hall of Fame: Mille après mille", "url": "https://www.cshf.ca/song-induction-mille-apres-mille-gerry-jolly/" },
+    { "title": "Wikipedia: Mile After Mile", "url": "https://en.wikipedia.org/wiki/Mile_After_Mile" }
+   ]
+  }
+ ]
+}

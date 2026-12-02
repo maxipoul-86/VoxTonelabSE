@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "fa7d9aed-84e2-4ed3-8182-8c9bc5a29465",
+   "createdAt": "2026-10-20T20:32:00.000Z",
+   "source": "manual",
+   "request": { "song": "La danse de la limonade", "artist": "Steve Faulkner", "part": "Couplets et refrains (A) / Breaks et fills (B)" },
+   "original": {
+    "guitar": "Non documenté pour la version de Steve Faulkner",
+    "amp": "Non documenté",
+    "effects": "Non documenté",
+    "tuning": "Standard",
+    "notes": "« La danse de limonade » est aussi le titre d'un air cajun traditionnel (enregistré entre autres par Nathan Abshire) ; aucune source trouvée ne confirme que la version de Steve Faulkner en est une reprise. Steve Faulkner, né à Montréal en 1954, est surtout connu pour « Si j'avais un char » (1978)."
+   },
+   "pedal": {
+    "name": "LIMONA",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 4, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5.5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": false, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : la rythmique two-step des couplets et des refrains, accords courts et rebondissants sur le contretemps, comme une guitare cajun. Canal B : le lead, un tweed un peu plus crunchy et plus fort. Sans solo de guitare documenté, joue sur B la mélodie de l'accordéon ou du violon dans l'intro et les breaks instrumentaux, et des fills entre les lignes de voix. Si l'original a un accordéon ou un violon en avant pendant les couplets, reste en rythmique et laisse-leur la place. Écrase DELAY pour un slapback sur les fills.",
+   "why": "Pour une chanson de danse country-folk, un petit tweed propre à légèrement poussé donne une rythmique vivante et percussive, couplets comme refrains. La Tele au chevalet en simple bobinage coupe bien dans un mix chargé de backing tracks, et le canal B ajoute du grain, du middle et du volume pour que la mélodie et les fills ressortent.",
+   "confidence": "low",
+   "warnings": ["Aucune source ne documente l'arrangement de Steve Faulkner : son bâti selon le style. Si c'est surtout acoustique, la version Godin est plus proche."],
+   "sources": [
+    { "title": "Répertoire des films du Québec (MCC) : fiche mentionnant Steve Faulkner", "url": "https://repertoire.cinema.mcc.gouv.qc.ca/wp-content/blogs.dir/2/files/sites/4/2011/04/354559.1.pdf" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "3d6bbe80-ed12-486b-8b93-1e88676283ed",
+   "createdAt": "2026-10-20T20:02:00.000Z",
+   "source": "manual",
+   "request": { "song": "Don't Be Cruel", "artist": "Elvis Presley", "part": "Couplets et refrains (A) / Fills (B)" },
+   "original": {
+    "guitar": "Scotty Moore, Gibson L-5 de 1954 (selon scottymoore.net; une source parle plutôt d'une ES-5) ; Elvis à la guitare acoustique",
+    "amp": "Ray Butts EchoSonic (environ 25 watts, écho à bande intégré), l'ampli de Scotty Moore depuis 1955",
+    "effects": "Slapback de l'écho à bande de l'EchoSonic",
+    "tuning": "Standard",
+    "notes": "Enregistré le 2 juillet 1956 aux studios RCA de New York, la même journée que Hound Dog, avec Bill Black à la contrebasse, D.J. Fontana à la batterie et les Jordanaires aux chœurs. La guitare électrique est discrète : la chanson repose sur la voix, la basse, les chœurs et la rythmique."
+   },
+   "pedal": {
+    "name": "CRUEL",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 4, "vrGain": 5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "neck", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets et les refrains : une rythmique légère et sautillante; accords courts sur les contretemps, laisse respirer la basse et les chœurs. Canal B pour les petits fills à la Scotty Moore (double stops, notes piquées) : il n'y a pas vraiment de solo de guitare sur le disque, alors place-les entre les phrases de voix, dans l'intro et à la fin de la chanson. B a un peu plus de gain, de middle et de volume, mais reste clean. Le slapback de 120 ms remplace l'écho à bande de l'EchoSonic ; ajuste le time entre 100 et 140 ms s'il accroche mal avec la trame. Si tu peux, joue au pouce et aux doigts : c'est le style Chet Atkins de Scotty.",
+   "why": "Scotty Moore jouait une archtop Gibson à micros simples dans un petit ampli EchoSonic avec écho à bande : un son clean et rond qui casse à peine, avec un slapback bien présent. Le TWEED 1x12 est le plus proche de ce petit ampli, et le micro du manche en single coil donne la rondeur d'une archtop. Sur B, le même ampli un peu plus poussé, avec plus de middle et de volume, fait ressortir les fills sans perdre le côté clean de Scotty. La ROOM 1 très légère rappelle l'ambiance du studio sans brouiller la rythmique.",
+   "confidence": "medium",
+   "warnings": ["Il y a peu de guitare électrique sur le disque : la chanson tient surtout à la voix, aux Jordanaires et à la rythmique. Ce son est une rythmique clean utile en duo ou en trio avec la trame, pas la copie d'une partie de guitare précise."],
+   "sources": [
+    { "title": "Scotty Moore: The Gibson Guitars of Scotty Moore", "url": "https://scottymoore.net/gibson_guitars_of_scotty_moore.html" },
+    { "title": "Scotty Moore: EchoSonic Amplifier", "url": "https://scottymoore.net/echosonic.html" },
+    { "title": "Wikipedia: Ray Butts EchoSonic", "url": "https://en.wikipedia.org/wiki/Ray_Butts_EchoSonic" }
+   ]
+  }
+ ]
+}

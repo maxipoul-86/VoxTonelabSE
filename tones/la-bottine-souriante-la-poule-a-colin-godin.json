@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "99e60b07-c7db-44c1-80c8-1030d402154b",
+   "createdAt": "2026-10-20T20:01:00.000Z",
+   "source": "manual",
+   "request": { "song": "La poule à Colin", "artist": "La Bottine Souriante", "part": "Couplets et refrains (A) / Mélodie et fills (B)" },
+   "original": {
+    "guitar": "Guitare acoustique rythmique. En spectacle (1996) : Martin Racine, Denis Fréchette et Michel Bordeleau jouent tous de la guitare parmi d'autres instruments; crédits de la version studio non trouvés",
+    "amp": "Instrument acoustique",
+    "effects": "Aucun (enregistrement folk acoustique)",
+    "tuning": "Standard",
+    "notes": "Chanson à répondre du temps des Fêtes, tirée de l'album Tout comme au jour de l'An; reprise sur l'album live En spectacle (1996) sous le titre « Le Lanlire (La poule à Colin) », avec beaucoup de piano. Accordéon, violon et podorythmie mènent; la guitare fait le rythme."
+   },
+   "pedal": {
+    "name": "POULE G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x10", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "AC15", "cabinet": "VOX AC15", "gain": 4, "vrGain": 5.5, "treble": 4.5, "middle": 8.5, "bass": 4.5, "presence": 4.5, "volume": 9.5, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets et les refrains : grattage serré et percussif sur le contretemps, collé sur la podorythmie. Canal B pour le lead : la mélodie de l'accordéon ou du violon jouée à la guitare dans l'intro et les tours instrumentaux, ou de petits fills entre l'appel et la réponse, avec plus de middle et de volume pour passer devant. Le piezo a une attaque sèche : gratte un peu plus doucement qu'avec la Tele. Garde l'EQ de la Godin à plat; tout se règle sur le Tonelab.",
+   "why": "La Godin est le choix naturel pour cette pièce : son piezo sonne déjà comme l'acoustique rythmique du disque. Un ampli très clair, treble et presence baissés et middle montés adoucissent le côté nasillard du piezo, et un compressor léger égalise le grattage. Une reverb de pièce courte garde le rythme serré. Pour la mélodie, l'AC15 du canal B garde un point de gain de moins que sur la Tele pour que le piezo ne grésille pas, avec plus de middle et un demi-point de volume de plus pour que les notes ressortent.",
+   "confidence": "low",
+   "warnings": ["Le piezo sonne déjà comme une acoustique branchée; la case PEDAL sert au compressor, comme sur la Tele. Si le corps de la Godin feedback près des moniteurs, baisse COMP Sens à 2,5 ou le volume du canal."],
+   "sources": [
+    { "title": "Rambles: La Bottine Souriante, En spectacle", "url": "https://rambles.net/lbs_enspec96.html" },
+    { "title": "Deezer: La Bottine Souriante", "url": "https://www.deezer.com/artist/422089" }
+   ]
+  }
+ ]
+}

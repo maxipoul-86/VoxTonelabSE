@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "ba0e13a3-3b1e-4914-9a0b-b15fe96d61e4",
+   "createdAt": "2026-10-20T20:11:00.000Z",
+   "source": "manual",
+   "request": { "song": "Toes", "artist": "Zac Brown Band", "part": "Couplets en grattage clean (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Zac Brown à la guitare acoustique (selon la notice de bibliothèque de The Foundation); guitariste électrique non crédité pour cette chanson dans les sources trouvées",
+    "amp": "Non documenté. Électrique clean à légèrement saturée, son country-rock moderne",
+    "effects": "Non documentés; probablement une reverb de studio légère",
+    "tuning": "Standard",
+    "notes": "Tiré de The Foundation (Home Grown / Atlantic, 2008), single en 2009. Chanson enjouée à la Jimmy Buffett, avec une touche de calypso. L'arrangement est porté par la guitare acoustique."
+   },
+   "pedal": {
+    "name": "TOES",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x10", "gain": 3, "vrGain": 5, "treble": 6, "middle": 5, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "AC15TB", "cabinet": "VOX AC15", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "La chanson repose sur la guitare acoustique de Zac Brown. Canal A pour les couplets et les refrains : un clean très propre, les deux micros splittés en simple bobinage, et le compressor (PEDAL) qui égalise le grattage; gratte léger avec l'accent sur le contretemps, le feel calypso. Pour les fills et le solo, passe au canal B (AC15 Top Boost avec un peu de grain). Le compressor reste allumé sur les deux canaux : rien à écraser en changeant.",
+   "why": "Sans guitariste acoustique dans le band, un grattage clean et compressé dans un ampli très clean couvre la partie principale. Les deux micros en simple bobinage donnent la source la moins « électrique », et une reverb plate légère ajoute de l'air. Pour les fills, un AC15 juste au bord de la saturation garde le côté décontracté de la chanson.",
+   "confidence": "low",
+   "warnings": ["La partie principale est une guitare acoustique : la pédale donne un grattage d'électrique clean, pas un vrai son d'acoustique. La Godin (piezo) s'en approche plus naturellement.","La chanson a peu de guitare électrique : le canal A fait surtout le travail de l'acoustique."],
+   "sources": [
+    { "title": "Wikipedia: Zac Brown Band", "url": "https://en.wikipedia.org/wiki/Zac_Brown_Band" },
+    { "title": "Amherst Library: The Foundation (album record)", "url": "https://discover.amherstlibrary.org/Record/646384" },
+    { "title": "Charleston City Paper: Zac Brown Band on Daniel Island", "url": "https://charlestoncitypaper.com/2009/09/04/zac-brown-band-on-daniel-island/" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "9c5af6f8-fd50-433b-9a46-5d1f6dbd19ea",
+   "createdAt": "2026-10-20T20:06:00.000Z",
+   "source": "manual",
+   "request": { "song": "C'est dans le temps du jour de l'An", "artist": "Traditionnel", "part": "Couplets et refrains (A) / Mélodie et fills (B)" },
+   "original": {
+    "guitar": "Non documenté : chanson traditionnelle du temps des Fêtes, chantée en groupe; la bande de karaoké utilisée n'est pas créditée",
+    "amp": "Non documenté",
+    "effects": "Non documenté",
+    "tuning": "Standard",
+    "notes": "Chanson à boire et à danser du jour de l'An, connue dans plusieurs versions. Dans ce genre de bande, ce sont l'accordéon, le violon et les voix qui mènent; la guitare fait le rythme."
+   },
+   "pedal": {
+    "name": "JOURAN",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets et les refrains : un AC30 clair, grattage rebondissant à la manière d'un reel, accent sur le contretemps. Joue en accords ouverts et laisse sonner. Canal B pour le lead : un Top Boost qui craque juste un peu, plus de middle et de volume. Il n'y a pas de solo de guitare : joue sur B l'air de l'accordéon ou du violon dans l'intro et entre les couplets, au micro chevalet, en notes bien détachées comme un violoneux.",
+   "why": "Aucune source ne documente une guitare précise pour cette chanson traditionnelle. Un AC30 clair donne un grattage chaleureux qui se mêle bien à l'accordéon; le Top Boost en léger crunch, avec plus de middle et de volume, fait ressortir l'air trad sans devenir rock. Une reverb de pièce courte pour l'ambiance de party de cuisine.",
+   "confidence": "low",
+   "warnings": ["Chanson sans partie de guitare documentée : c'est un son de rythmique utile pour un duo ou un trio. Si la bande de karaoké a déjà une guitare, joue plus léger."],
+   "sources": []
+  }
+ ]
+}

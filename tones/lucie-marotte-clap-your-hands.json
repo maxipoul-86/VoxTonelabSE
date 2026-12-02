@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "1c10cf23-207d-45ef-b01a-9bef0d4a6046",
+   "createdAt": "2026-10-20T20:14:00.000Z",
+   "source": "manual",
+   "request": { "song": "Clap Your Hands", "artist": "Lucie Marotte", "part": "Couplets et refrains (A) / Riffs et break (B)" },
+   "original": {
+    "guitar": "Version de Lucie Marotte (suivie par le karaoké) : guitariste et guitare non documentés. Original des Beau-Marks (Montréal, 1960) : Ray Hutchinson à la guitare solo et Mike Robitaille à la rythmique; guitares non documentées",
+    "amp": "Non documenté",
+    "effects": "Non documentés; écho slapback et reverb typiques du rock 'n' roll de 1960 (style, non documenté)",
+    "tuning": "Standard",
+    "notes": "Rock 'n' roll des Beau-Marks (1960), mené par le piano de Joey Frechette; une deuxième prise avec des tapements de mains est devenue le succès international. La version suivie ici est la reprise de Lucie Marotte, chanteuse québécoise de répertoire country et de danse; son arrangement n'est pas documenté."
+   },
+   "pedal": {
+    "name": "CLAP",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 6.5, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets et les refrains : un tweed qui craque un peu, accords courts sur le contretemps, à la manière du piano du disque, avec un palm mute léger; dans les refrains, lâche le palm mute et gratte plus fort. Canal B pour les petits riffs entre les phrases et pour le break instrumental, si la bande en a un (des double-stops à la Chuck Berry) : plus de gain et de middle, juste assez pour mordre, et un peu plus fort pour passer par-dessus. Le slapback de 110 ms donne le son rock 'n' roll de 1960.",
+   "why": "Le disque est mené par le piano, avec un rythme de danse régulier; la guitare y fait surtout le rythme et des riffs. Un Bassman qui commence à saturer avec un écho slapback, c'est la recette du rock 'n' roll de l'époque : A pour la rythmique, B un peu plus poussé et plus fort pour que les riffs ressortent. Les micros splittés en simple bobinage donnent le claquant, avec un peu plus de gain pour compenser la sortie plus faible.",
+   "confidence": "low",
+   "warnings": ["L'arrangement de la reprise de Lucie Marotte et l'équipement des Beau-Marks ne sont pas documentés : son bâti selon le style.", "Le piano mène la pièce : si la bande de karaoké a déjà le piano et une guitare, joue des accords courts et laisse de la place."],
+   "sources": [
+    { "title": "Canadian Songwriters Hall of Fame: Clap Your Hands", "url": "https://www.cshf.ca/song/clap-your-hands" },
+    { "title": "Wikipedia: The Beau-Marks", "url": "https://en.wikipedia.org/wiki/The_Beau-Marks" },
+    { "title": "Karaoké CDG Québec : Lucie Marotte", "url": "https://www.karaokecdgquebec.com/fr/component/mymuse/product/20379-cd-g/cd-g-francais/lucie-marotte/64340-lucie-marotte" }
+   ]
+  }
+ ]
+}

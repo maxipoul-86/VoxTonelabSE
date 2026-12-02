@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "97ef9353-4595-4331-8b8a-1fc559ca3a7a",
+   "createdAt": "2026-10-20T20:06:00.000Z",
+   "source": "manual",
+   "request": { "song": "Au nom de la raison", "artist": "Laurence Jalbert", "part": "Couplets et refrains (A) / Solo et fills (B)" },
+   "original": {
+    "guitar": "Non documenté (les musiciens du premier album ne sont pas crédités dans les sources trouvées)",
+    "amp": "Non documenté. Pop-rock québécois de 1990 : probablement un clean brillant avec chorus pour les couplets et un crunch style Marshall pour les refrains",
+    "effects": "Probablement chorus, delay et reverb de studio (style de l'époque, non documenté pour cette chanson)",
+    "tuning": "Standard",
+    "notes": "Tirée du premier album solo Laurence Jalbert (Audiogram, début 1990), certifié platine la même année. Aucune source trouvée sur l'enregistrement des guitares."
+   },
+   "pedal": {
+    "name": "RAISON G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 4, "vrGain": 5.5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "channelB": { "amp": "UK '80S", "cabinet": "UK T75 4x12", "gain": 6, "vrGain": 6.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": true, "type": "STEREO CHORUS", "params": { "speed": 0.6, "depth": 3, "manual": 5, "mix": 3 } },
+    "delay": { "on": true, "type": "STEREO DELAY", "params": { "time": 380, "feedback": 2, "tone": 5, "ducking": 3, "mix": 2 } },
+    "reverb": { "on": true, "type": "HALL 1", "params": { "time": 4.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets et les refrains : un AC30 Top Boost au bord du crunch, avec un peu de chorus. Gratte en douceur dans les couplets (le piezo fait déjà briller les cordes) et plus fort dans les refrains pour que ça pousse. Canal B pour le lead : un crunch style JCM800 avec beaucoup de middle pour le solo, l'intro et les fills entre les phrases ; si la version jouée n'a pas de solo de guitare, rejoue à la guitare la ligne de clavier de la pause. Le compressor aide le sustain des notes tenues; si ça larsen, descends COMP Sens à 2,5. Écrase MOD si le chorus rend B trop flou.",
+   "why": "Même recette que la version Tele (AC30TB au bord du crunch pour la rythmique, style JCM800 pour le lead), ajustée pour le piezo : un point de gain en moins, treble et presence baissés et middle montés pour enlever le côté nasillard, un compressor léger pour le sustain. L'égalisation de la guitare reste à plat; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Les guitares de cette chanson ne sont pas documentées : ce son est bâti d'après le style pop-rock de 1990.","Le piezo donne un crunch plus léger et plus acoustique que les humbuckers, avec moins de sustain : le lead du canal B chante moins qu'avec la Tele. Joue des phrases plus courtes et laisse le compressor et le delay tenir les notes."],
+   "sources": [
+    { "title": "Wikipedia: Laurence Jalbert", "url": "https://en.wikipedia.org/wiki/Laurence_Jalbert" },
+    { "title": "The Canadian Encyclopedia: Laurence Jalbert", "url": "https://thecanadianencyclopedia.ca/en/article/laurence-jalbert-emc" }
+   ]
+  }
+ ]
+}

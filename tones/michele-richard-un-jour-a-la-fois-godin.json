@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "8e4627e9-1155-4526-9d23-ac1bc742021d",
+   "createdAt": "2026-10-20T20:10:00.000Z",
+   "source": "manual",
+   "request": { "song": "Un jour à la fois", "artist": "Michèle Richard", "part": "Couplets et refrains (A) / Fills et lead (B)" },
+   "original": {
+    "guitar": "Non documenté (aucune source trouvée pour cet enregistrement)",
+    "amp": "Non documenté. Probablement un accompagnement country-gospel discret (guitare acoustique, steel guitar, piano)",
+    "effects": "Probablement de la reverb seulement (non documenté)",
+    "tuning": "Standard",
+    "notes": "Le titre correspond probablement à une adaptation française de « One Day at a Time » (Marijohn Wilkin et Kris Kristofferson), une ballade country-gospel, mais aucune source trouvée ne le confirme pour la version de Michèle Richard."
+   },
+   "pedal": {
+    "name": "1JOUR G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9.5, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A : les couplets et les refrains en arpèges doux ou en accords plaqués, attaque légère : le piezo ressort vite. Canal B : le lead, un peu plus fort avec plus de middle, pour les fills entre les phrases de la voix et la pause instrumentale (la partie de steel ou de piano rejouée à la guitare) ; la pédale EXP 1 sur le volume te permet de faire des swells à la steel guitar. Laisse de la place à la voix. Le compressor (Sens 3) aide les notes tenues à sonner ; baisse-le à 2,5 si ça larsen.",
+   "why": "Pour une ballade country-gospel probablement jouée à l'acoustique, le piezo est déjà proche de l'original. Même clean Fender que la version Tele (un peu plus poussé sur B pour les fills), avec un point de gain en moins, treble et presence baissés et middle montés pour adoucir le piezo, et un compressor léger pour le sustain. L'égalisation de la guitare reste à plat ; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Aucune source ne documente l'arrangement : joue en accompagnement léger derrière la voix."],
+   "sources": []
+  }
+ ]
+}

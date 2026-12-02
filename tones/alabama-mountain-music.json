@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "e8bf513b-72e1-4af4-bb7e-babec40b7fa3",
+   "createdAt": "2026-10-20T20:28:00.000Z",
+   "source": "manual",
+   "request": { "song": "Mountain Music", "artist": "Alabama", "part": "Couplets (A) / Riffs et solo (B)" },
+   "original": {
+    "guitar": "Jeff Cook à la guitare lead (et au fiddle) selon les crédits de l'album; modèle de guitare non documenté",
+    "amp": "Non documenté. Son country-rock sudiste du début des années 80",
+    "effects": "Reverb de studio (non documenté)",
+    "tuning": "Standard",
+    "notes": "Pièce-titre de Mountain Music (1982), enregistrée à The Music Mill à Nashville, réalisée par Alabama et Harold Shedd. Selon Randy Owen, le solo de batterie laisse à Jeff Cook le temps de passer de la guitare au fiddle."
+   },
+   "pedal": {
+    "name": "MOUNT",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "UK BLUES", "cabinet": "UK H30 4x12", "gain": 5.5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 6.5, "nr": 2.4 },
+    "channelB": { "amp": "UK 68P", "cabinet": "UK H30 4x12", "gain": 7, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 7, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3, "manual": 5, "mode": 1 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "humbucker", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Pour l'intro lente, baisse le volume de la guitare à 7 sur le canal A pour nettoyer le son. Canal A pour les couplets rapides : rythme crunch qui roule, accents sur le temps. Canal B pour les riffs entre les phrases et la partie instrumentale, avec plus de gain et de middle. Le fiddle de Jeff Cook est sur la piste; si tu veux le doubler à la guitare, fais-le sur B en double stops.",
+   "why": "Mountain Music mélange country et rock sudiste : un crunch de style JTM45 sur humbucker donne le rythme solide, et un Plexi plus poussé fait chanter les riffs de Jeff Cook. Une plaque légère pour la production de 1982.",
+   "confidence": "low",
+   "warnings": ["La guitare et l'ampli de Jeff Cook sur cette pièce ne sont pas documentés : son bâti selon le style. Une bonne partie des parties instrumentales est au fiddle."],
+   "sources": [
+    { "title": "Wikipedia: Mountain Music (Alabama album)", "url": "https://en.wikipedia.org/wiki/Mountain_Music_(Alabama_album)" },
+    { "title": "American Songwriter: On this day in 1982, Alabama released Mountain Music", "url": "https://americansongwriter.com/on-this-day-in-1982-alabama-released-a-no-1-hit-that-took-three-years-to-write-and-features-a-few-appalachian-references/?nb=1" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "b52daa2a-9dce-49c0-8e19-d9803b28e757",
+   "createdAt": "2026-10-20T20:19:00.000Z",
+   "source": "manual",
+   "request": { "song": "Guitars, Cadillacs", "artist": "Dwight Yoakam", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Pete Anderson sur une Fender Telecaster 1956 refinie en rouge pailleté, la guitare principale de l'album selon Vintage Guitar",
+    "amp": "Non documenté. Pete jouait une Tele dans un ampli plutôt qu'une Strat en direct comme à Nashville à l'époque (selon Ask Zac); probablement un Fender",
+    "effects": "Non documenté; probablement compression et reverb de studio",
+    "tuning": "Standard",
+    "notes": "Pièce-titre de Guitars, Cadillacs, Etc., Etc. (1986), réalisé par Pete Anderson. Pete dit y avoir mis des licks de pedal steel et un lick en sixtes, et que le premier solo est retenu, à la Don Rich (guitariste de Buck Owens). Son de Bakersfield."
+   },
+   "pedal": {
+    "name": "CADI G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4.5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3, "manual": 5, "mode": 1 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour le rythme des couplets : accords courts et étouffés. Le piezo a une attaque sèche : gratte un peu plus doucement qu'avec la Tele. Canal B pour les fills et le solo à la Don Rich : bends d'imitation de pedal steel, sixtes et double stops. Le compressor aide le sustain des bends; s'il feedback, descends Sens à 2,5.",
+   "why": "Même Fender clean et même compressor que la version Tele, ajustés pour le piezo : moins de gain, treble et presence baissés et middle montés pour adoucir le côté nasillard, et plus de volume de canal pour compenser la sortie plus faible. L'EQ de la guitare reste à plat.",
+   "confidence": "medium",
+   "warnings": ["Le son de Pete Anderson repose sur le twang du micro chevalet d'une Telecaster : le piezo s'en approche moins bien, avec moins de sustain dans les bends."],
+   "sources": [
+    { "title": "Vintage Guitar: Pete Anderson", "url": "https://vintageguitar.com/17469/pete-anderson-5" },
+    { "title": "Guitar Player: Pete Anderson career in five songs", "url": "https://guitarplayer.com/features/pete-anderson-career-in-five-songs" },
+    { "title": "Ask Zac Episode 35: Pete Anderson Tele Trendsetter", "url": "https://askzac.com/post/ask-zac-episode-35-pete-anderson-tele-trendsetter" },
+    { "title": "Wikipedia: Guitars, Cadillacs, Etc., Etc.", "url": "https://en.wikipedia.org/wiki/Guitars,_Cadillacs,_Etc.,_Etc." }
+   ]
+  }
+ ]
+}

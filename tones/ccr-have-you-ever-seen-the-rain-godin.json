@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "dab44218-4101-40b8-9692-e2af5d016888",
+   "createdAt": "2026-10-20T20:14:00.000Z",
+   "source": "manual",
+   "request": { "song": "Have You Ever Seen the Rain", "artist": "Creedence Clearwater Revival", "part": "Couplets et refrains (A) / Fills et lead (B)" },
+   "original": {
+    "guitar": "Guitare rythmique grattée de John Fogerty; guitare non documentée pour cette chanson (probablement une de ses Les Paul Custom, qu'il utilisait à l'époque)",
+    "amp": "Non documenté (probablement un Kustom ou un Fender clair, comme sur les autres disques de CCR)",
+    "effects": "Aucun effet de guitare notable; orgue Hammond et autres parties ajoutées en overdub par Fogerty",
+    "tuning": "Probablement standard",
+    "notes": "Tiré de Pendulum (décembre 1970), sorti en single en janvier 1971 (n° 8 aux États-Unis, n° 1 au Canada). Fogerty dit que la chanson parle des tensions dans le groupe avant le départ de son frère Tom. Le son est porté par l'orgue, le piano et la rythmique grattée."
+   },
+   "pedal": {
+    "name": "RAIN G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour la rythmique grattée des couplets et des refrains : sur le piezo, gratte un peu plus doucement, le son est déjà très présent. Canal B pour le lead : un tweed qui craque un peu, plus de middle et de volume, pour les fills entre les phrases du chant, l'intro et les phrases de l'orgue reprises à la guitare (il n'y a pas de solo de guitare sur le disque). Le compressor (PEDAL) égalise le grattage; si ça larsen, descends COMP Sens à 2,5. Cette chanson va très bien au piezo : la rythmique se rapproche d'une guitare acoustique amplifiée.",
+   "why": "Même recette que la version Tele, ajustée pour le piezo : blackface clair sur A et tweed sur B, avec un point de gain en moins, treble et presence baissés, middle montés pour enlever le côté nasillard, et un compressor léger pour le sustain. Une chanson grattée et claire comme celle-ci convient bien à la Godin.",
+   "confidence": "low",
+   "warnings": ["La guitare est surtout une rythmique grattée sous l'orgue et le piano : il n'y a pas de vrai solo de guitare. Le canal B sert aux fills et aux phrases d'orgue reprises à la guitare."],
+   "sources": [
+    { "title": "Wikipedia: Pendulum (Creedence Clearwater Revival album)", "url": "https://en.wikipedia.org/wiki/Pendulum_(Creedence_Clearwater_Revival_album)" },
+    { "title": "uDiscover Music: Pendulum, when CCR swung in a new direction", "url": "https://www.udiscovermusic.com/stories/rediscover-pendulum/" }
+   ]
+  }
+ ]
+}

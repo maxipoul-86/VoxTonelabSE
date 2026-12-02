@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "31352ab7-a3ea-4c07-978e-a0970b0a279e",
+   "createdAt": "2026-10-20T20:10:00.000Z",
+   "source": "manual",
+   "request": { "song": "Chus ben soûl", "artist": "Irvin Blais", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Non documentée (aucune source trouvée pour cette chanson)",
+    "amp": "Non documenté. Country québécois de party : probablement un crunch léger de style tweed pour le rythme et un lead un peu plus poussé pour les fills",
+    "effects": "Probablement un delay slapback et une reverb à ressort (selon le style, non documenté)",
+    "tuning": "Standard (probablement)",
+    "notes": "Aucune source ne documente cette chanson ni l'équipement. Irvin Blais est un auteur-compositeur-interprète country québécois; son bâti pour une chanson à boire enjouée, jouée en duo ou trio sur trame."
+   },
+   "pedal": {
+    "name": "SOUL",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5.5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 7.5, "nr": 2.4 },
+    "channelB": { "amp": "UK BLUES", "cabinet": "UK H30 4x12", "gain": 6.5, "vrGain": 6, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6.5 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un tweed qui craque juste un peu pour le rythme des couplets, avec un boom-chicka bien rebondissant et un palm mute léger. Baisse le volume de la guitare à 7 si tu veux nettoyer le son pendant que ça chante. Canal B : un crunch de style JTM45 avec plus de middle pour les fills et le solo; monte la tonalité de la guitare à 9 pour couper dans le mix. Joue ça le sourire aux lèvres : c'est une chanson de party, le feel compte plus que les notes.",
+   "why": "Le country de party québécois repose sur une Tele au micro chevalet dans un petit ampli poussé, avec un slapback court qui donne de l'énergie au grattage. Pour le lead, un crunch britannique avec du middle donne du corps aux double stops sans brouiller.",
+   "confidence": "low",
+   "warnings": ["Aucune source sur la guitare de cette chanson : si la trame couvre déjà le rythme, reste sur A au volume bas et garde B pour les fills entre les phrases de voix."],
+   "sources": [
+    { "title": "Viberate: Irvin Blais", "url": "https://www.viberate.com/artist/irvin-blais" },
+    { "title": "SOCAN Magazine: Irvin Blais", "url": "https://www.socanmagazine.ca/?p=2602" }
+   ]
+  }
+ ]
+}

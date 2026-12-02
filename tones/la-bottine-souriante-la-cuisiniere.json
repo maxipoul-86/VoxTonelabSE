@@ -6,7 +6,7 @@
    "id": "f6d1b8a3-2c9e-4f57-b3a4-9e6c1d5f8b7d",
    "createdAt": "2026-10-17T13:50:00.000Z",
    "source": "manual",
-   "request": { "song": "La cuisinière", "artist": "La Bottine Souriante", "part": "Rythme acoustique (A) / Électrique clair (B)" },
+   "request": { "song": "La cuisinière", "artist": "La Bottine Souriante", "part": "Grattage clean (A) / Mélodie (B)" },
    "original": {
     "guitar": "Guitare rythmique acoustique (les guitaristes du groupe au fil des ans incluent Gilles Cartin, André Marchand et Michel Bordeleau; crédits de la pièce non trouvés)",
     "amp": "Instrument acoustique",
@@ -18,9 +18,9 @@
     "name": "CUISI",
     "chain": "M-D-R",
     "activeChannel": "A",
-    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x10", "gain": 2.5, "vrGain": 5, "treble": 6.5, "middle": 5, "bass": 4.5, "presence": 6.5, "volume": 9, "nr": 2 },
-    "channelB": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
-    "pedal": { "on": true, "type": "ACOUSTIC", "params": { "body": 5.5, "bass": 4.5, "treble": 7 } },
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x10", "gain": 3, "vrGain": 5, "treble": 6.5, "middle": 5, "bass": 4.5, "presence": 6.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 9.5, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
     "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
     "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.5 } },
     "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
@@ -28,10 +28,10 @@
     "exp2": "OFF"
    },
    "guitar": { "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
-   "tips": "En trad québécois, la guitare est la section rythmique : grattage fort et percussif, collé sur la podorythmie, avec les accents sur les contretemps et les notes de basse alternées sur les temps forts. Laisse la mélodie à l'accordéon et au violon. Canal A : la simulation acoustique. Canal B : une électrique claire, pour jouer la pièce avec un vrai son d'électrique; écrase alors PEDAL pour couper l'effet ACOUSTIC (il est partagé par les deux canaux) et monte la tonalité de la guitare à 8. Pas de delay pour que le grattage rapide reste serré; ajoute le slapback (DELAY) seulement si la salle sonne mort.",
-   "why": "Sur ces enregistrements, la guitare est acoustique. L'effet ACOUSTIC dans un ampli très clair, avec une reverb de pièce courte, rapproche une électrique d'une acoustique grattée; le treble plus présent aide le grattage à passer à travers l'accordéon et le violon. Le canal B, clair et sans artifice, garde le rythme trad rapide net et hors du chemin des instruments mélodiques.",
+   "tips": "En trad québécois, la guitare est la section rythmique : grattage fort et percussif, collé sur la podorythmie, avec les accents sur les contretemps et les notes de basse alternées sur les temps forts. Canal A : un clean très clair, les deux micros splittés en simple bobinage, avec le compressor (PEDAL) qui égalise le grattage. Canal B : le lead, pour jouer à la guitare la mélodie de l'accordéon ou du violon sur un tour instrumental, ou la doubler avec eux. Un AC30 clair qui casse à peine, avec plus de middle et de volume pour passer à travers l'accordéon; le compressor reste allumé sur les deux canaux et donne du sustain aux notes. Joue en notes simples, en aller-retour au médiator, et monte la tonalité de la guitare à 8 si ça manque de mordant. Pas de delay pour que le jeu rapide reste serré; ajoute le slapback (DELAY) seulement si la salle sonne mort.",
+   "why": "Sur ces enregistrements, la guitare est acoustique. Un ampli très clair, les micros en simple bobinage, un compressor léger et une reverb de pièce courte donnent un grattage égal et sec, le plus proche d'une acoustique qu'une électrique peut faire; le treble plus présent aide le grattage à passer à travers l'accordéon et le violon. Pour la mélodie, un lead clean à crunch léger va mieux qu'un son saturé en trad : l'AC30 du canal B, poussé juste au bord de la saturation avec plus de middle et de volume, fait sortir chaque note d'un air rapide sans la brouiller.",
    "confidence": "low",
-   "warnings": ["L'effet ACOUSTIC est dans la case PEDAL, partagée par les deux canaux : coupe-le avec le footswitch PEDAL quand tu passes au canal B pour un vrai son d'électrique."],
+   "warnings": ["La guitare du disque est acoustique : la pédale donne un grattage d'électrique clean, pas un vrai son d'acoustique. La Godin (piezo) s'en approche plus naturellement."],
    "sources": [
     { "title": "L'Encyclopédie canadienne : La Bottine souriante", "url": "https://encyclopediecanadienne.ca/article/la-bottine-souriante/" },
     { "title": "The Canadian Encyclopedia: La Bottine souriante", "url": "https://thecanadianencyclopedia.ca/en/article/la-bottine-souriante-emc" }

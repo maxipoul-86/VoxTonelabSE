@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "875fcb39-8515-4169-abae-dc852d6f949c",
+   "createdAt": "2026-10-20T20:17:00.000Z",
+   "source": "manual",
+   "request": { "song": "Midnight Special", "artist": "Creedence Clearwater Revival", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "John Fogerty; à partir de Willy and the Poor Boys, il aurait enregistré surtout avec ses deux Les Paul Custom (humbuckers), dont une modifiée en 3/4 avec un Bigsby (selon Equipboard)",
+    "amp": "Non documenté pour cette chanson (Fogerty jouait presque seulement sur des Kustom à l'époque)",
+    "effects": "Aucun effet notable; un peu de reverb de studio (non documenté)",
+    "tuning": "Probablement standard",
+    "notes": "Reprise de la chanson folk traditionnelle associée à Lead Belly, sur Willy and the Poor Boys (1969). Rythmique swamp-rock mi-tempo, avec des fills de guitare et un solo."
+   },
+   "pedal": {
+    "name": "MIDNIT",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 7, "nr": 2.4 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 6.5, "vrGain": 6.5, "treble": 7, "middle": 7, "bass": 4.5, "presence": 6, "volume": 7.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TREBLE BOOST", "params": { "drive": 2, "level": 6, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "bridge", "coils": "humbucker", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un tweed style Bassman qui craque juste un peu, pour la rythmique swamp des couplets; garde le groove égal et un palm mute léger. Canal B pour les fills et le solo : un AC30 Top Boost brillant et mordant, avec plus de middle. Reste sur le micro chevalet en humbucker comme la Les Paul de Fogerty. Monte la tonalité de la guitare à 9 pour le solo si ça manque de piquant.",
+   "why": "Le son de CCR en 1969, c'est une Les Paul Custom dans un ampli clair et brillant, avec juste assez de grain pour mordre. Le tweed donne cette rythmique graveleuse, et le Top Boost donne aux leads le côté brillant et tranchant de Fogerty plutôt qu'une grosse distorsion.",
+   "confidence": "low",
+   "warnings": [],
+   "sources": [
+    { "title": "Wikipedia: Willy and the Poor Boys", "url": "https://en.wikipedia.org/wiki/Willy_and_the_Poor_Boys" },
+    { "title": "Equipboard: Creedence Clearwater Revival, Willy and the Poor Boys", "url": "https://equipboard.com/albums/creedence-clearwater-revival-willy-and-the-poor-boys" },
+    { "title": "Grunge: CCR made Midnight Special a classic cover", "url": "https://www.grunge.com/2230735/creedence-clearwater-revival-midnight-special-classic-cover/" }
+   ]
+  }
+ ]
+}

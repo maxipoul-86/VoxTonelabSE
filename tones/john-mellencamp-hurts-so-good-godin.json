@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "fa3782d7-8755-45f7-a065-a8731a5a5ddd",
+   "createdAt": "2026-10-20T20:32:00.000Z",
+   "source": "manual",
+   "request": { "song": "Hurts So Good", "artist": "John Mellencamp", "part": "Riff, couplets et refrains (A) / Solo (B)" },
+   "original": {
+    "guitar": "Larry Crane et Mike Wanchic; guitares non documentées",
+    "amp": "Non documenté. Rock américain du début des années 80 : crunch de style Marshall, son sec et percutant",
+    "effects": "Aucun effet notable; production sèche",
+    "tuning": "Standard",
+    "notes": "Tiré de American Fool (1982), enregistré aux Cherokee Studios de Los Angeles, réalisé par Mellencamp et Don Gehman. Un riff de guitare crunchy porte la chanson, avec Kenny Aronoff à la batterie."
+   },
+   "pedal": {
+    "name": "HURTS G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "UK 68P", "cabinet": "UK H30 4x12", "gain": 5, "vrGain": 5.5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "channelB": { "amp": "UK 68P", "cabinet": "UK H30 4x12", "gain": 6.5, "vrGain": 6, "treble": 4.5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour le riff, les couplets et les refrains : étouffe bien entre les accords, le piezo laisse sonner les harmoniques aiguës. Canal B pour le solo et les petits licks, un peu plus fort. Le compressor (PEDAL) donne du sustain; si ça larsen ou si ça grésille, descends COMP Sens à 2,5 ou le gain de B d'un demi-point. L'EQ de la guitare reste à plat.",
+   "why": "Même recette Plexi que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés, middle montés et plus de volume de canal. Le compressor remplace le sustain des humbuckers.",
+   "confidence": "low",
+   "warnings": ["Le riff crunchy du disque dépend de micros magnétiques : sur le piezo, il sonnera plus mince et plus brillant. Joue-le plus franc et laisse la batterie et la basse porter le poids."],
+   "sources": [
+    { "title": "Wikipedia: Hurts So Good", "url": "https://en.wikipedia.org/wiki/Hurts_So_Good" },
+    { "title": "Wikipedia: Larry Crane (guitarist)", "url": "https://en.wikipedia.org/wiki/Larry_Crane_(guitarist)" },
+    { "title": "American Songwriter: Behind the song, Hurts So Good", "url": "https://americansongwriter.com/hurts-so-good-john-mellencamp-lyrics-behind-song/" }
+   ]
+  }
+ ]
+}

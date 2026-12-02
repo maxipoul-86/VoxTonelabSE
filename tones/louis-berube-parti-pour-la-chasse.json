@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "5065bd31-bde5-4cef-9740-ed258e8e9e4d",
+   "createdAt": "2026-10-20T20:38:00.000Z",
+   "source": "manual",
+   "request": { "song": "Parti pour la chasse", "artist": "Louis Bérubé", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Non documentée (aucune source trouvée pour cette chanson)",
+    "amp": "Non documenté. Country québécois humoristique : probablement une électrique claire dans un ampli Fender et un tweed poussé pour les solos",
+    "effects": "Probablement un delay slapback, une reverb à ressort et une compression légère (selon le style, non documenté)",
+    "tuning": "Standard (probablement)",
+    "notes": "Aucune source ne confirme l'enregistrement ni l'équipement. Le fichier de la playlist semble être une version karaoké. Son bâti pour une chanson country de party."
+   },
+   "pedal": {
+    "name": "CHASSE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 6.5, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 2 } },
+    "reverb": { "on": true, "type": "SPRING 2", "params": { "time": 3.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un Fender clair et compressé pour le two-step des couplets, basse alternée et accord sur le contretemps. Canal B : un petit tweed qui craque pour le solo et les fills; monte la tonalité à 9. Pour le côté humoristique, des petits licks à la chicken pickin' entre les phrases de voix font sourire la salle.",
+   "why": "Le country traditionnel québécois, c'est une électrique twangy dans un Fender clair avec un compressor, un slapback court et de la reverb à ressort. Pour le solo, un tweed de style Deluxe poussé donne du grain et du sustain sans sortir du style.",
+   "confidence": "low",
+   "warnings": ["Aucune source sur la guitare de cette chanson, et le fichier semble être une trame karaoké : suis la guitare de la trame sur A et garde B pour les fills entre les couplets."],
+   "sources": []
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "d65ab1fd-0ff3-4f02-875d-b69f2e5f66d1",
+   "createdAt": "2026-10-20T20:14:00.000Z",
+   "source": "manual",
+   "request": { "song": "Le jour de ton retour", "artist": "Lévis Bouliane", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté",
+    "amp": "Non documenté",
+    "effects": "Non documenté. Probablement un slapback court et de la reverb à ressort, le son country-western classique",
+    "tuning": "Standard",
+    "notes": "Chanson de Lévis Bouliane, chanteur country québécois actif dès les années 50 (il enregistre Quand le soleil dit bonjour aux montagnes en 1955). Elle est répertoriée sous le titre J'attends le jour de ton retour. Année et arrangement non trouvés."
+   },
+   "pedal": {
+    "name": "RETOUR",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 6, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour le rythme des couplets : position du milieu, basse alternée et accord (le boom-chick). Canal B pour les fills et le solo : phrases simples autour de la mélodie, avec des glissés et des double cordes. Le slapback léger donne le son des vieux disques country-western.",
+   "why": "Le country-western classique sonne avec un clean brillant et un écho court : l'AC30 clean en simple bobinage sur la position du milieu donne un rythme clair qui ne racle pas. Le tweed du canal B ajoute du grain et du middle pour les fills. Le slapback et la spring reverb restent discrets pour la scène.",
+   "confidence": "low",
+   "warnings": ["Ni l'année ni l'arrangement de cette chanson n'ont été trouvés : son bâti pour le country-western de Lévis Bouliane, sans source sur l'enregistrement."],
+   "sources": [
+    { "title": "Letras : Lévis Bouliane", "url": "https://www.letras.com.br/levis-bouliane" }
+   ]
+  }
+ ]
+}

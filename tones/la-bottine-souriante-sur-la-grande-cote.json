@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "15e4193d-b2bb-4422-a8f0-84c9094ab8b5",
+   "createdAt": "2026-10-20T20:04:00.000Z",
+   "source": "manual",
+   "request": { "song": "Sur la grande côte", "artist": "La Bottine Souriante", "part": "Couplets et refrains (A) / Mélodie (B)" },
+   "original": {
+    "guitar": "Guitare acoustique rythmique (musiciens de 1978 non crédités dans les sources trouvées)",
+    "amp": "Instrument acoustique",
+    "effects": "Aucun (enregistrement folk acoustique)",
+    "tuning": "Standard",
+    "notes": "Pièce courte (environ 1 min 51) de l'album Y'a ben du changement (1978), sous le titre « Sur la grand' côte ». Époque acoustique du groupe : accordéon, violon, guitare, harmonica et podorythmie, avant l'arrivée des cuivres."
+   },
+   "pedal": {
+    "name": "GCOTE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x10", "gain": 3, "vrGain": 5, "treble": 6.5, "middle": 5, "bass": 4.5, "presence": 6.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 9.5, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets et les refrains : un clean très clair, les deux micros splittés en simple bobinage, grattage sec et rapide sur la podorythmie, accents sur les contretemps. Canal B pour le lead : la mélodie de l'accordéon, du violon ou de l'harmonica jouée à la guitare, dans l'intro ou sur un tour instrumental. Un AC30 clair qui casse à peine, avec plus de middle et de volume pour passer devant. La pièce est courte et va vite : reste simple, en notes simples au médiator. Le compressor (PEDAL) reste allumé sur les deux canaux pour égaliser le grattage.",
+   "why": "En 1978, la Bottine est un groupe tout acoustique, et la guitare fait le rythme. Un Twin très clair, les micros en simple bobinage, un compressor léger et une reverb de pièce courte donnent un grattage égal qui reste serré à tempo rapide. Pas de delay pour que le rythme ne se brouille pas. Pour la mélodie, l'AC30 du canal B, poussé juste au bord de la saturation avec plus de middle et de volume, garde chaque note nette à tempo rapide, mieux qu'un son saturé.",
+   "confidence": "low",
+   "warnings": ["Pièce sans vraie partie de guitare électrique : la pédale donne un grattage d'électrique clean, pas un vrai son d'acoustique. La Godin (piezo) s'en approche plus naturellement."],
+   "sources": [
+    { "title": "Wikipedia: Y'a ben du changement", "url": "https://en.wikipedia.org/wiki/Y%27a_ben_du_changement" },
+    { "title": "45worlds: La Bottine Souriante, Y'a ben du changement", "url": "https://mail.45worlds.com/vinyl/album/8529" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "ea84a963-0fb7-489b-9a81-bfd35ee63ed4",
+   "createdAt": "2026-10-20T20:11:00.000Z",
+   "source": "manual",
+   "request": { "song": "Have You Ever Seen the Rain", "artist": "Creedence Clearwater Revival", "part": "Couplets et refrains (A) / Fills et lead (B)" },
+   "original": {
+    "guitar": "Guitare rythmique grattée de John Fogerty; guitare non documentée pour cette chanson (probablement une de ses Les Paul Custom, qu'il utilisait à l'époque)",
+    "amp": "Non documenté (probablement un Kustom ou un Fender clair, comme sur les autres disques de CCR)",
+    "effects": "Aucun effet de guitare notable; orgue Hammond et autres parties ajoutées en overdub par Fogerty",
+    "tuning": "Probablement standard",
+    "notes": "Tiré de Pendulum (décembre 1970), sorti en single en janvier 1971 (n° 8 aux États-Unis, n° 1 au Canada). Fogerty dit que la chanson parle des tensions dans le groupe avant le départ de son frère Tom. Le son est porté par l'orgue, le piano et la rythmique grattée."
+   },
+   "pedal": {
+    "name": "RAIN",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 7.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 6, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "both", "coils": "humbucker", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un blackface propre avec un tout petit grain pour la rythmique grattée des couplets et des refrains; gratte en croches régulières et laisse sonner les accords, un peu plus fort aux refrains. Les deux micros en humbucker donnent une rythmique pleine qui remplit bien en duo. Canal B : un tweed qui craque, pour le lead. Il n'y a pas de solo de guitare sur le disque : utilise B pour les petits fills entre les phrases du chant (pentatonique majeure, à la Fogerty), pour l'intro et pour reprendre à la guitare les phrases de l'orgue entre les refrains. Pour B, passe sur le micro chevalet.",
+   "why": "Sur Pendulum, la guitare de Fogerty est un accompagnement clair et rond, presque sans effets, sous l'orgue et le piano. Un blackface au bord de la saturation avec les deux humbuckers rend ce son plein sur A; une plaque légère remplace l'ambiance du studio. Pour le lead, un tweed style Bassman plus poussé donne le grain roots rock de Fogerty, avec plus de middle et un demi-point de volume pour passer devant.",
+   "confidence": "low",
+   "warnings": ["La guitare est surtout une rythmique grattée sous l'orgue et le piano : il n'y a pas de vrai solo de guitare. Le canal B sert aux fills et aux phrases d'orgue reprises à la guitare."],
+   "sources": [
+    { "title": "Wikipedia: Pendulum (Creedence Clearwater Revival album)", "url": "https://en.wikipedia.org/wiki/Pendulum_(Creedence_Clearwater_Revival_album)" },
+    { "title": "uDiscover Music: Pendulum, when CCR swung in a new direction", "url": "https://www.udiscovermusic.com/stories/rediscover-pendulum/" }
+   ]
+  }
+ ]
+}

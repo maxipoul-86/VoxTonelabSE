@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "52256678-0658-4f79-a8fd-6c1c8bac0a4c",
+   "createdAt": "2026-10-20T20:13:00.000Z",
+   "source": "manual",
+   "request": { "song": "I've Got a Tiger by the Tail", "artist": "Buck Owens", "part": "Couplets (A) / Licks et solo de Don Rich (B)" },
+   "original": {
+    "guitar": "Don Rich (guitare et fiddle) sur une Telecaster Custom à fini sparkle doré, selon Vintage Guitar; Buck Owens à la Telecaster aussi; Tom Brumley à la pedal steel",
+    "amp": "Non documenté. Son de Bakersfield : Tele très brillante dans un ampli clean, un peu poussé",
+    "effects": "Non documentés; probablement la chambre d'écho du studio de Capitol",
+    "tuning": "Standard",
+    "notes": "Single enregistré le 1er décembre 1964 au studio de Capitol à Hollywood, réalisé par Ken Nelson. Sixième n° 1 country de Buck Owens and His Buckaroos (février 1965) et n° 25 au Hot 100. Doyle Holly à la basse, Willie Cantu à la batterie."
+   },
+   "pedal": {
+    "name": "TIGER",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4, "vrGain": 5, "treble": 7, "middle": 5.5, "bass": 4.5, "presence": 6.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC15TB", "cabinet": "VOX AC15", "gain": 5.5, "vrGain": 5.5, "treble": 7, "middle": 6.5, "bass": 4.5, "presence": 6.5, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "CHAMBER 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "bridge", "coils": "single", "volume": 10, "tone": 9 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets : accords secs sur le contretemps, le shuffle rapide de Bakersfield. Canal B pour les licks et le solo de Don Rich : un clean brillant qui mord quand tu attaques fort au médiator près du chevalet. Le tone de la guitare reste à 9, c'est un son très brillant. Joue les licks en double cordes avec des glissés courts.",
+   "why": "Le son de Bakersfield, c'est une Telecaster très brillante, jouée fort dans un ampli clean qui commence à mordre. Le simple bobinage au micro chevalet avec le tone à 9 donne le twang de Don Rich; un AC15 Top Boost avec beaucoup de treble pousse un peu plus pour les licks. Une petite chambre imite l'écho de studio des années 60.",
+   "confidence": "low",
+   "warnings": [],
+   "sources": [
+    { "title": "Wikipedia: I've Got a Tiger By the Tail", "url": "https://en.wikipedia.org/wiki/I%27ve_Got_a_Tiger_By_the_Tail" },
+    { "title": "Vintage Guitar: The Lost Don Rich Telecaster", "url": "https://www.vintageguitar.com/90125/the-lost-don-rich-telecaster/" },
+    { "title": "Wikipedia: Don Rich", "url": "https://en.wikipedia.org/wiki/Don_Rich" }
+   ]
+  }
+ ]
+}

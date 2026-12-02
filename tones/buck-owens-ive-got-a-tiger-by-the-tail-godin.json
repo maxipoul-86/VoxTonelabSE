@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "471a222a-d07f-4ca5-ab92-9c1fd5ebfe1f",
+   "createdAt": "2026-10-20T20:14:00.000Z",
+   "source": "manual",
+   "request": { "song": "I've Got a Tiger by the Tail", "artist": "Buck Owens", "part": "Couplets (A) / Licks et solo de Don Rich (B)" },
+   "original": {
+    "guitar": "Don Rich (guitare et fiddle) sur une Telecaster Custom à fini sparkle doré, selon Vintage Guitar; Buck Owens à la Telecaster aussi; Tom Brumley à la pedal steel",
+    "amp": "Non documenté. Son de Bakersfield : Tele très brillante dans un ampli clean, un peu poussé",
+    "effects": "Non documentés; probablement la chambre d'écho du studio de Capitol",
+    "tuning": "Standard",
+    "notes": "Single enregistré le 1er décembre 1964 au studio de Capitol à Hollywood, réalisé par Ken Nelson. Sixième n° 1 country de Buck Owens and His Buckaroos (février 1965) et n° 25 au Hot 100. Doyle Holly à la basse, Willie Cantu à la batterie."
+   },
+   "pedal": {
+    "name": "TIGER G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3, "vrGain": 5, "treble": 5, "middle": 7.5, "bass": 4.5, "presence": 5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "AC15TB", "cabinet": "VOX AC15", "gain": 4.5, "vrGain": 5.5, "treble": 5, "middle": 8, "bass": 4.5, "presence": 5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "CHAMBER 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets : accords secs sur le contretemps. Canal B pour les licks et le solo de Don Rich, avec plus de grain et de middle. Le piezo est déjà brillant : pas besoin de forcer le treble, attaque fort au médiator pour le mordant. Si le compressor larsen, descends Sens à 2,5.",
+   "why": "Même recette de Bakersfield que la version Tele, ajustée pour le piezo : moins de gain, middle montés et plus de volume de canal. Le treble et la presence restent un demi-point plus haut que d'habitude pour le Godin parce que le son original est très brillant. Le compressor léger donne du sustain aux licks.",
+   "confidence": "low",
+   "warnings": ["Le twang d'une Telecaster au micro chevalet ne se reproduit pas avec un piezo : les licks de Don Rich sonneront plus acoustiques."],
+   "sources": [
+    { "title": "Wikipedia: I've Got a Tiger By the Tail", "url": "https://en.wikipedia.org/wiki/I%27ve_Got_a_Tiger_By_the_Tail" },
+    { "title": "Vintage Guitar: The Lost Don Rich Telecaster", "url": "https://www.vintageguitar.com/90125/the-lost-don-rich-telecaster/" },
+    { "title": "Wikipedia: Don Rich", "url": "https://en.wikipedia.org/wiki/Don_Rich" }
+   ]
+  }
+ ]
+}

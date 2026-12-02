@@ -5,7 +5,7 @@ import { SCALES } from '../tonelab/scales';
 import { AMP_NOTES, AMP_TYPES, CAB_TYPES, CHAIN_ORDERS, EFFECT_SLOTS, SLOT_KEYS, type ParamDef } from '../tonelab/spec';
 import type { ToneRecipe } from '../tonelab/recipe';
 import type { GuitarProfile, RigProfile } from './guitar';
-import { OFF_TOPIC, TOOL_NAME } from './schema';
+import { OFF_TOPIC, TOOL_NAME, UNUSED_EFFECTS } from './schema';
 
 function range(def: ParamDef): string {
   if (def.options) return def.options.map((o, i) => `${i}=${o}`).join(', ');
@@ -26,7 +26,7 @@ export function tonelabMenu(): string {
   for (const slot of SLOT_KEYS) {
     const s = EFFECT_SLOTS[slot];
     lines.push('', `${s.label.toUpperCase()} EFFECTS (slot "${slot}"), parameter keys and ranges:`);
-    for (const t of s.types) lines.push(`- ${t.name}: ${t.params.map((p) => `${p.key} ${range(p)}`).join('; ')}`);
+    for (const t of s.types.filter((t) => !UNUSED_EFFECTS.includes(t.name))) lines.push(`- ${t.name}: ${t.params.map((p) => `${p.key} ${range(p)}`).join('; ')}`);
   }
   lines.push('', 'Enum parameters take the number shown (e.g. order 0=PRE, 1=POST). Use the parameter keys exactly as written.');
   lines.push('EXPRESSION PEDAL TARGETS: OFF, VOLUME, A/GAIN A, A/GAIN B, A/VRGN A, A/VRGN B, D/INPUT, R/INPUT, or "<P|M|D|R>/<PARAM LABEL>" for a parameter of the chosen effect (e.g. P/MANUAL for VOX WAH, M/SPEED).');
@@ -51,16 +51,17 @@ function guitarLines(guitar: GuitarProfile): string {
 function pickupRule(guitar: GuitarProfile): string {
   return guitar.kind === 'piezo'
     ? 'Compensate for the piezo. It has no magnetic pickups: it is bright and percussive with less output and sustain, and high gain turns harsh and fizzy. The player keeps the guitar\'s preamp flat (volume 10, bass 5, mid 5, treble 5) for every song, so always answer those values and do all the shaping on the Tonelab: about 1 point less gain than for humbuckers, treble and presence around 4.5, middle 7.5-8, channel volume around 8.5-9, and consider COMP for sustain. When the original sound depends on magnetic-pickup character (heavy distortion, feedback, pickup switching), say so in warnings.'
-    : 'Compensate for pickups. Humbuckers are hotter than single coils: if the original used single coils, either set coils "single" (tone knob pulled) or keep humbuckers and lower gain about 1-2 points. When you choose "single", raise gain or channel volume a little to make up for the lower output. Guitar volume 10; tone 8 on the bridge, 7 on both or neck for clean parts, 9 for an extra-bright part.';
+    : 'Compensate for pickups. Humbuckers are hotter than single coils: if the original used single coils, either set coils "single" (tone knob pulled) or keep humbuckers and lower gain about 1-2 points. The channel volume ranges below are for single coils: with coils "humbucker", set both channels\' volume about 1 point lower, so every song plays at the same level and the player never has to touch the guitar\'s volume. Guitar volume 10; tone 8 on the bridge, 7 on both or neck for clean parts, 9 for an extra-bright part.';
 }
 
 /** Ranges from tones the player tested on this rig; keeps levels consistent from song to song. */
 const STARTING_RANGES = `STARTING RANGES THAT WORK ON THIS RIG (tested by the player; stay inside them unless the original clearly needs more, and say why)
 - Gain: clean 2.5-4.5, crunch 5-6.5, lead or chorus B 6-7.5. vrGain about 5 clean, up to 7 with gain.
 - Treble 6-7, presence about 6, bass 4.5-5, middle 5-6.5 on A and about 1 point more on B.
-- Channel volume: clean channels 8.5-9, crunch 7.5-8. Lower volumes sound far too quiet next to the other songs.
+- Channel volume: clean channels 8.5-9, crunch 7.5-8 (about 1 point lower on humbuckers, see the pickup rule). Lower volumes sound far too quiet next to the other songs.
 - nr: 2 on clean channels, 2.4 with gain; it stops feedback building between notes.
 - COMP: sens 3-3.5, level 5, attack 6. Higher sens with a loud clean channel feeds back.
+- For acoustic-guitar parts, use a clean amp (gain about 3) with COMP and a little room reverb, both pickups split to single coil on a guitar that has them. (The pedal's ACOUSTIC effect distorts on this rig, so it is not offered.)
 - Effects stay subtle in a live mix: reverb mix 1.5-2.5; slapback delay 100-140 ms, feedback 1, mix 1.5-2.5; longer delays (350-400 ms) feedback 2-3, mix 2-2.5; chorus mix 3-5.`;
 
 export function systemPrompt(guitar: GuitarProfile, rig: RigProfile): string {
@@ -78,7 +79,7 @@ THE RIG
 
 RULES
 - ${pickupRule(guitar)}
-- Channel A is always the rhythm sound of the verse. Channel B is the lead sound when the song has a guitar solo or lead part (often a bit more gain, middle and volume); otherwise it is the chorus sound (usually a little bigger: more gain or volume). Keep A active, and say in tips what B is for.
+- Channel A is always the rhythm sound, for verses and choruses. Channel B is always the lead sound, for the solo, fills and licks (usually a bit more gain and middle, and a little more volume so the lead stands out). When the original has no guitar solo, B is still a lead sound, for fills or a solo in place of another instrument's. Keep A active, and say in tips what B is for.
 - Balance channel volumes so switching A/B does not jump unless a lead boost is intended.
 - Use effects only when the original has them; set "on": false for unused slots but still pick a sensible type.
 - Delay time in ms; match the song tempo when you know it.

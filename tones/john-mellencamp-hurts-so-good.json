@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "f806df71-cdec-4443-ae28-5729c679cf98",
+   "createdAt": "2026-10-20T20:29:00.000Z",
+   "source": "manual",
+   "request": { "song": "Hurts So Good", "artist": "John Mellencamp", "part": "Riff, couplets et refrains (A) / Solo (B)" },
+   "original": {
+    "guitar": "Larry Crane et Mike Wanchic; guitares non documentées",
+    "amp": "Non documenté. Rock américain du début des années 80 : crunch de style Marshall, son sec et percutant",
+    "effects": "Aucun effet notable; production sèche",
+    "tuning": "Standard",
+    "notes": "Tiré de American Fool (1982), enregistré aux Cherokee Studios de Los Angeles, réalisé par Mellencamp et Don Gehman. Un riff de guitare crunchy porte la chanson, avec Kenny Aronoff à la batterie."
+   },
+   "pedal": {
+    "name": "HURTS",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "UK 68P", "cabinet": "UK H30 4x12", "gain": 6, "vrGain": 6, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 6.5, "nr": 2.4 },
+    "channelB": { "amp": "UK 68P", "cabinet": "UK H30 4x12", "gain": 7.5, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 5, "presence": 6, "volume": 7, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "bridge", "coils": "humbucker", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour le riff, les couplets et les refrains : un crunch style Plexi; joue le riff avec une attaque ferme et étouffe entre les accords pour que ça reste serré, et gratte plus large dans les refrains. Canal B pour le solo et les petits licks entre les phrases : plus de gain et de middle, un peu plus de volume. Écrase PEDAL (Tube OD) si tu veux plus de sustain dans le solo. Micro chevalet en humbucker.",
+   "why": "Le son d'American Fool est un rock sec et percutant, avec des guitares crunchy plutôt que très saturées, et presque pas d'effets. Un Plexi poussé avec les humbuckers rend ce crunch pour le riff et les refrains, et le même ampli un peu plus chaud sert au solo; une petite reverb de pièce suffit.",
+   "confidence": "low",
+   "warnings": [],
+   "sources": [
+    { "title": "Wikipedia: Hurts So Good", "url": "https://en.wikipedia.org/wiki/Hurts_So_Good" },
+    { "title": "Wikipedia: Larry Crane (guitarist)", "url": "https://en.wikipedia.org/wiki/Larry_Crane_(guitarist)" },
+    { "title": "American Songwriter: Behind the song, Hurts So Good", "url": "https://americansongwriter.com/hurts-so-good-john-mellencamp-lyrics-behind-song/" }
+   ]
+  }
+ ]
+}

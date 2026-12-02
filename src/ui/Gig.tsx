@@ -5,7 +5,9 @@ import { CloseButton, Modal } from './Modal';
 import { FindTone } from './FindTone';
 import { activeGuitar } from '../ai/guitar';
 import { recipeGuitarId } from '../tonelab/recipe';
-import { songTitle, suggestTones } from '../gig/match';
+import { linkedTone, songTitle, suggestTones } from '../gig/match';
+import { PRESETS, presetsFor } from '../tonelab/presets';
+import { Playlist } from './Playlist';
 
 const BRIDGE_TEXT = {
   off: 'Off',
@@ -25,6 +27,7 @@ export function GigStrip() {
   const np = gig.nowPlaying;
   const bridgeOk = gig.bridge === 'live' || gig.bridge === 'polling';
   const tone = items.find((r) => r.id === gig.toneId);
+  const fallback = PRESETS.find((r) => r.id === gig.fallbackId);
   const status = !bridgeOk ? BRIDGE_TEXT[gig.bridge] : !np?.running ? `${np?.player ?? 'Player'} not running` : `${np.player}: ${np.state}`;
   return (
     <>
@@ -34,7 +37,14 @@ export function GigStrip() {
         {bridgeOk && gig.track && (
           <>
             <span className="gig-strip-track">{[gig.track.artist, gig.track.title].filter(Boolean).join(' – ')}</span>
-            {tone ? <span className="lcd small">{tone.pedal.name}</span> : <span className="gig-strip-warn">no tone</span>}
+            {tone ? (
+              <span className="lcd small">{tone.pedal.name}</span>
+            ) : (
+              <>
+                <span className="gig-strip-warn">no tone</span>
+                {fallback && <span className="lcd small">{fallback.pedal.name}</span>}
+              </>
+            )}
             {tone && gig.toneDoubt && (
               <span className="gig-strip-warn" title={`Matched by song title only: ${gig.toneDoubt}`}>
                 close match
@@ -74,8 +84,11 @@ export function Gig({ onClose }: { onClose?: () => void }) {
   const np = gig.nowPlaying;
   const tone = items.find((r) => r.id === gig.toneId);
   const other = items.find((r) => r.id === gig.otherGuitarToneId);
+  const fallback = PRESETS.find((r) => r.id === gig.fallbackId);
+  const presets = presetsFor(guitar, settings.presetEdits);
+  const noMatch = settings.noMatchTone?.[guitar.id] ?? presets[0]?.id ?? '';
   const bank = items.filter((r) => recipeGuitarId(r) === guitar.id).sort((a, b) => (a.request.song ?? '').localeCompare(b.request.song ?? ''));
-  const linked = gig.track ? settings.trackLinks?.[gig.track.key] : undefined;
+  const linked = gig.track ? linkedTone(gig.track, items, guitar.id, settings.trackLinks)?.id : undefined;
   const bridgeOk = gig.bridge === 'live' || gig.bridge === 'polling';
   const playerText = !bridgeOk || !np ? '—' : np.running ? `${np.player}: ${np.state}` : `${np.player} not running`;
   const suggestions = gig.track && !tone ? suggestTones(gig.track, items, guitar.id) : [];
@@ -139,7 +152,14 @@ export function Gig({ onClose }: { onClose?: () => void }) {
                 </>
               ) : (
                 <div className="notice">
-                  No tone for “{[gig.track.artist, gig.track.title].filter(Boolean).join(' - ')}” on the {guitar.name}. The pedal keeps its current sound.
+                  No tone for “{[gig.track.artist, gig.track.title].filter(Boolean).join(' - ')}” on the {guitar.name}.{' '}
+                  {fallback ? (
+                    <>
+                      Loaded <span className="lcd small">{fallback.pedal.name}</span> instead.
+                    </>
+                  ) : (
+                    'The pedal keeps its current sound.'
+                  )}
                   {other && <> There is one for the {recipeGuitarName(other, settings.guitars)} ({other.pedal.name}).</>}
                   {!!suggestions.length && (
                     <div className="gig-suggest">
@@ -178,6 +198,20 @@ export function Gig({ onClose }: { onClose?: () => void }) {
           )}
         </section>
       )}
+      {following && (
+        <label className="field">
+          <span>When a track has no tone on the {guitar.name}</span>
+          <select value={noMatch} onChange={(e) => store.updateSettings({ noMatchTone: { ...settings.noMatchTone, [guitar.id]: e.target.value } })}>
+            {presets.map((r) => (
+              <option key={r.id} value={r.id}>
+                Load {r.pedal.name} · {r.request.song}
+              </option>
+            ))}
+            <option value="">Keep the current sound</option>
+          </select>
+        </label>
+      )}
+      <Playlist />
       {!(following && gig.bridge === 'unreachable') && (
         <p className="dim small row-gap wrap">
           <span>The bridge runs on the Windows laptop next to the player.</span>

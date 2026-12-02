@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "381531d7-c8ee-4726-8a30-9a34014b4df7",
+   "createdAt": "2026-10-20T20:14:00.000Z",
+   "source": "manual",
+   "request": { "song": "Folsom Prison Blues", "artist": "Johnny Cash", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Luther Perkins sur une Fender Esquire 1953 (un seul micro chevalet simple), cordes graves étouffées avec la paume : le boom-chicka-boom des Tennessee Two",
+    "amp": "Non documenté. Probablement un petit ampli Fender de l'époque, joué clean",
+    "effects": "Aucun effet sur la guitare à part l'ambiance du studio Sun (non documenté)",
+    "tuning": "Standard",
+    "notes": "Enregistré chez Sun à Memphis en 1955 (les sources donnent le 22 mars ou le 30 juillet), sorti en décembre 1955, avec Marshall Grant à la contrebasse. La version live d'At Folsom Prison (1968) garde le même son de Luther Perkins."
+   },
+   "pedal": {
+    "name": "FOLSOM",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 4.5, "vrGain": 5, "treble": 6.5, "middle": 6.5, "bass": 5, "presence": 6, "volume": 9, "nr": 2 },
+    "pedal": { "on": false, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3, "manual": 5, "mode": 1 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 100, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : le boom-chicka-boom des couplets. Pose le côté de la paume sur les cordes près du chevalet et alterne la note de basse et l'accord étouffé; c'est la main droite qui fait le son. Canal B pour le solo de Luther : des notes simples sur les cordes graves, toujours étouffées, un peu plus fortes. Si ta piste est la version live d'At Folsom Prison, monte un peu la reverb pour l'ambiance de la salle.",
+   "why": "Luther Perkins jouait une Esquire à un seul micro chevalet, clean, avec la paume sur les cordes : un tweed clean au micro chevalet en simple bobinage s'en approche. Le canal B ajoute du middle et un peu de volume pour que le solo ressorte sans changer le caractère. Une room courte remplace l'ambiance du petit studio Sun.",
+   "confidence": "medium",
+   "warnings": [],
+   "sources": [
+    { "title": "Johnny Cash Infocenter: Folsom Prison Blues", "url": "https://johnny-cash-infocenter.com/discography/recordings/takes/24/" },
+    { "title": "Premier Guitar: Luther Perkins' Johnny Cash guitars", "url": "https://www.premierguitar.com/videos/luther-perkins-johnny-cash-guitars" },
+    { "title": "Born to Listen: July 30, Johnny Cash recorded Folsom Prison Blues in 1955", "url": "https://borntolisten.com/2017/07/30/july-30-johnny-cash-recorded-folsom-prison-blues-in-1955/" }
+   ]
+  }
+ ]
+}

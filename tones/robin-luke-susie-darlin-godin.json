@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "7fa4a160-e501-445c-a0ed-fa137b69a406",
+   "createdAt": "2026-10-20T20:62:00.000Z",
+   "source": "manual",
+   "request": { "song": "Susie Darlin'", "artist": "Robin Luke", "part": "Couplets et refrains (A) / Mélodie et fills (B)" },
+   "original": {
+    "guitar": "Non documentée (Robin Luke jouait de la guitare; le guitariste de la session n'est pas nommé dans les sources trouvées)",
+    "amp": "Non documenté",
+    "effects": "Écho naturel : la salle de bain à côté de la chambre servait de chambre d'écho",
+    "tuning": "Standard",
+    "notes": "Enregistré au début de mai 1958 dans la chambre du réalisateur Bob Bertram à Honolulu, sorti sur Bertram International puis Dot; n° 5 aux États-Unis. Ballade douce au rythme sautillant. Le fichier de la playlist (« Cha cha couple ») est une version pour la danse."
+   },
+   "pedal": {
+    "name": "SUZIE G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 4, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "CHAMBER 1", "params": { "time": 4, "mix": 2.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour la rythmique douce des couplets et des refrains : le piezo convient très bien à cette ballade, presque comme une acoustique. Canal B pour le lead clean : l'intro, les petits fills entre les phrases du chant et la mélodie du refrain en notes simples si tu fais un break instrumental. Le compressor (PEDAL) égalise le grattage et donne du sustain aux notes; si ça larsen, descends COMP Sens à 2,5. L'EQ de la guitare reste à plat.",
+   "why": "Même recette tweed et chambre que la version Tele, ajustée pour le piezo : moins de gain, treble et presence baissés, middle montés pour adoucir l'attaque, et un compressor léger. Sur B, un peu plus de gain et de volume pour que la mélodie passe devant. Une ballade claire comme celle-ci est idéale pour la Godin.",
+   "confidence": "low",
+   "warnings": ["Il y a peu de guitare sur le disque et l'équipement n'est pas documenté : c'est un son clair et doux pour accompagner. La version de la playlist est un arrangement cha-cha pour la danse, vérifie la tonalité (le fichier indique sol / mi mineur)."],
+   "sources": [
+    { "title": "Wikipedia: Susie Darlin'", "url": "https://en.wikipedia.org/wiki/Susie_Darlin%27" },
+    { "title": "Wikipedia: Robin Luke", "url": "https://en.wikipedia.org/wiki/Robin_Luke" }
+   ]
+  }
+ ]
+}

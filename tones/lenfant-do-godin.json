@@ -1,0 +1,48 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "07011c2e-a04a-4840-b964-d0b8c66e00d6",
+   "createdAt": "2026-10-20T20:36:00.000Z",
+   "source": "manual",
+   "request": { "song": "L'enfant do", "artist": "Creedence Clearwater Revival", "part": "Rythmique des couplets (A) / Licks et fills (B)", "notes": "Version française de Cotton Fields (CCR)" },
+   "original": {
+    "guitar": "John Fogerty à la guitare solo; Tom Fogerty à la rythmique, une guitare acoustique selon une critique de l'album. Selon Equipboard, John enregistre avec ses Gibson Les Paul Custom (humbuckers, Bigsby) à partir de Willy and the Poor Boys",
+    "amp": "Probablement un Kustom de la série K200 : c'est l'ampli que Fogerty utilisait presque toujours à l'époque de CCR (non documenté pour cette chanson). Son clean à légèrement crunchy, très peu saturé",
+    "effects": "Aucun effet documenté; reverb légère de studio",
+    "tuning": "Standard (probablement; non confirmé pour cette chanson)",
+    "notes": "Reprise de Lead Belly sur Willy and the Poor Boys (1969), enregistré aux studios Wally Heider à San Francisco; sortie en single en 1970 (face B de It Came Out of the Sky hors des États-Unis). La piste du playlist est une version française chantée sur l'arrangement de Cotton Fields; le nom du fichier indique la tonalité de do."
+   },
+   "pedal": {
+    "name": "ENFANT G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "La piste est en do. Canal A pour la rythmique des couplets : le piezo fait très bien la guitare acoustique de Tom Fogerty; grattage country enlevé en accords ouverts, alternance basse-accord. Canal B pour les licks et les fills de John entre les phrases, un tweed qui graisse un peu, plus fort. Le compressor égalise le grattage et donne du sustain aux licks; si ça larsen, descends COMP Sens à 2,5.",
+   "why": "Sur Cotton Fields, la rythmique est acoustique et la guitare solo de Fogerty est clean et directe, presque sans effets : le piezo convient très bien à la rythmique. Par rapport à la version Tele, un point de gain en moins, treble et presence baissés et middle montés contre le côté nasillard, un compressor léger et plus de volume de canal. L'égalisation de la guitare reste à plat.",
+   "confidence": "low",
+   "warnings": ["Les licks de John Fogerty viennent d'une Les Paul à humbuckers : au piezo, ils sonneront plus légers et plus acoustiques. Pour les fills, la Tele est plus proche.", "La guitare et l'ampli exacts de Cotton Fields ne sont pas documentés; les sources ne parlent que de l'équipement de Fogerty en général."],
+   "sources": [
+    { "title": "Wikipedia: Willy and the Poor Boys", "url": "https://en.wikipedia.org/wiki/Willy_and_the_Poor_Boys" },
+    { "title": "Equipboard: Creedence Clearwater Revival, Willy and the Poor Boys", "url": "https://equipboard.com/albums/creedence-clearwater-revival-willy-and-the-poor-boys" },
+    { "title": "Equipboard: John Fogerty's Gear", "url": "https://equipboard.com/pros/john-fogerty" },
+    { "title": "Albumism: Willy and the Poor Boys anniversary", "url": "https://albumism.com/features/creedence-clearwater-revival-willy-and-the-poor-boys-album-anniversary" },
+    { "title": "Live for Live Music: Jamfather Gems, Willy and the Poor Boys", "url": "https://liveforlivemusic.com/news/jamfather-gems-4-creedence-clearwater-revival-willie-and-the-poor-boys-classic-review/" },
+    { "title": "Premier Guitar: John Fogerty, That Old Travelin' Bone", "url": "https://www.premierguitar.com/artists/john-fogerty-that-old-travelin-bone?page=2" },
+    { "title": "Guitarinsite: John Fogerty, His Guitars and Gear", "url": "https://guitarinsite.nl/?p=1087" }
+   ]
+  }
+ ]
+}

@@ -6,7 +6,7 @@
    "id": "9d5f2b7e-6c3a-4f19-b8e2-1a7c4e9d6b93",
    "createdAt": "2026-10-17T13:00:00.000Z",
    "source": "manual",
-   "request": { "song": "Wagon Wheel", "artist": "Darius Rucker", "part": "Couplets, simulation acoustique (A) / Fills et solo électrique (B)" },
+   "request": { "song": "Wagon Wheel", "artist": "Darius Rucker", "part": "Couplets en grattage clean (A) / Fills et solo électrique (B)" },
    "original": {
     "guitar": "Arrangement mené par la guitare acoustique, avec violon, banjo et mandoline ; guitares électriques par des musiciens de session (non crédités dans les sources trouvées)",
     "amp": "Non documenté. Électrique : son clean nashvillien moderne, ampli de style Fender",
@@ -18,9 +18,9 @@
     "name": "WAGON",
     "chain": "M-D-R",
     "activeChannel": "A",
-    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x10", "gain": 2.5, "vrGain": 5, "treble": 6, "middle": 5, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x10", "gain": 3, "vrGain": 5, "treble": 6, "middle": 5, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
     "channelB": { "amp": "AC15TB", "cabinet": "VOX AC30", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
-    "pedal": { "on": true, "type": "ACOUSTIC", "params": { "body": 6, "bass": 5, "treble": 6.5 } },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
     "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
     "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 130, "feedback": 1, "tone": 6, "mix": 2 } },
     "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 1.5 } },
@@ -28,9 +28,10 @@
     "exp2": "OFF"
    },
    "guitar": { "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
-   "tips": "Canal A : la chanson repose sur une guitare acoustique grattée ; l'effet ACOUSTIC dans le slot PEDAL fait sonner ton électrique comme une acoustique. Gratte la progression de quatre accords avec un va-et-vient léger et régulier. Canal B : l'électrique pour les fills et le solo. En passant sur B, coupe PEDAL (sinon la simulation acoustique reste active) et allume DELAY pour le slapback ; mets le sélecteur au chevalet pour plus de twang. Laisse de la place au violon et au banjo : licks courts, double stops et bends façon pedal steel.",
-   "why": "Sans guitariste acoustique dans le groupe, une simulation acoustique dans un ampli très clean couvre la partie principale ; les micros splittés en position du milieu donnent la source la moins « électrique ». Pour les fills, un son clean de Tele légèrement compressé avec un slapback et de la reverb, ici un AC15TB qui casse à peine pour le solo.",
+   "tips": "Canal A : la chanson repose sur une guitare acoustique grattée ; un clean très propre, les deux micros splittés en simple bobinage, et le compressor (PEDAL) qui égalise le grattage. Gratte la progression de quatre accords avec un va-et-vient léger et régulier. Canal B : l'électrique pour les fills et le solo. En passant sur B, garde le compressor pour le sustain et allume DELAY pour le slapback ; mets le sélecteur au chevalet pour plus de twang. Laisse de la place au violon et au banjo : licks courts, double stops et bends façon pedal steel.",
+   "why": "Sans guitariste acoustique dans le groupe, un grattage clean et compressé dans un ampli très clean couvre la partie principale ; les micros splittés en position du milieu donnent la source la moins « électrique », et une reverb de pièce légère ajoute de l'air. Pour les fills, un son clean de Tele légèrement compressé avec un slapback et de la reverb, ici un AC15TB qui casse à peine pour le solo.",
    "confidence": "low",
+   "warnings": ["La partie principale est une guitare acoustique : la pédale donne un grattage d'électrique clean, pas un vrai son d'acoustique. La Godin (piezo) s'en approche plus naturellement."],
    "sources": [
     { "title": "Wikipedia: True Believers (Darius Rucker album)", "url": "https://en.wikipedia.org/wiki/True_Believers_(Darius_Rucker_album)" },
     { "title": "Songfacts: Wagon Wheel", "url": "https://dev-www.songfacts.com/facts/darius-rucker/wagon-wheel" }

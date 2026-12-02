@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "3927f4f0-12f4-4939-aece-8f2c4449e2a7",
+   "createdAt": "2026-10-20T20:13:00.000Z",
+   "source": "manual",
+   "request": { "song": "Que la lune est belle ce soir", "artist": "Julie Daraîche", "part": "Couplets (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documenté. Country québécois de la fin des années 70 : probablement guitare acoustique, guitare électrique et steel guitar",
+    "amp": "Non documenté",
+    "effects": "Non documenté. Probablement de la reverb",
+    "tuning": "Standard",
+    "notes": "Tirée de l'album Un verre sur la table et Que la lune est belle ce soir, sacré album country de l'année au premier gala de l'ADISQ en 1979. Julie Daraîche, la reine du country québécois, l'a réenregistrée plus tard pour 30 ans de succès volume 2. Le fichier de la playlist est une trame karaoké."
+   },
+   "pedal": {
+    "name": "LUNEBL G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 4.5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "SPRING 2", "params": { "time": 4, "mix": 2.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour l'accompagnement : arpèges doux ou grattage léger, le piezo donne un beau son acoustique pour cette ballade. Canal B pour les fills et le solo : bends sur la corde de si et swells de volume à la pédale d'expression pour imiter la steel guitar. Descends COMP Sens à 2,5 si ça larsen.",
+   "why": "Une ballade country accompagnée en arpèges convient bien au piezo, et le tweed du canal B donne plus de rondeur aux fills. Même recette que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés et middle montés pour adoucir le côté nasillard, un compressor léger pour le sustain et plus de volume de canal pour compenser la sortie plus faible. L'EQ de la guitare reste à plat; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Le piezo a moins de sustain qu'un micro magnétique : les notes tenues et les imitations de steel guitar s'éteignent plus vite, même avec le compressor. Si ça larsen, descends COMP Sens à 2,5."],
+   "sources": [
+    { "title": "Wikipedia: Julie Daraîche", "url": "https://en.wikipedia.org/wiki/Julie_Dara%C3%AEche" },
+    { "title": "Noovo Moi : Julie Daraîche, grande dame du country, est décédée", "url": "https://www.noovomoi.ca/en-vedette/julie-daraiche-grande-dame-country-decedee.html" }
+   ]
+  }
+ ]
+}

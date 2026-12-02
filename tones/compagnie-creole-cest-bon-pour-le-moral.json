@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "2dcd2376-ebc5-4bb7-acbb-e41b66164a81",
+   "createdAt": "2026-10-20T20:44:00.000Z",
+   "source": "manual",
+   "request": { "song": "C'est bon pour le moral", "artist": "La Compagnie créole", "part": "Couplets et refrains (A) / Riffs et lead (B)" },
+   "original": {
+    "guitar": "Arthur Apatou et José Sébéloué, les guitaristes du groupe ; modèles de guitare non documentés",
+    "amp": "Non documenté. Pop antillaise du début des années 80 : guitare clean, sèche et funky",
+    "effects": "Probablement de la compression (non documenté)",
+    "tuning": "Standard",
+    "notes": "Sorti en 1983, vendu à environ 500 000 exemplaires selon Wikipédia. Daniel Vangarde a produit plusieurs disques du groupe."
+   },
+   "pedal": {
+    "name": "MORAL",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3, "vrGain": 5, "treble": 7, "middle": 5.5, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 6, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "both", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : la rythmique funky des couplets et des refrains, petits accords sur les cordes aiguës, courts et étouffés, avec du grattage étouffé entre les accords. Canal B : le lead, l'AC30 Top Boost plus mordant et plus fort. Pas de solo de guitare documenté : sers-toi de B pour l'intro, les riffs de cuivres ou de clavier rejoués à la guitare, les fills entre les phrases et la pause instrumentale. Si ça larsen avec le compressor, baisse COMP Sens à 2,5.",
+   "why": "Un clean sec et compressé fait claquer la rythmique funky des contretemps. Le BLACK 2x12 reste propre même quand tu grattes fort, dans les couplets comme dans les refrains. L'AC30TB du canal B, un peu plus poussé, avec plus de middle et de volume, donne du chime et du mordant aux notes simples pour qu'elles sortent du mix.",
+   "confidence": "low",
+   "warnings": ["L'équipement du disque n'est pas documenté : son bâti selon le style. La guitare est surtout rythmique, derrière la voix et les claviers des backing tracks."],
+   "sources": [
+    { "title": "Wikipedia: La Compagnie Créole", "url": "https://en.wikipedia.org/wiki/La_Compagnie_Cr%C3%A9ole" }
+   ]
+  }
+ ]
+}

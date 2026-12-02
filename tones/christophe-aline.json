@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "89dcb6b5-43a4-44f4-ae8b-adfc79f693d8",
+   "createdAt": "2026-10-20T20:40:00.000Z",
+   "source": "manual",
+   "request": { "song": "Aline", "artist": "Christophe", "part": "Couplets et refrains (A) / Mélodie et fills (B)" },
+   "original": {
+    "guitar": "Non documenté pour l'enregistrement; Christophe a composé la chanson à la guitare",
+    "amp": "Non documenté. Ballade lente de 1965 : probablement une guitare électrique clean en arpèges dans un arrangement d'orchestre",
+    "effects": "Probablement la reverb de l'ampli ou du studio (non documenté)",
+    "tuning": "Standard",
+    "notes": "Sortie en 1965 chez Disc'AZ, composée par Christophe et arrangée par Jacques Denjean. Une ballade lente et romantique, au balancement ternaire. La piste du playlist est un arrangement « slow » en do."
+   },
+   "pedal": {
+    "name": "ALINE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3, "vrGain": 5, "treble": 6, "middle": 5.5, "bass": 5, "presence": 6, "volume": 7.5, "nr": 2 },
+    "channelB": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 5, "vrGain": 5.5, "treble": 6, "middle": 7, "bass": 5, "presence": 6, "volume": 8, "nr": 2 },
+    "pedal": { "on": false, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "TEXTREM", "params": { "speed": 4, "depth": 4, "spread": 5 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 380, "feedback": 2, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "SPRING 2", "params": { "time": 4, "mix": 2.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "neck", "coils": "humbucker", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "La piste est en do. Canal A pour les couplets et les refrains : un clean blackface rond au micro manche, en arpèges de triolets (le balancement ternaire du slow) ; dans les refrains (« Et j'ai crié, crié… »), gratte des accords pleins. Canal B pour le lead : un AC30 un peu plus chaud et plus fort, avec plus de middle. Pas de solo de guitare documenté : joue sur B la mélodie de la voix en intro et dans la pause instrumentale (la partie d'orchestre rejouée à la guitare), et de petits fills entre les phrases. Joue au médiator léger ou aux doigts, avec un vibrato lent, et laisse sonner : la spring reverb fait le reste.",
+   "why": "Aline est une ballade lente portée par la voix et l'orchestre de Jacques Denjean : la guitare y sert surtout d'accompagnement en arpèges. Un clean blackface au micro manche donne la rondeur des slows des années 60, avec une spring reverb bien présente. Sur B, l'AC30 un peu plus poussé fait chanter la mélodie comme un lead yé-yé : il reste presque clean, avec juste assez de grain pour tenir les notes.",
+   "confidence": "low",
+   "warnings": ["L'arrangement original repose surtout sur la voix et l'orchestre; la guitare de l'enregistrement n'est pas documentée. Le canal A est un accompagnement clean pour le slow, le canal B la mélodie rejouée à la guitare."],
+   "sources": [
+    { "title": "Wikipedia: Aline (song)", "url": "https://en.wikipedia.org/wiki/Aline_(song)" },
+    { "title": "Franco.wiki : Aline (chanson)", "url": "https://franco.wiki/fr/Aline_(chanson).html" },
+    { "title": "INA : Christophe, Aline (1965)", "url": "https://mediaclip.ina.fr/fr/i21105068-christophe-aline.html" }
+   ]
+  }
+ ]
+}

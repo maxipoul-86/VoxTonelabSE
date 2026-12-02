@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "bb228d01-8501-4eb7-838b-fbe4202da808",
+   "createdAt": "2026-10-20T20:32:00.000Z",
+   "source": "manual",
+   "request": { "song": "You're Sixteen", "artist": "Ringo Starr", "part": "Couplets et refrains (A) / Solo et fills (B)" },
+   "original": {
+    "guitar": "Jimmy Calvert à la guitare électrique (selon The Beatles Bible) ; modèle non documenté",
+    "amp": "Non documenté",
+    "effects": "Reverb de studio (style de l'époque, non documenté)",
+    "tuning": "Standard",
+    "notes": "Reprise de Johnny Burnette (1960), tirée de l'album Ringo (1973), réalisé par Richard Perry. Piste de base enregistrée le 5 mars 1973 aux Sunset Sound Recorders de Los Angeles, avec Nicky Hopkins au piano, Klaus Voormann à la basse et Harry Nilsson aux chœurs. Le solo est un « mouth sax » de Paul McCartney (une imitation de saxophone avec la bouche)."
+   },
+   "pedal": {
+    "name": "SIXTN G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 4, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 5.5, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A : le shuffle rock 'n' roll des couplets et des refrains, accords courts ; le piezo a une attaque sèche, alors gratte un peu moins fort qu'avec la Tele et étouffe légèrement. Canal B : la mélodie du solo si tu la joues à la guitare, et de petits fills entre les phrases ; un peu plus fort, et le compressor l'aide à tenir. Si ça larsen, descends COMP Sens à 2,5.",
+   "why": "Même recette tweed que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés et middle montés pour adoucir le côté nasillard, un compressor léger pour le sustain et plus de volume de canal pour compenser la sortie plus faible. L'égalisation de la guitare reste à plat ; tout se règle sur le Tonelab.",
+   "confidence": "low",
+   "warnings": ["Le solo du disque n'est pas à la guitare (c'est un « mouth sax ») et le piano mène l'arrangement : ce son est une rythmique rock 'n' roll utile avec la trame, et le canal B te permet de jouer la mélodie du solo si tu veux.", "Un piezo ne reproduit pas tout à fait le grain d'un micro magnétique : attends-toi à un son plus brillant, plus léger, avec une attaque plus acoustique."],
+   "sources": [
+    { "title": "Wikipedia: You're Sixteen", "url": "https://en.wikipedia.org/wiki/You%27re_Sixteen" },
+    { "title": "The Beatles Bible: You're Sixteen", "url": "https://www.beatlesbible.com/people/ringo-starr/songs/youre-sixteen/" }
+   ]
+  }
+ ]
+}

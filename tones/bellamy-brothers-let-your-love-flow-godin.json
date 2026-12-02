@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "ba04b976-abcb-4dda-ab34-5e14df0c0ce9",
+   "createdAt": "2026-10-20T20:22:00.000Z",
+   "source": "manual",
+   "request": { "song": "Let Your Love Flow", "artist": "The Bellamy Brothers", "part": "Couplets, son acoustique (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "David et Howard Bellamy, Richard Bennett et Doug Rhone (selon les crédits MusicBrainz); arrangement porté par les guitares acoustiques",
+    "amp": "Instruments acoustiques; non documenté pour l'électrique : son de studio de LA du milieu des années 70, ampli de style Fender clean",
+    "effects": "Légère compression, delay, reverb plate de studio (style de l'époque, non documenté)",
+    "tuning": "Standard",
+    "notes": "Enregistré en octobre 1975 au Wally Heider Recording Studio, à Hollywood; réalisé par Phil Gernhard et Tony Scotti; extrait sorti en 1976. Écrit par Larry Williams."
+   },
+   "pedal": {
+    "name": "LOVE G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x10", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "channelB": { "amp": "AC15TB", "cabinet": "VOX AC30", "gain": 3.5, "vrGain": 5, "treble": 4.5, "middle": 8, "bass": 4.5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "STEREO CHORUS", "params": { "speed": 0.7, "depth": 3, "manual": 5, "mix": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 300, "feedback": 1.5, "tone": 4, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 4, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets : le piezo dans un ampli très clean sonne déjà comme une acoustique, plus proche que le grattage clean de la version Tele. Gratte léger et régulier. Canal B pour les fills, les arpèges et le solo, avec un peu plus de grain et de middle; écrase DELAY pour un écho court derrière les notes. Rien à écraser en changeant de canal. Écrase MOD pour un doux chorus stéréo, une touche années 70. Si le compressor larsen, descends Sens à 2,5.",
+   "why": "La chanson est portée par les guitares acoustiques, et le piezo du Godin fait ce travail tout seul, sans footswitch à gérer entre les canaux. On garde le blackface clean et l'AC15 de la version Tele, avec treble et presence baissés, middle montés et plus de volume de canal pour compenser la sortie plus faible. Le même compressor léger que sur la Tele égalise le grattage et donne du sustain aux fills.",
+   "confidence": "low",
+   "warnings": [],
+   "sources": [
+    { "title": "MusicBrainz: Let Your Love Flow credits (Singers & Songwriters 1973-1976)", "url": "https://musicbrainz-mirror.music-assistant.io/release/f4c8e5b2-4164-43c5-a600-a94e431b5a2a" },
+    { "title": "Wikipedia: The Bellamy Brothers", "url": "https://en.wikipedia.org/wiki/The_Bellamy_Brothers" },
+    { "title": "Goldmine: The Bellamy Brothers celebrate their 50th anniversary", "url": "https://www.goldminemag.com/columns/the-bellamy-brothers-celebrate-their-50th-anniversary/" }
+   ]
+  }
+ ]
+}

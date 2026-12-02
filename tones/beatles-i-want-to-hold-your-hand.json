@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "08378fff-c9ed-400d-a9db-a5f0422da445",
+   "createdAt": "2026-10-20T20:26:00.000Z",
+   "source": "manual",
+   "request": { "song": "I Want to Hold Your Hand", "artist": "The Beatles", "part": "Couplets et refrains (A) / Riff d'intro et fills (B)" },
+   "original": {
+    "guitar": "John Lennon, Rickenbacker 325 ; George Harrison, Gretsch Country Gentleman (micros Filter'Tron)",
+    "amp": "Vox AC30 (probablement ; non confirmé pour cette chanson)",
+    "effects": "Aucun effet documenté",
+    "tuning": "Standard",
+    "notes": "Enregistré le 17 octobre 1963 aux studios EMI (Abbey Road), la première session des Beatles sur un magnétophone 4 pistes. Les accents de guitare de l'intro et des « I can't hide » font partie du son."
+   },
+   "pedal": {
+    "name": "HOLDHD",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 7, "nr": 2.4 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 6.5, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 7.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 2 } },
+    "reverb": { "on": false, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "humbucker", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : la rythmique sautillante des couplets et des refrains, y compris les passages forts « I can't hide » ; garde les accords courts et fais claquer les accents. Le pont (« And when I touch you... ») est plus doux : reste sur A et joue plus léger. Canal B : le son lead, avec plus de gain et de middle et un demi-point de volume pour ressortir sans sauter. Il n'y a pas de solo de guitare sur le disque : sers-toi de B pour le riff d'intro, les petits fills entre les phrases du chant et, si tu veux un break instrumental, la mélodie du couplet en notes simples.",
+   "why": "La Country Gentleman de Harrison a des micros Filter'Tron, plus proches d'un humbucker que d'un single coil : on garde les humbuckers au chevalet, avec un gain modéré. L'AC30TB qui casse à peine donne le côté brillant et jangly des Beatles de 1963 sur A ; sur B, le même AC30TB poussé un peu plus, avec plus de middle, fait chanter les notes simples sans changer de couleur.",
+   "confidence": "medium",
+   "warnings": [],
+   "sources": [
+    { "title": "Guitar World: How the Beatles crafted the guitar and bass tones that forever changed the sound of rock music", "url": "https://www.guitarworld.com/features/the-beatles-guitar-bass-tones-legacy" }
+   ]
+  }
+ ]
+}

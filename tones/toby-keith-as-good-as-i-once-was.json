@@ -6,7 +6,7 @@
    "id": "3f9c7a1e-4d2b-4b86-a5e3-8d6f2c9b1e7b",
    "createdAt": "2026-10-17T12:20:00.000Z",
    "source": "manual",
-   "request": { "song": "As Good As I Once Was", "artist": "Toby Keith", "part": "Couplets (A) / Riff, refrains et solo (B)" },
+   "request": { "song": "As Good As I Once Was", "artist": "Toby Keith", "part": "Couplets et refrains (A) / Riff, fills et solo (B)" },
    "original": {
     "guitar": "Musiciens de session de Nashville (non crédités dans les sources trouvées)",
     "amp": "Non documenté. Country de Nashville du milieu des années 2000 : Tele dans un ampli de style Fender ou Vox, crunch façon Marshall dans les refrains, ampli EL84 au bord de la saturation pour les leads",
@@ -18,7 +18,7 @@
     "name": "TOBY",
     "chain": "M-D-R",
     "activeChannel": "A",
-    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4.5, "vrGain": 5, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 7.5, "nr": 2 },
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 7.5, "nr": 2 },
     "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 6.5, "vrGain": 6, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
     "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
     "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
@@ -28,8 +28,8 @@
     "exp2": "OFF"
    },
    "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
-   "tips": "Canal A pour les couplets : propre, avec un peu de mordant quand tu attaques. Étouffe les cordes avec la main droite pour garder la rythmique serrée. Canal B pour le riff signature, les refrains plus crunchy et le solo : un EL84 au bord de la saturation. Monte le bouton de tonalité à 9 pour le solo, et baisse le volume de la guitare à 8 si le riff devient trop poilu. Hybrid picking et cordes claquées pour les passages chicken pickin'.",
-   "why": "Les succès country du milieu des années 2000 utilisent une Tele propre et compressée dans les couplets, puis un son plus crunchy pour les refrains et les leads. Une Tele dans un ampli EL84 poussé, compressée pour le sustain, avec un slapback qui double chaque note : le son lead classique de Nashville des années 2000.",
+   "tips": "Canal A pour les couplets et les refrains : propre, avec du mordant quand tu attaques. Étouffe les cordes avec la main droite dans les couplets pour garder la rythmique serrée, puis ouvre et creuse dans les refrains pour qu'ils craquent plus. Canal B pour le riff signature, les fills et le solo : un EL84 au bord de la saturation, plus de middle et un peu plus fort. Monte le bouton de tonalité à 9 pour le solo, et baisse le volume de la guitare à 8 si le riff devient trop poilu. Hybrid picking et cordes claquées pour les passages chicken pickin'.",
+   "why": "Les succès country du milieu des années 2000 utilisent une Tele propre et compressée, qui craque un peu plus dans les refrains quand on creuse, puis un son plus crunchy pour le riff et les leads. Une Tele dans un ampli EL84 poussé, compressée pour le sustain, avec un slapback qui double chaque note : le son lead classique de Nashville des années 2000.",
    "confidence": "low",
    "sources": [
     { "title": "Wikipedia: As Good as I Once Was", "url": "https://en.wikipedia.org/wiki/As_Good_as_I_Once_Was" },

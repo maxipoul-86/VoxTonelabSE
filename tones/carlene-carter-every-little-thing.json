@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "2494f626-4b2b-4180-991b-3ff3591ee38d",
+   "createdAt": "2026-10-20T20:12:00.000Z",
+   "source": "manual",
+   "request": { "song": "Every Little Thing", "artist": "Carlene Carter", "part": "Couplets et refrains (A) / Riffs et solo (B)" },
+   "original": {
+    "guitar": "Non documenté pour la pièce. Sur l'album Little Love Letters : John Jorgenson (guitare lead électrique et acoustique), Howie Epstein (guitares), Carlene Carter (guitares), Albert Lee et David Lindley (acoustique)",
+    "amp": "Non documenté. Son country-rock des années 90, clean brillant à crunch léger",
+    "effects": "Reverb de studio légère (style de l'époque, non documenté)",
+    "tuning": "Standard",
+    "notes": "Tirée de Little Love Letters (1993), réalisé par Howie Epstein. Écrite par Carlene Carter et Al Anderson (NRBQ). Une critique de Hot Press parle de riffs de guitare mélodiques par-dessus une guitare acoustique qui pousse."
+   },
+   "pedal": {
+    "name": "EVERY",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 4.5, "vrGain": 5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 5.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": false, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3, "manual": 5, "mode": 1 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets et les refrains : accords ouverts et petits arpèges qui sonnent dans les couplets, accords pleins dans les refrains en attaquant plus fort pour faire craquer l'AC30; la guitare acoustique de la piste porte le rythme, alors reste léger. Canal B pour le lead : les riffs mélodiques entre les phrases de voix, l'intro et le break instrumental, à la John Jorgenson. Un peu plus de gain, de middle et de volume pour passer au-dessus du mix, mais ça reste clean-ish. Petits bends et double cordes, en hybrid picking si tu peux.",
+   "why": "La chanson est du country-rock pop des années 90, portée par une guitare acoustique et des riffs électriques mélodiques. Un AC30 Top Boost presque clean donne le jangle brillant des couplets et des refrains et mord juste assez quand tu attaques; sur B, le même ampli un peu plus poussé, avec plus de middle et de volume, fait chanter les riffs et le solo comme un lead country-rock, sans trop saturer. Une reverb à plaque légère donne le côté studio.",
+   "confidence": "low",
+   "warnings": ["Les guitaristes de la pièce ne sont pas identifiés dans les sources trouvées : le son est bâti selon le style et les musiciens de l'album."],
+   "sources": [
+    { "title": "Wikipedia: Little Love Letters", "url": "https://en.wikipedia.org/wiki/Little_Love_Letters" },
+    { "title": "Hot Press: Little Love Letters", "url": "https://www.hotpress.com/music/little-love-letters-551765" }
+   ]
+  }
+ ]
+}

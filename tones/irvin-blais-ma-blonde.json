@@ -1,0 +1,42 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "706fb6d7-31c9-45f4-a492-da17db47a09d",
+   "createdAt": "2026-10-20T20:14:00.000Z",
+   "source": "manual",
+   "request": { "song": "Ma blonde", "artist": "Irvin Blais", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Non documentée (aucune source trouvée pour cette chanson)",
+    "amp": "Non documenté. Country québécois : probablement un ampli Fender clair pour le rythme et un tweed un peu poussé pour les solos",
+    "effects": "Probablement un delay slapback, une reverb à ressort et une compression légère (selon le style, non documenté)",
+    "tuning": "Standard (probablement)",
+    "notes": "Aucune source ne documente cette chanson ni l'équipement. Son bâti à partir du country contemporain pour lequel Irvin Blais est connu."
+   },
+   "pedal": {
+    "name": "BLONDE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 6, "vrGain": 6, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 130, "feedback": 1, "tone": 6, "mix": 2 } },
+    "reverb": { "on": true, "type": "SPRING 2", "params": { "time": 3.5, "mix": 2.2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "both", "coils": "single", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un blackface clair et compressé pour les couplets, au milieu (both, split) pour un son doux et rond sous la voix. Arpèges ou grattage léger, avec des marches de basse entre les accords. Canal B : un tweed de style Bassman qui commence à craquer pour le solo; passe au micro chevalet et monte la tonalité à 8 ou 9 pour que ça chante. Des bends en double cordes à la pedal steel vont bien avec le style.",
+   "why": "Le country québécois classique, c'est une Tele claire dans un ampli Fender avec de la reverb à ressort et un slapback discret; le compressor égalise l'attaque. Pour le solo, un tweed juste à la limite de la saturation donne un lead rond et chantant sans devenir rock.",
+   "confidence": "low",
+   "warnings": ["Aucune source sur la guitare de cette chanson : si c'est une ballade où la guitare reste en arrière-plan, joue seulement le canal A en arpèges et garde B pour un court fill entre les couplets."],
+   "sources": [
+    { "title": "Viberate: Irvin Blais", "url": "https://www.viberate.com/artist/irvin-blais" }
+   ]
+  }
+ ]
+}

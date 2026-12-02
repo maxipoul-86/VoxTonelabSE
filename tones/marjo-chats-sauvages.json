@@ -6,7 +6,7 @@
    "id": "3c7f1b9e-5a2d-4e84-9b6c-8d1e4a7f2c37",
    "createdAt": "2026-10-18T12:20:00.000Z",
    "source": "manual",
-   "request": { "song": "Chats sauvages", "artist": "Marjo", "part": "Couplets (A) / Refrains rock et solo (B)" },
+   "request": { "song": "Chats sauvages", "artist": "Marjo", "part": "Couplets et refrains (A) / Solo et fills (B)" },
    "original": {
     "guitar": "Jean Millaire (guitariste de Marjo et co-auteur sur l'album)",
     "amp": "Non documenté. Rock québécois du milieu des années 80 : clean avec chorus pour les couplets, crunch style Marshall pour les refrains et le solo",
@@ -18,7 +18,7 @@
     "name": "CHATS",
     "chain": "M-D-R",
     "activeChannel": "A",
-    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 3.5, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 4.5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 7.5, "nr": 2 },
     "channelB": { "amp": "UK '80S", "cabinet": "UK T75 4x12", "gain": 7, "vrGain": 6.5, "treble": 6, "middle": 7.5, "bass": 5, "presence": 6, "volume": 8, "nr": 2.4 },
     "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
     "mod": { "on": true, "type": "STEREO CHORUS", "params": { "speed": 0.6, "depth": 3, "manual": 5, "mix": 3 } },
@@ -30,8 +30,8 @@
    "guitar": { "kind": "split", "selector": "both", "coils": "humbucker", "volume": 10, "tone": 8 },
    "guitarId": "tele",
    "guitarName": "Fender Telecaster Custom FMT HH",
-   "tips": "Canal A pour les couplets : clean avec chorus, sur la position du milieu pour un son plus doux. Canal B pour les refrains rock et le solo : crunch style JCM800; passe au humbucker chevalet. Écrase MOD pour enlever le chorus sur le canal B s'il rend le crunch trop flou. Pour le solo, écrase aussi PEDAL (Tube OD) pour plus de sustain, avec beaucoup de vibrato et de longs bends.",
-   "why": "Les ballades rock du milieu des années 80 passent d'un couplet clean avec chorus à un refrain crunchy. Un ampli style JCM800 donne le punch de l'époque, poussé par une overdrive légère pour un solo qui chante, avec un delay stéréo et une reverb hall pour la grosse réalisation.",
+   "tips": "Canal A pour les couplets et les refrains : clean avec chorus, qui commence à craquer quand tu attaques. Couplets sur la position du milieu, grattés léger, pour un son plus doux; pour les refrains rock, passe au humbucker chevalet et attaque plus fort. Canal B pour le solo et les fills : crunch style JCM800, plus de middle et un peu plus fort; reste au humbucker chevalet. Écrase MOD pour enlever le chorus pendant le solo s'il rend le crunch trop flou, et rallume-le en revenant sur A. Pour le solo, écrase aussi PEDAL (Tube OD) pour plus de sustain, avec beaucoup de vibrato et de longs bends.",
+   "why": "Les ballades rock du milieu des années 80 passent d'un couplet clean avec chorus à un refrain plus crunchy. Un Fender clean poussé juste au bord de la saturation fait les deux avec les humbuckers, selon le micro et l'attaque. Un ampli style JCM800 donne le punch du solo, poussé par une overdrive légère pour qu'il chante, avec un delay stéréo et une reverb hall pour la grosse réalisation.",
    "confidence": "low",
    "sources": [
     { "title": "L'Encyclopédie canadienne : Marjo", "url": "https://thecanadianencyclopedia.ca/fr/article/marjo" },

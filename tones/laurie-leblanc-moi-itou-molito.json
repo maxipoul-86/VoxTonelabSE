@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "7772391c-ed3b-46ef-a3aa-e1c69708065a",
+   "createdAt": "2026-10-20T20:34:00.000Z",
+   "source": "manual",
+   "request": { "song": "Moi-itou Molito", "artist": "Laurie LeBlanc", "part": "Couplets et refrains (A) / Fills et solo (B)" },
+   "original": {
+    "guitar": "Non documentée",
+    "amp": "Non documenté. Country-pop d'été : probablement une électrique claire et brillante pour le rythme, avec un peu de crunch dans les refrains",
+    "effects": "Probablement compression, delay court et reverb (selon le style, non documenté)",
+    "tuning": "Standard (probablement)",
+    "notes": "Le vrai titre est « Moi-itou Mojito », tiré de l'album 20 de Laurie LeBlanc, auteur-compositeur-interprète du Nouveau-Brunswick. La chanson s'est rendue au sommet des ventes de chansons francophones sur iTunes Canada. Rien n'est documenté sur l'équipement."
+   },
+   "pedal": {
+    "name": "MOLITO",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC15", "cabinet": "VOX AC15", "gain": 4, "vrGain": 5, "treble": 6.5, "middle": 5.5, "bass": 4.5, "presence": 6, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5.5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 4.5, "presence": 6, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 6, "mix": 1.5 } },
+    "reverb": { "on": true, "type": "PLATE 1", "params": { "time": 3, "mix": 1.8 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets et les refrains : un AC15 clair et compressé, grattage léger et sautillant, ça doit sentir l'été; laisse sonner les accords dans les refrains. Canal B pour le lead : les petits licks en double cordes entre les phrases de voix, l'intro et le solo ou le break instrumental. L'AC30 Top Boost a un peu de grain, plus de middle et de volume pour passer au-dessus du mix.",
+   "why": "Le country-pop moderne, c'est une électrique claire et compressée, brillante sans être perçante, avec un delay court et une plate discrète. Un AC15 garde le rythme léger dans les couplets comme dans les refrains, et le Top Boost de B, encore assez clean, ajoute juste assez de mordant pour que les licks et le solo ressortent.",
+   "confidence": "low",
+   "warnings": ["Le vrai titre est « Moi-itou Mojito » : le nom de la chanson est gardé tel quel pour que la playlist le retrouve.", "Aucune source sur la guitare de cette chanson : si la trame couvre déjà les guitares, reste sur A au volume bas et garde B pour quelques fills."],
+   "sources": [
+    { "title": "MusicNB: Laurie LeBlanc", "url": "https://www.musicnb.org/directory/laurie-leblanc" },
+    { "title": "Viberate: Laurie LeBlanc", "url": "https://viberate.com/artist/laurie-leblanc" }
+   ]
+  }
+ ]
+}

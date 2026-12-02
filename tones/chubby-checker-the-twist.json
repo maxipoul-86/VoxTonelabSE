@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "8a8e70fe-a986-4dca-bf88-f0fcaaf3fe14",
+   "createdAt": "2026-10-20T20:53:00.000Z",
+   "source": "manual",
+   "request": { "song": "The Twist", "artist": "Chubby Checker", "part": "Couplets et refrains (A) / Solo de sax et fills (B)" },
+   "original": {
+    "guitar": "Musiciens de studio de Cameo-Parkway réunis par le chef d'orchestre maison Dave Appell; guitaristes non crédités dans les sources trouvées",
+    "amp": "Non documenté",
+    "effects": "Ambiance du studio (non documenté)",
+    "tuning": "Standard",
+    "notes": "Enregistré en 1960 à Philadelphie (Cameo-Parkway et Reco-Art), en copiant presque exactement la version de Hank Ballard (même tonalité, même tempo). Les Dreamlovers font les chœurs; le sax domine, la guitare joue le motif rythmique."
+   },
+   "pedal": {
+    "name": "TWIST",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 4, "vrGain": 5, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 7.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5.5, "vrGain": 6, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "both", "coils": "humbucker", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un tweed style Bassman presque propre pour le motif rythmique des couplets et des refrains (le boogie sur les cordes graves); garde-le court et sautillant pour la danse. Canal B : le son lead, un petit tweed qui craque un peu, plus de middle et un demi-point de volume. Sur le disque, c'est le sax qui fait le solo : joue-le à la guitare sur B, au micro chevalet, et sers-toi aussi de B pour les petits fills entre les « Come on baby, let's do the twist ».",
+   "why": "Le disque est une production de studio de 1960 : guitare claire et ronde en arrière, avec l'ambiance de la pièce. Un tweed propre avec les deux humbuckers donne ce son chaud pour la rythmique, et un petit tweed plus graveleux, avec plus de middle, fait chanter le solo de sax repris à la guitare sans sortir du son des années 60.",
+   "confidence": "low",
+   "warnings": ["La guitare est discrète sur le disque, le sax fait le solo. Ce son est une rythmique pour le motif boogie; le canal B est un son lead pour le solo de sax repris à la guitare et les fills."],
+   "sources": [
+    { "title": "Wikipedia: The Twist (song)", "url": "https://en.wikipedia.org/wiki/The_Twist_(song)" },
+    { "title": "Mix: Classic Tracks, Chubby Checker's The Twist", "url": "https://www.mixonline.com/recording/classic-tracks-chubby-checkers-twist-365801" }
+   ]
+  }
+ ]
+}

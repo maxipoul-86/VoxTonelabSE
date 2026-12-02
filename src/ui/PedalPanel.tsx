@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Knob } from './Knob';
 import { store, useStore } from './store';
 import { GigStrip } from './Gig';
+import { PresetBar } from './Presets';
 import { FineTune } from './FineTune';
 import { Modal } from './Modal';
 import { SCALES } from '../tonelab/scales';
@@ -434,19 +435,23 @@ function Tips({ text }: { text: string }) {
 
 export function PedalPanel() {
   return (
-    <div className="pedal">
-      <PanelHeader />
-      <GigStrip />
-      <div className="row-amp">
-        <AmpSection />
-        <GuitarCard />
+    <div className="pedal-layout">
+      <PresetBar side />
+      <div className="pedal">
+        <PanelHeader />
+        <PresetBar />
+        <GigStrip />
+        <div className="row-amp">
+          <AmpSection />
+          <GuitarCard />
+        </div>
+        <div className="fx-grid">
+          {SLOT_KEYS.map((s) => (
+            <EffectCard key={s} slot={s} />
+          ))}
+        </div>
+        <FootBar />
       </div>
-      <div className="fx-grid">
-        {SLOT_KEYS.map((s) => (
-          <EffectCard key={s} slot={s} />
-        ))}
-      </div>
-      <FootBar />
     </div>
   );
 }

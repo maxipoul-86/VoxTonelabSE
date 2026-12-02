@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "6f331553-5d57-4857-8be2-e1c06c7f965c",
+   "createdAt": "2026-10-20T20:05:00.000Z",
+   "source": "manual",
+   "request": { "song": "Au nom de la raison", "artist": "Laurence Jalbert", "part": "Couplets et refrains (A) / Solo et fills (B)" },
+   "original": {
+    "guitar": "Non documenté (les musiciens du premier album ne sont pas crédités dans les sources trouvées)",
+    "amp": "Non documenté. Pop-rock québécois de 1990 : probablement un clean brillant avec chorus pour les couplets et un crunch style Marshall pour les refrains",
+    "effects": "Probablement chorus, delay et reverb de studio (style de l'époque, non documenté pour cette chanson)",
+    "tuning": "Standard",
+    "notes": "Tirée du premier album solo Laurence Jalbert (Audiogram, début 1990), certifié platine la même année. Aucune source trouvée sur l'enregistrement des guitares."
+   },
+   "pedal": {
+    "name": "RAISON",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 5, "presence": 6, "volume": 7, "nr": 2.4 },
+    "channelB": { "amp": "UK '80S", "cabinet": "UK T75 4x12", "gain": 7, "vrGain": 6.5, "treble": 6, "middle": 7, "bass": 5, "presence": 6, "volume": 7.5, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": true, "type": "STEREO CHORUS", "params": { "speed": 0.6, "depth": 3, "manual": 5, "mix": 3 } },
+    "delay": { "on": true, "type": "STEREO DELAY", "params": { "time": 380, "feedback": 2, "tone": 6, "ducking": 3, "mix": 2 } },
+    "reverb": { "on": true, "type": "HALL 1", "params": { "time": 4.5, "mix": 2 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "both", "coils": "humbucker", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A pour les couplets et les refrains : un AC30 Top Boost au bord du crunch, avec un peu de chorus, sur la position du milieu. Dans les couplets, joue léger en accords ouverts ou en arpèges et ça reste clair ; dans les refrains, attaque plus fort et ça pousse. Canal B pour le lead : un style JCM800 plus chaud, avec plus de middle, pour le solo, l'intro et les fills entre les phrases ; si la version jouée n'a pas de solo de guitare, rejoue à la guitare la ligne de clavier de la pause. Passe au humbucker chevalet (tone 8) pour plus de mordant. Le chorus reste aussi sur B : écrase MOD s'il rend le lead trop flou. Garde le delay discret : la voix de Laurence est au centre de la chanson.",
+   "why": "Le pop-rock québécois du début des années 90 mélange un clean brillant avec chorus et un son plus rock. Un AC30 Top Boost poussé juste au bord de la saturation suit la main droite : clair dans les couplets, plus rock dans les refrains. Sur B, un ampli style JCM800 avec plus de gain et de middle donne un lead chantant qui sort du mix. Le delay stéréo et la reverb hall rappellent la réalisation de l'époque.",
+   "confidence": "low",
+   "warnings": ["Les guitares de cette chanson ne sont pas documentées : ce son est bâti d'après le style pop-rock de 1990. Si la piste est surtout claviers, garde le canal A et joue léger."],
+   "sources": [
+    { "title": "Wikipedia: Laurence Jalbert", "url": "https://en.wikipedia.org/wiki/Laurence_Jalbert" },
+    { "title": "The Canadian Encyclopedia: Laurence Jalbert", "url": "https://thecanadianencyclopedia.ca/en/article/laurence-jalbert-emc" }
+   ]
+  }
+ ]
+}

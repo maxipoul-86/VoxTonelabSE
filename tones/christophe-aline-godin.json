@@ -1,0 +1,44 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "c38c3955-75ed-4869-b29c-a1bfb3483a46",
+   "createdAt": "2026-10-20T20:41:00.000Z",
+   "source": "manual",
+   "request": { "song": "Aline", "artist": "Christophe", "part": "Couplets et refrains (A) / Mélodie et fills (B)" },
+   "original": {
+    "guitar": "Non documenté pour l'enregistrement; Christophe a composé la chanson à la guitare",
+    "amp": "Non documenté. Ballade lente de 1965 : probablement une guitare électrique clean en arpèges dans un arrangement d'orchestre",
+    "effects": "Probablement la reverb de l'ampli ou du studio (non documenté)",
+    "tuning": "Standard",
+    "notes": "Sortie en 1965 chez Disc'AZ, composée par Christophe et arrangée par Jacques Denjean. Une ballade lente et romantique, au balancement ternaire. La piste du playlist est un arrangement « slow » en do."
+   },
+   "pedal": {
+    "name": "ALINE G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "BLACK 2x12", "cabinet": "BLACK 2x12", "gain": 2.5, "vrGain": 5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2 },
+    "channelB": { "amp": "AC30", "cabinet": "VOX AC30", "gain": 4, "vrGain": 5.5, "treble": 4.5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "TEXTREM", "params": { "speed": 4, "depth": 4, "spread": 5 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 380, "feedback": 2, "tone": 5, "mix": 2 } },
+    "reverb": { "on": true, "type": "SPRING 2", "params": { "time": 4, "mix": 2.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "La piste est en do. Canal A pour les couplets et les refrains : un clean rond en arpèges de triolets (le balancement ternaire du slow), et des accords pleins dans les refrains (« Et j'ai crié, crié… »); le piezo sonne bien en arpèges, joue aux doigts ou au médiator léger. Canal B pour le lead : un AC30 un peu plus chaud et plus fort pour jouer la mélodie de la voix en intro et dans la pause instrumentale, et de petits fills entre les phrases. Le compressor fait tenir les notes; si ça larsen dans les silences, descends COMP Sens à 2,5.",
+   "why": "Même recette que la version Tele (clean blackface en arpèges sur A, AC30 un peu poussé pour la mélodie sur B, spring reverb présente), ajustée pour le piezo : un point de gain en moins, treble et presence baissés et middle montés pour adoucir l'attaque, un compressor léger pour compenser le manque de sustain. Le piezo donne un côté presque acoustique qui va bien à ce slow.",
+   "confidence": "low",
+   "warnings": ["L'arrangement original repose surtout sur la voix et l'orchestre; la guitare de l'enregistrement n'est pas documentée."],
+   "sources": [
+    { "title": "Wikipedia: Aline (song)", "url": "https://en.wikipedia.org/wiki/Aline_(song)" },
+    { "title": "Franco.wiki : Aline (chanson)", "url": "https://franco.wiki/fr/Aline_(chanson).html" },
+    { "title": "INA : Christophe, Aline (1965)", "url": "https://mediaclip.ina.fr/fr/i21105068-christophe-aline.html" }
+   ]
+  }
+ ]
+}

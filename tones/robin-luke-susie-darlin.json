@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "cb653069-e049-4ca7-bbe8-9f2c21914d69",
+   "createdAt": "2026-10-20T20:59:00.000Z",
+   "source": "manual",
+   "request": { "song": "Susie Darlin'", "artist": "Robin Luke", "part": "Couplets et refrains (A) / Mélodie et fills (B)" },
+   "original": {
+    "guitar": "Non documentée (Robin Luke jouait de la guitare; le guitariste de la session n'est pas nommé dans les sources trouvées)",
+    "amp": "Non documenté",
+    "effects": "Écho naturel : la salle de bain à côté de la chambre servait de chambre d'écho",
+    "tuning": "Standard",
+    "notes": "Enregistré au début de mai 1958 dans la chambre du réalisateur Bob Bertram à Honolulu, sorti sur Bertram International puis Dot; n° 5 aux États-Unis. Ballade douce au rythme sautillant. Le fichier de la playlist (« Cha cha couple ») est une version pour la danse."
+   },
+   "pedal": {
+    "name": "SUZIE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 3.5, "vrGain": 5, "treble": 6, "middle": 5.5, "bass": 5, "presence": 6, "volume": 7.5, "nr": 2 },
+    "channelB": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6.5, "bass": 5, "presence": 6, "volume": 8, "nr": 2 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "CHAMBER 1", "params": { "time": 4, "mix": 2.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "neck", "coils": "humbucker", "volume": 10, "tone": 7 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un petit tweed propre et doux pour la rythmique des couplets et des refrains; gratte léger, en suivant le rythme cha-cha. Le micro manche en humbucker garde le son rond et chaud. Canal B : un lead clean à la années 50, un peu plus de gain, de middle et de treble, et un demi-point de volume. Il n'y a pas de solo de guitare documenté : utilise B pour l'intro, les petits fills entre les phrases du chant et, si tu veux un break instrumental, la mélodie du refrain en notes simples ou en sixtes.",
+   "why": "Un enregistrement maison de 1958 avec une salle de bain comme chambre d'écho : un son clair, intime et plein d'écho. Un petit tweed propre au micro manche avec une chambre un peu plus présente que d'habitude rend cette ambiance. Sur B, le même tweed un peu plus poussé fait chanter la mélodie en restant clean, comme dans les ballades de l'époque.",
+   "confidence": "low",
+   "warnings": ["Il y a peu de guitare sur le disque et l'équipement n'est pas documenté : c'est un son clair et doux pour accompagner. La version de la playlist est un arrangement cha-cha pour la danse, vérifie la tonalité (le fichier indique sol / mi mineur)."],
+   "sources": [
+    { "title": "Wikipedia: Susie Darlin'", "url": "https://en.wikipedia.org/wiki/Susie_Darlin%27" },
+    { "title": "Wikipedia: Robin Luke", "url": "https://en.wikipedia.org/wiki/Robin_Luke" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "fc05d5cd-29d0-49d8-951d-149a468f6e72",
+   "createdAt": "2026-10-20T20:42:00.000Z",
+   "source": "manual",
+   "request": { "song": "T'es ben comme ta mère", "artist": "Carl Cadorette", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Non documentée (aucune source trouvée pour cette chanson)",
+    "amp": "Non documenté. Country québécois enjoué : probablement un crunch léger de style tweed et un crunch plus mordant pour les solos",
+    "effects": "Probablement un delay slapback et une reverb à ressort (selon le style, non documenté)",
+    "tuning": "Standard (probablement)",
+    "notes": "Aucune source trouvée sur cette chanson, son enregistrement ni l'équipement. Son bâti pour une chanson country de party québécoise."
+   },
+   "pedal": {
+    "name": "MERE",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 1x12", "cabinet": "TWEED 1x12", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "channelB": { "amp": "AC30TB", "cabinet": "VOX AC30", "gain": 6.5, "vrGain": 6, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 8, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6.5 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": true, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 6, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "SPRING 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "selector": "bridge", "coils": "single", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un petit tweed qui craque juste un peu pour le rythme des couplets, palm mute léger et accent sur le contretemps. Canal B pour les fills et le solo : un crunch AC30 Top Boost avec plus de middle; monte la tonalité à 9. Hybrid picking et double cordes pour le feel country.",
+   "why": "Un petit tweed poussé donne le rythme rebondissant du country de party, et un slapback court ajoute de l'énergie sans brouiller le grattage. Pour le lead, un crunch EL84 avec du mordant fait claquer les licks.",
+   "confidence": "low",
+   "warnings": ["Aucune source sur la guitare de cette chanson : si la trame couvre déjà le rythme, baisse le volume de la guitare à 7 sur A et garde B pour les fills."],
+   "sources": []
+  }
+ ]
+}

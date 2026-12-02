@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "0abf985c-f031-4170-a865-34a834a16b81",
+   "createdAt": "2026-10-20T20:20:00.000Z",
+   "source": "manual",
+   "request": { "song": "It's So Easy", "artist": "Linda Ronstadt", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Waddy Wachtel à la guitare électrique, Dan Dugmore à l'acoustique (selon Sessiondays); modèle de guitare non documenté pour cette chanson",
+    "amp": "Non documenté. Rock de Los Angeles de la fin des années 70 : crunch d'ampli à lampes poussé, probablement",
+    "effects": "Non documentés; son assez sec",
+    "tuning": "Standard",
+    "notes": "Reprise de Buddy Holly sur Simple Dreams (1977), réalisé par Peter Asher; n° 5 au Billboard. Clavinet de Don Grolnick, basse de Kenny Edwards, batterie de Rick Marotta."
+   },
+   "pedal": {
+    "name": "EASY G",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "UK BLUES", "cabinet": "UK H30 4x12", "gain": 5, "vrGain": 5.5, "treble": 4.5, "middle": 7.5, "bass": 5, "presence": 4.5, "volume": 8.5, "nr": 2.4 },
+    "channelB": { "amp": "UK 68P", "cabinet": "UK H30 4x12", "gain": 6, "vrGain": 6, "treble": 5, "middle": 8, "bass": 5, "presence": 4.5, "volume": 9, "nr": 2.4 },
+    "pedal": { "on": true, "type": "COMP", "params": { "sens": 3, "level": 5, "attack": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 120, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 2.5, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "piezo", "volume": 10, "bass": 5, "mid": 5, "treble": 5 },
+   "guitarId": "godin-acousticaster",
+   "guitarName": "Godin Acousticaster",
+   "tips": "Canal A pour les couplets : crunch léger, accords en double cordes. Le piezo grésille vite, alors attaque un peu moins fort qu'avec la Tele. Canal B pour le solo, avec plus de gain et de middle. Le compressor remplace l'overdrive pour le sustain; si ça larsen, descends COMP Sens à 2,5.",
+   "why": "Même recette britannique que la version Tele, ajustée pour le piezo : un point de gain en moins pour éviter le grésillement, treble et presence baissés et middle montés, plus de volume de canal pour compenser la sortie plus faible. Le compressor remplace l'overdrive, qui devient criard sur un piezo.",
+   "confidence": "low",
+   "warnings": ["Le crunch rock de Waddy Wachtel dépend de micros magnétiques : un piezo sonnera plus mince et plus acoustique, surtout dans le solo."],
+   "sources": [
+    { "title": "Sessiondays: Linda Ronstadt, It's So Easy", "url": "https://sessiondays.com/2019/03/01/1977-linda-ronstadt-its-so-easy-us5/" },
+    { "title": "Wikipedia: Simple Dreams", "url": "https://en.wikipedia.org/wiki/Simple_Dreams" }
+   ]
+  }
+ ]
+}

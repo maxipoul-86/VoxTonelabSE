@@ -1,0 +1,43 @@
+{
+ "kind": "tonelab-se-library",
+ "version": 1,
+ "recipes": [
+  {
+   "id": "dd22eeab-666b-4edf-95fc-e65622758273",
+   "createdAt": "2026-10-20T20:35:00.000Z",
+   "source": "manual",
+   "request": { "song": "C'est la vie", "artist": "Bob Seger", "part": "Couplets (A) / Solo (B)" },
+   "original": {
+    "guitar": "Non documentée (Bob Seger et le Silver Bullet Band, musiciens non crédités dans les sources trouvées)",
+    "amp": "Non documenté. Rock 'n' roll à la Chuck Berry, production du début des années 90",
+    "effects": "Non documenté; probablement juste un peu de reverb",
+    "tuning": "Standard",
+    "notes": "Reprise de « You Never Can Tell » de Chuck Berry (1964), une des deux chansons nouvelles du Greatest Hits de Bob Seger (1994). Version enjouée et dansante, portée par le piano et le sax; la guitare fait le boogie rythmique."
+   },
+   "pedal": {
+    "name": "CESTLV",
+    "chain": "M-D-R",
+    "activeChannel": "A",
+    "channelA": { "amp": "TWEED 4x10", "cabinet": "TWEED 4x10", "gain": 5, "vrGain": 5.5, "treble": 6.5, "middle": 6, "bass": 4.5, "presence": 6, "volume": 7, "nr": 2 },
+    "channelB": { "amp": "UK BLUES", "cabinet": "UK H30 4x12", "gain": 6.5, "vrGain": 6.5, "treble": 6.5, "middle": 7, "bass": 4.5, "presence": 6, "volume": 7, "nr": 2.4 },
+    "pedal": { "on": false, "type": "TUBE OD", "params": { "drive": 3, "level": 6.5, "tone": 6 } },
+    "mod": { "on": false, "type": "CLASSIC CHORUS", "params": { "speed": 0.8, "depth": 3 } },
+    "delay": { "on": false, "type": "ANALOG DELAY", "params": { "time": 110, "feedback": 1, "tone": 5, "mix": 1.8 } },
+    "reverb": { "on": true, "type": "ROOM 1", "params": { "time": 3, "mix": 1.5 } },
+    "exp1": "VOLUME",
+    "exp2": "OFF"
+   },
+   "guitar": { "kind": "split", "selector": "bridge", "coils": "humbucker", "volume": 10, "tone": 8 },
+   "guitarId": "tele",
+   "guitarName": "Fender Telecaster Custom FMT HH",
+   "tips": "Canal A : un tweed style Bassman qui craque un peu, pour le boogie quinte-sixte à la Chuck Berry sur les cordes graves; palm mute léger et ça doit swinguer. Canal B pour le solo et les double cordes : un crunch style JTM45 avec plus de middle. Si les couplets sonnent trop gras, baisse le volume de la guitare à 8.",
+   "why": "C'est une chanson de Chuck Berry jouée par un groupe rock des années 90 : un tweed au bord de la saturation pour le boogie, et un crunch de style Marshall qui mord sans tomber dans la distorsion moderne pour les licks. Une reverb de pièce légère suffit.",
+   "confidence": "low",
+   "warnings": ["La version de Seger est portée par le piano et le sax : la guitare est surtout rythmique. Le canal B est là pour un solo ou des fills à la Chuck Berry si tu en fais un."],
+   "sources": [
+    { "title": "Christian Science Monitor: CD reviews (1994)", "url": "https://www.csmonitor.com/1994/1202/02145.html" },
+    { "title": "Bob Seger, Greatest Hits: C'est La Vie (track listing)", "url": "https://cs.uwaterloo.ca/~dtompkin/music/track/BOBSEGER_GH1/BOBSEGER_GH1-13.html" }
+   ]
+  }
+ ]
+}
