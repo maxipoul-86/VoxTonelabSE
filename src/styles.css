@@ -1043,7 +1043,14 @@ input:focus-visible,
   min-height: 44px;
   font-size: 14px;
 }
-/* Level match (LevelMatch.tsx): the live microphone level and the results. */
+/* Level match (LevelMatch.tsx): the guitar setup to use, the live microphone level and the results. */
+.setup-line {
+  margin: 8px 0 12px;
+  padding: 8px 12px;
+  border-left: 3px solid var(--accent);
+  border-radius: 4px;
+  background: var(--raised);
+}
 .level-live {
   display: flex;
   align-items: center;

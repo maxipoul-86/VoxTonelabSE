@@ -34,9 +34,11 @@ export function strumProblem(strum: ReturnType<typeof strumLoudness>, noise: num
 export const MATCH_DB = 1;
 /** dB per point of channel volume before a tone was measured twice; the pedal's taper isn't documented. */
 export const DEFAULT_SLOPE = 3;
+/** dB per point of gain, the second step when the volume is at 10: the amp compresses as it drives, so it moves less. */
+export const GAIN_SLOPE = 1.5;
 
 export interface Try {
-  /** Channel A volume, 0-10. */
+  /** The knob being set on channel A, 0-10: the volume, or the gain once the volume is at 10. */
   volume: number;
   /** Measured loudness, dB. */
   db: number;

@@ -4,8 +4,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { store, useStore } from './store';
 import { CloseButton, Modal } from './Modal';
+import { GuitarSetupLine } from './GuitarSwitch';
 import { Meter } from '../audio/meter';
-import { DEFAULT_SLOPE, MATCH_DB, measuredSlope, nextVolume, noiseDb, shiftVolume, strumLoudness, strumProblem, type Try } from '../audio/loudness';
+import { DEFAULT_SLOPE, GAIN_SLOPE, MATCH_DB,measuredSlope, nextVolume, noiseDb, shiftVolume, strumLoudness, strumProblem, type Try } from '../audio/loudness';
 import { activeGuitar } from '../ai/guitar';
 import { presetsFor } from '../tonelab/presets';
 import { songRows } from '../gig/playlist';
@@ -20,10 +21,13 @@ type Phase = 'intro' | 'silence' | 'reference' | 'tone' | 'done';
 type Status = 'matched' | 'kept' | 'skipped';
 interface Result {
   recipe: ToneRecipe;
-  from: number;
-  to: number;
+  /** The tone as it ended (the same as recipe when skipped). */
+  final: ToneRecipe;
   status: Status;
 }
+
+const a = (r: ToneRecipe) => r.pedal.channelA;
+const change = (from: number, to: number) => (from === to ? from.toFixed(1) : `${from.toFixed(1)} → ${to.toFixed(1)}`);
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const vs = (diff: number) => `${Math.abs(diff).toFixed(1)} dB ${diff < 0 ? 'quieter' : 'louder'} than CLEAN`;
@@ -57,6 +61,10 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
   const [message, setMessage] = useState('');
   /** A tone that can't be matched (volume at 10, or too many strums): the player keeps it or skips it. */
   const [stuck, setStuck] = useState(false);
+  /** The knob being set: the volume, then the gain when the player raises it with the volume at 10. */
+  const [knob, setKnob] = useState<'volume' | 'gain'>('volume');
+  /** The last strum's loudness, to start the gain from. */
+  const [lastDb, setLastDb] = useState(0);
   const [busy, setBusy] = useState<'ready' | 'listening' | null>(null);
   const [level, setLevel] = useState<number>();
 
@@ -96,6 +104,7 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
 
   const goTo = (i: number, list = queue) => {
     setStuck(false);
+    setKnob('volume');
     setTries([]);
     if (i >= list.length) {
       setPhase('done');
@@ -131,42 +140,64 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
   const finish = async (status: Status, last: Try[] = tries) => {
     const original = queue[index];
     const r = working!;
-    const changed = r.pedal.channelA.volume !== original.pedal.channelA.volume;
+    const changed = a(r).volume !== a(original).volume || a(r).gain !== a(original).gain;
     if (status !== 'skipped' && changed) await store.saveLevels(r);
-    // The pedal's taper, learned from the first and last strums of this tone.
-    const slope = last.length > 1 ? measuredSlope(last[0], last[last.length - 1]) : undefined;
+    // The pedal's volume taper, learned from the first and last strums of this tone.
+    const slope = knob === 'volume' && last.length > 1 ? measuredSlope(last[0], last[last.length - 1]) : undefined;
     if (slope) store.updateSettings({ levelSlope: Math.round(((settings.levelSlope ?? slope) + slope) * 50) / 100 });
-    setResults((rs) => [...rs, { recipe: original, from: original.pedal.channelA.volume, to: status === 'skipped' ? original.pedal.channelA.volume : r.pedal.channelA.volume, status }]);
+    setResults((rs) => [...rs, { recipe: original, final: status === 'skipped' ? original : r, status }]);
     goTo(index + 1);
+  };
+
+  /** Sets channel A's knob (B's volume follows by the same points; B's gain stays, the lead has its own drive), and sends it. */
+  const apply = (to: number, which = knob) => {
+    const ch = a(working!);
+    const b = working!.pedal.channelB;
+    const updated: ToneRecipe =
+      which === 'volume'
+        ? { ...working!, pedal: { ...working!.pedal, channelA: { ...ch, volume: to }, channelB: b && { ...b, volume: shiftVolume(b.volume, to - ch.volume) } } }
+        : { ...working!, pedal: { ...working!.pedal, channelA: { ...ch, gain: to } } };
+    setWorking(updated);
+    void store.loadRecipe(updated);
   };
 
   const measureTone = async () => {
     const db = await strum();
     if (db === undefined || !working) return;
-    const a = working.pedal.channelA.volume;
-    const all = [...tries, { volume: a, db }];
+    setLastDb(db);
+    const now = a(working)[knob];
+    const all = [...tries, { volume: now, db }];
     setTries(all);
     const diff = db - reference;
     if (Math.abs(diff) <= MATCH_DB) return finish('matched', all);
-    const next = nextVolume(all, reference, settings.levelSlope ?? DEFAULT_SLOPE);
-    if (next === a) {
+    const next = nextVolume(all, reference, knob === 'gain' ? GAIN_SLOPE : (settings.levelSlope ?? DEFAULT_SLOPE));
+    if (next === now) {
       setStuck(true);
-      setMessage(`${vs(diff)} with the volume already at ${a.toFixed(1)}: it can't go further. Keep it as is, or skip it and fix the tone (less gain, or another amp).`);
+      setMessage(
+        knob === 'volume' && diff < 0
+          ? `${vs(diff)} with the volume at ${now.toFixed(1)}. Raise the gain to get there (a bit more drive), keep it as is, or skip it.`
+          : `${vs(diff)} with the ${knob} at ${now.toFixed(1)}: it can't go further. Keep it as is, or skip it and fix the tone (another amp).`,
+      );
       return;
     }
     if (all.length >= MAX_TRIES) {
       setStuck(true);
-      setMessage(`Still ${vs(diff)} after ${all.length} strums. Keep this volume, or skip it.`);
+      setMessage(`Still ${vs(diff)} after ${all.length} strums. Keep this ${knob}, or skip it.`);
       return;
     }
-    const b = working.pedal.channelB;
-    const updated: ToneRecipe = {
-      ...working,
-      pedal: { ...working.pedal, channelA: { ...working.pedal.channelA, volume: next }, channelB: b && { ...b, volume: shiftVolume(b.volume, next - a) } },
-    };
-    setWorking(updated);
-    void store.loadRecipe(updated);
-    setMessage(`${vs(diff)}: volume ${a.toFixed(1)} → ${next.toFixed(1)}. Strum again to check.`);
+    apply(next);
+    setMessage(`${vs(diff)}: ${knob} ${now.toFixed(1)} → ${next.toFixed(1)}. Strum again to check.`);
+  };
+
+  /** Second step with the volume at 10: the gain, starting from the last strum. */
+  const raiseGain = () => {
+    const gain = a(working!).gain;
+    const next = nextVolume([{ volume: gain, db: lastDb }], reference, GAIN_SLOPE);
+    setKnob('gain');
+    setTries([]);
+    setStuck(false);
+    apply(next, 'gain');
+    setMessage(`Gain ${gain.toFixed(1)} → ${next.toFixed(1)}: a bit more drive. Strum again to check.`);
   };
 
   const meterBar = (
@@ -192,7 +223,7 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
           <ul className="small">
             <li>Set CLEAN by ear first: it is the level every tone will match.</li>
             <li>PA at its gig level, the tablet in one spot facing the speaker for the whole soundcheck.</li>
-            <li>Guitar volume at 10, volume pedal fully down (toe).</li>
+            <li>Set the guitar as each tone shows (pickup, single coil or humbucker, volume and tone) before you strum. Volume pedal fully down (toe).</li>
             <li>Each time, strum the same chord the same way for 4 seconds when it says "Listening".</li>
           </ul>
           {!connected && <p className="notice error">Connect the pedal first (MIDI).</p>}
@@ -221,8 +252,9 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
       {phase === 'reference' && (
         <>
           <p>
-            <strong>CLEAN</strong> is loaded. Strum your chord: this is the level every tone will match.
+            <strong>CLEAN</strong> is loaded. Set the guitar as shown, then strum your chord: this is the level every tone will match.
           </p>
+          <GuitarSetupLine recipe={clean} />
           <button className="btn primary" type="button" disabled={!!busy} onClick={() => void measureReference()}>
             Strum CLEAN
           </button>
@@ -235,16 +267,26 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
             <span className="dim">
               Tone {index + 1} of {queue.length}
             </span>{' '}
-            <strong>{label(working)}</strong> <span className="mono small">volume {working.pedal.channelA.volume.toFixed(1)}</span>
+            <strong>{label(working)}</strong>{' '}
+            <span className="mono small">
+              volume {a(working).volume.toFixed(1)}
+              {knob === 'gain' && ` · gain ${a(working).gain.toFixed(1)}`}
+            </span>
           </p>
+          <GuitarSetupLine recipe={working} />
           <div className="row-gap wrap">
             {!stuck && (
               <button className="btn primary" type="button" disabled={!!busy} onClick={() => void measureTone()}>
                 Strum
               </button>
             )}
+            {stuck && knob === 'volume' && a(working).volume === 10 && lastDb < reference && (
+              <button className="btn primary" type="button" onClick={raiseGain}>
+                Raise gain
+              </button>
+            )}
             {stuck && (
-              <button className="btn primary" type="button" onClick={() => void finish('kept')}>
+              <button className="btn" type="button" onClick={() => void finish('kept')}>
                 Keep it
               </button>
             )}
@@ -269,7 +311,10 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
             {results.map((r) => (
               <tr key={r.recipe.id}>
                 <td>{label(r.recipe)}</td>
-                <td className="mono">{r.from === r.to ? r.from.toFixed(1) : `${r.from.toFixed(1)} → ${r.to.toFixed(1)}`}</td>
+                <td className="mono">
+                  volume {change(a(r.recipe).volume, a(r.final).volume)}
+                  {a(r.recipe).gain !== a(r.final).gain && ` · gain ${change(a(r.recipe).gain, a(r.final).gain)}`}
+                </td>
                 <td className={r.status === 'skipped' ? 'dim' : undefined}>{r.status === 'matched' ? 'matched' : r.status === 'kept' ? 'kept, not matched' : 'skipped'}</td>
               </tr>
             ))}
