@@ -1,7 +1,7 @@
 // App state in one small store (no framework). Components subscribe with useStore().
 
 import { useSyncExternalStore } from 'react';
-import { getMidiAccess, listPortPairs, openWebMidi, type PortPair } from '../midi/connection';
+import { getMidiAccess, listPortPairs, openWebMidi, seenPorts, type PortPair, type SeenPorts } from '../midi/connection';
 import { TonelabClient, type GlobalSettings, type LogEntry } from '../midi/tonelabClient';
 import { VirtualTonelab } from '../midi/virtualTonelab';
 import { blankProgram, controlFromAddress, read, swapChannels, write, type ControlRef } from '../tonelab/program';
@@ -20,6 +20,8 @@ export type ConnStatus = 'disconnected' | 'connecting' | 'connected' | 'error';
 export interface AppState {
   settings: AppSettings;
   ports: PortPair[];
+  /** Every port Chrome reports, paired or not (MIDI screen), once access is granted. */
+  midiSeen?: SeenPorts;
   conn: { status: ConnStatus; name?: string; virtual?: boolean; version?: string; error?: string };
   /** Mirror of the pedal's edit buffer (or an offline working copy). */
   program: Uint8Array;
@@ -259,8 +261,9 @@ class Store {
   async scanPorts() {
     try {
       const access = await getMidiAccess();
-      this.set({ ports: listPortPairs(access) });
-      access.onstatechange = () => this.set({ ports: listPortPairs(access) });
+      const update = () => this.set({ ports: listPortPairs(access), midiSeen: seenPorts(access) });
+      update();
+      access.onstatechange = update;
     } catch (e) {
       this.toast((e as Error).message, 'error');
     }

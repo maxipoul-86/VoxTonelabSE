@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { store, useStore } from './store';
-import { webMidiSupported } from '../midi/connection';
+import { webMidiSupported, type SeenPorts } from '../midi/connection';
 import { downloadText } from '../store/storage';
 import { fromHex, toHex } from '../tonelab/sysex';
 import { pack7 } from '../tonelab/pack';
@@ -8,6 +8,7 @@ import { AMP_PARAMS, PROGRAM_COUNT, programLabel } from '../tonelab/spec';
 
 export function MidiBench() {
   const ports = useStore((s) => s.ports);
+  const seen = useStore((s) => s.midiSeen);
   const conn = useStore((s) => s.conn);
   const log = useStore((s) => s.log);
   const global = useStore((s) => s.global);
@@ -73,6 +74,7 @@ export function MidiBench() {
             </button>
           )}
         </div>
+        {seen && <SeenPortsInfo seen={seen} open={!ports.length} />}
         <p className="small">
           <span className={`dot ${conn.status}`} /> {conn.status === 'connected' ? `Connected: ${conn.name}${conn.version ? ` (firmware ${conn.version})` : ''}` : conn.status}
           {conn.error && <span className="error-text"> — {conn.error}</span>}
@@ -222,6 +224,33 @@ export function MidiBench() {
         </ol>
       </section>
     </div>
+  );
+}
+
+/** Every port Chrome reports, to tell "Chrome sees nothing" (cable, adapter, Android) from "seen but not paired". */
+function SeenPortsInfo({ seen, open }: { seen: SeenPorts; open: boolean }) {
+  const none = !seen.inputs.length && !seen.outputs.length;
+  const list = (label: string, ports: SeenPorts['inputs']) => (
+    <div>
+      {label}:{' '}
+      {ports.length ? ports.map((p) => [p.name, p.manufacturer, p.state === 'disconnected' ? 'disconnected' : ''].filter(Boolean).join(' · ')).join(', ') : 'none'}
+    </div>
+  );
+  return (
+    <details className="seen-ports small" open={open}>
+      <summary>
+        What Chrome sees: {seen.inputs.length} input{seen.inputs.length === 1 ? '' : 's'}, {seen.outputs.length} output{seen.outputs.length === 1 ? '' : 's'}
+      </summary>
+      {list('Inputs', seen.inputs)}
+      {list('Outputs', seen.outputs)}
+      {none && (
+        <ul className="dim">
+          <li>Débranche et rebranche le UM-ONE pendant que cette page est ouverte.</li>
+          <li>Vérifie le câble avec une app MIDI (par exemple « MIDI Scope » dans le Play Store) : si elle ne le voit pas non plus, le problème vient d'Android ou de l'adaptateur OTG, pas de l'app.</li>
+          <li>Chrome › Paramètres des sites › Contrôle des appareils MIDI : autorisé pour ce site.</li>
+        </ul>
+      )}
+    </details>
   );
 }
 

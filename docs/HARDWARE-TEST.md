@@ -40,5 +40,6 @@ Everything has been tested against the virtual Tonelab, which follows the VOX sp
 ## 5. Tablet
 
 - [ ] Deploy (README › Use it on the tablet), open in Chrome on the Tab S9 FE, repeat steps 1–4 through the OTG adapter.
+- [ ] "No MIDI ports found": open **What Chrome sees** under the port list. 0 inputs and 0 outputs means Android or the OTG adapter doesn't see the cable (check it with a MIDI app such as "MIDI Scope"); ports listed there but not in the list means the pairing missed them: send me their names.
 
 Send me the MIDI log (Save log) if anything fails; it has every byte in both directions.
