@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { EXP1_TARGET, applyRecipe } from './recipe';
+import { EXP1_TARGET, applyRecipe, levelKey } from './recipe';
 import { PRESETS, isPreset, noMatchTone, presetKey, presetsFor } from './presets';
 import { DEFAULT_GUITAR, GODIN_ACOUSTICASTER, blankGuitar } from '../ai/guitar';
 import { UNUSED_EFFECTS } from '../ai/schema';
@@ -24,6 +24,13 @@ describe('quick presets', () => {
     expect(noMatchTone(DEFAULT_GUITAR)?.id).toBe('preset-clean-tele');
     expect(noMatchTone(DEFAULT_GUITAR, { tele: 'preset-folk-tele' })?.id).toBe('preset-folk-tele');
     expect(noMatchTone(DEFAULT_GUITAR, { tele: '' })).toBeUndefined();
+  });
+
+  it('Level match tells a changed CLEAN from the same one', () => {
+    const clean = presetsFor(DEFAULT_GUITAR)[0];
+    const louder = { ...clean, pedal: { ...clean.pedal, channelA: { ...clean.pedal.channelA, volume: clean.pedal.channelA.volume + 0.5 } } };
+    expect(levelKey({ ...clean, createdAt: 'later', levelMatch: { at: 'now', clean: 'x' } })).toBe(levelKey(clean));
+    expect(levelKey(louder)).not.toBe(levelKey(clean));
   });
 
   it("the player's version replaces a preset for that guitar only, in the bar and as the gig fallback", () => {

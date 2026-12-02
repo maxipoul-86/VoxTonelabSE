@@ -106,6 +106,15 @@ export interface ToneRecipe {
   warnings?: string[];
   sources?: { title: string; url: string }[];
   model?: string;
+  /** Level match: when the tone was matched to CLEAN, and which CLEAN (levelKey), so a changed CLEAN asks again. */
+  levelMatch?: { at: string; clean: string };
+}
+
+/** A short fingerprint of a tone's pedal settings: Level match's tones stay matched while CLEAN's is the same. */
+export function levelKey(r: ToneRecipe): string {
+  let h = 5381;
+  for (const c of JSON.stringify(r.pedal)) h = ((h << 5) + h + c.charCodeAt(0)) | 0;
+  return (h >>> 0).toString(36);
 }
 
 export const recipeGuitarId = (r: Pick<ToneRecipe, 'guitarId'>) => r.guitarId ?? FIRST_GUITAR_ID;

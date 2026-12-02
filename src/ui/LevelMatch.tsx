@@ -8,9 +8,9 @@ import { GuitarSetupLine } from './GuitarSwitch';
 import { Meter } from '../audio/meter';
 import { DEFAULT_SLOPE, GAIN_SLOPE, MATCH_DB,measuredSlope, nextVolume, noiseDb, shiftVolume, strumLoudness, strumProblem, type Try } from '../audio/loudness';
 import { activeGuitar } from '../ai/guitar';
-import { presetsFor } from '../tonelab/presets';
+import { isPreset, presetsFor } from '../tonelab/presets';
 import { songRows } from '../gig/playlist';
-import type { ToneRecipe } from '../tonelab/recipe';
+import { levelKey, type ToneRecipe } from '../tonelab/recipe';
 
 const SILENCE_MS = 2000;
 const STRUM_MS = 4000;
@@ -46,6 +46,9 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
     const seen = new Set<string>([clean.id]);
     return [...presetsFor(guitar, settings.presetEdits), ...songs].filter((r) => !seen.has(r.id) && !!seen.add(r.id));
   }, [settings.playlist, settings.trackLinks, settings.presetEdits, items, guitar, clean.id]);
+  // Tones already matched to this CLEAN are left for "All again": a soundcheck of 100+ tones takes several sittings.
+  const cleanKey = levelKey(clean);
+  const todo = everything.filter((r) => r.levelMatch?.clean !== cleanKey);
 
   const meter = useRef(new Meter());
   useEffect(() => () => meter.current.close(), []);
@@ -141,7 +144,9 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
     const original = queue[index];
     const r = working!;
     const changed = a(r).volume !== a(original).volume || a(r).gain !== a(original).gain;
-    if (status !== 'skipped' && changed) await store.saveLevels(r);
+    // Saved right away, so stopping halfway keeps what's done. A preset that needed no change isn't saved:
+    // it would become "your version" for nothing, and checking it again next time takes one strum.
+    if (status !== 'skipped' && (changed || !isPreset(r.id))) await store.saveLevels({ ...r, levelMatch: { at: new Date().toISOString(), clean: cleanKey } });
     // The pedal's volume taper, learned from the first and last strums of this tone.
     const slope = knob === 'volume' && last.length > 1 ? measuredSlope(last[0], last[last.length - 1]) : undefined;
     if (slope) store.updateSettings({ levelSlope: Math.round(((settings.levelSlope ?? slope) + slope) * 50) / 100 });
@@ -218,7 +223,12 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
         <>
           <p>
             Brings every tone to the loudness of <strong>CLEAN</strong> on the {guitar.name}: the {everything.length} other tones are the quick presets and{' '}
-            {settings.playlist ? `the songs of the playlist "${settings.playlist.name}"` : 'your Library tones for this guitar'}. Each matched tone is saved with its new volume.
+            {settings.playlist ? `the songs of the playlist "${settings.playlist.name}"` : 'your Library tones for this guitar'}. Each tone is saved as soon as it's
+            matched: stop at any time, and the next Level match picks up where you left off.
+          </p>
+          <p className="small">
+            {todo.length ? `${everything.length - todo.length} of ${everything.length} already matched to this CLEAN, ${todo.length} left.` : `All ${everything.length} tones are matched to this CLEAN.`}{' '}
+            Changing CLEAN starts them all over.
           </p>
           <ul className="small">
             <li>Set CLEAN by ear first: it is the level every tone will match.</li>
@@ -228,9 +238,16 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
           </ul>
           {!connected && <p className="notice error">Connect the pedal first (MIDI).</p>}
           <div className="row-gap wrap">
-            <button className="btn primary" type="button" disabled={!connected || !everything.length} onClick={() => start(everything)}>
-              Start ({everything.length} tones)
-            </button>
+            {!!todo.length && (
+              <button className="btn primary" type="button" disabled={!connected} onClick={() => start(todo)}>
+                {todo.length < everything.length ? `Continue (${todo.length} left)` : `Start (${todo.length} tones)`}
+              </button>
+            )}
+            {todo.length < everything.length && (
+              <button className="btn" type="button" disabled={!connected} onClick={() => start(everything)}>
+                All again ({everything.length})
+              </button>
+            )}
             {loaded && loaded.id !== clean.id && (
               <button className="btn" type="button" disabled={!connected} onClick={() => start([loaded])}>
                 Only {loaded.pedal.name}
