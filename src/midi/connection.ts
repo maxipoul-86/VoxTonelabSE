@@ -32,62 +32,15 @@ export async function getMidiAccess(): Promise<MIDIAccess> {
   return access;
 }
 
-/** The part of a MIDI port the pairing reads (a MIDIInput or MIDIOutput). */
-export interface PortInfo {
-  id: string;
-  name?: string | null;
-  manufacturer?: string | null;
-  state?: string;
-}
-
-/** What listPortPairs reads from a MIDIAccess. */
-export interface PortSource {
-  inputs: { values(): Iterable<PortInfo> };
-  outputs: { values(): Iterable<PortInfo> };
-}
-
-/** A port name without case and direction words: "UM-ONE MIDI OUT 1" -> "um-one midi 1". */
-const plainName = (name?: string | null) =>
-  (name ?? '')
-    .toLowerCase()
-    .replace(/\b(in|out|input|output|port)\b/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-
-/**
- * Pairs each input with its output (a USB-MIDI cable shows up as both). Android can name the two directions
- * differently or add system ports, so after the exact name it tries the name without direction words, then
- * the same maker with one name inside the other, then a lone input with a lone output.
- */
-export function listPortPairs(a: PortSource): PortPair[] {
-  const inputs = Array.from(a.inputs.values());
+/** Pairs inputs and outputs that share a name (a USB-MIDI cable shows up as both). */
+export function listPortPairs(a: MIDIAccess): PortPair[] {
   const outputs = Array.from(a.outputs.values());
-  const sameMaker = (x: PortInfo, y: PortInfo) => !x.manufacturer || !y.manufacturer || x.manufacturer === y.manufacturer;
   const pairs: PortPair[] = [];
-  for (const input of inputs) {
-    const name = plainName(input.name);
-    const output =
-      outputs.find((o) => o.name === input.name) ??
-      outputs.find((o) => name && plainName(o.name) === name) ??
-      outputs.find((o) => {
-        const other = plainName(o.name);
-        return name && other && sameMaker(input, o) && (other.includes(name) || name.includes(other));
-      }) ??
-      (inputs.length === 1 && outputs.length === 1 ? outputs[0] : undefined);
-    if (output) pairs.push({ id: `${input.id}|${output.id}`, name: input.name || output.name || 'MIDI port', inputId: input.id, outputId: output.id });
+  for (const input of a.inputs.values()) {
+    const output = outputs.find((o) => o.name === input.name) ?? (outputs.length === 1 ? outputs[0] : undefined);
+    if (output) pairs.push({ id: `${input.id}|${output.id}`, name: input.name ?? 'MIDI port', inputId: input.id, outputId: output.id });
   }
   return pairs;
-}
-
-/** Every port Chrome reports, for the MIDI screen's "What Chrome sees". */
-export interface SeenPorts {
-  inputs: { name: string; manufacturer: string; state: string }[];
-  outputs: { name: string; manufacturer: string; state: string }[];
-}
-
-export function seenPorts(a: PortSource): SeenPorts {
-  const list = (ports: Iterable<PortInfo>) => Array.from(ports, (p) => ({ name: p.name || '(no name)', manufacturer: p.manufacturer || '', state: p.state || '' }));
-  return { inputs: list(a.inputs.values()), outputs: list(a.outputs.values()) };
 }
 
 export function openWebMidi(a: MIDIAccess, pair: PortPair): MidiConnection {

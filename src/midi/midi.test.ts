@@ -3,7 +3,6 @@ import { VirtualTonelab } from './virtualTonelab';
 import { TonelabClient } from './tonelabClient';
 import { applyRecipe } from '../tonelab/recipe';
 import { getName, read } from '../tonelab/program';
-import { listPortPairs, seenPorts, type PortInfo } from './connection';
 
 function setup() {
   const pedal = new VirtualTonelab(0);
@@ -87,36 +86,5 @@ describe('client against the virtual Tonelab', () => {
     const client = new TonelabClient(silent);
     client.timeoutMs = 20;
     await expect(client.requestCurrentProgram()).rejects.toThrow(/No answer/);
-  });
-});
-
-describe('pairing MIDI ports', () => {
-  const access = (inputs: PortInfo[], outputs: PortInfo[]) => ({ inputs: new Map(inputs.map((p) => [p.id, p])), outputs: new Map(outputs.map((p) => [p.id, p])) });
-  const pairs = (inputs: PortInfo[], outputs: PortInfo[]) => listPortPairs(access(inputs, outputs)).map((p) => `${p.name}: ${p.inputId}>${p.outputId}`);
-
-  it('pairs ports with the same name', () => {
-    expect(pairs([{ id: 'i1', name: 'UM-ONE' }], [{ id: 'o1', name: 'UM-ONE' }, { id: 'o2', name: 'Other' }])).toEqual(['UM-ONE: i1>o1']);
-  });
-
-  it('pairs names that differ only by direction words', () => {
-    expect(pairs([{ id: 'i1', name: 'UM-ONE MIDI 1' }, { id: 'i2', name: 'Synth' }], [{ id: 'o1', name: 'UM-ONE MIDI OUT 1' }, { id: 'o2', name: 'Synth Port' }])).toEqual(['UM-ONE MIDI 1: i1>o1', 'Synth: i2>o2']);
-  });
-
-  it('finds the cable among system ports when one name holds the other', () => {
-    const outputs = [
-      { id: 'o1', name: 'Samsung MIDI', manufacturer: 'Samsung' },
-      { id: 'o2', name: 'UM-ONE MIDI', manufacturer: 'Roland' },
-    ];
-    expect(pairs([{ id: 'i1', name: 'UM-ONE', manufacturer: 'Roland' }], outputs)).toEqual(['UM-ONE: i1>o2']);
-  });
-
-  it('pairs a lone input with a lone output whatever their names', () => {
-    expect(pairs([{ id: 'i1', name: 'USB device' }], [{ id: 'o1', name: '' }])).toEqual(['USB device: i1>o1']);
-  });
-
-  it('lists nothing without an input, and reports what was seen', () => {
-    const a = access([], [{ id: 'o1', name: 'UM-ONE', manufacturer: 'Roland', state: 'connected' }]);
-    expect(listPortPairs(a)).toEqual([]);
-    expect(seenPorts(a)).toEqual({ inputs: [], outputs: [{ name: 'UM-ONE', manufacturer: 'Roland', state: 'connected' }] });
   });
 });
