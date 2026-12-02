@@ -70,6 +70,25 @@ export function playlistRows(tracks: Track[], library: ToneRecipe[], guitarIds: 
   }));
 }
 
+/** A song as the compact view and Level match list it, with its tone on one guitar. */
+export interface SongRow {
+  key: string;
+  title: string;
+  artist?: string;
+  tone?: ToneRecipe;
+}
+
+/** The songs for one guitar: the playlist's when one is open, otherwise the guitar's Library bank (one row per tone, by song). */
+export function songRows(playlist: Playlist | undefined, library: ToneRecipe[], guitarId: string, links: Record<string, string> = {}): SongRow[] {
+  if (playlist) {
+    return playlistRows(playlistTracks(playlist.entries), library, [guitarId], links).map(({ track, tones }) => ({ key: track.key, title: track.title, artist: track.artist, tone: tones[guitarId] }));
+  }
+  return library
+    .filter((r) => recipeGuitarId(r) === guitarId)
+    .map((r) => ({ key: r.id, title: [r.request.song, r.request.part].filter(Boolean).join(' · ') || r.pedal.name, artist: r.request.artist, tone: r }))
+    .sort((a, b) => a.title.localeCompare(b.title));
+}
+
 /** The songs and guitars that still need a tone, song by song. */
 export function missingTones(rows: PlaylistRow[], guitarIds: string[]): { track: Track; guitarId: string }[] {
   return rows.flatMap((row) => guitarIds.filter((id) => !row.tones[id]).map((guitarId) => ({ track: row.track, guitarId })));

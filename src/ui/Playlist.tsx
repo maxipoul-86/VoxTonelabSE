@@ -1,7 +1,8 @@
 // The gig's playlist on the Gig screen: every song, the tone it gets on each guitar, and a button to make the missing ones.
 
-import { useMemo, useRef } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { store, useStore } from './store';
+import { LevelMatch } from './LevelMatch';
 import { library } from '../store/storage';
 import { missingTones, playlistRows, playlistTracks } from '../gig/playlist';
 import type { ToneRecipe } from '../tonelab/recipe';
@@ -14,6 +15,7 @@ export function Playlist() {
   const job = useStore((s) => s.playlistJob);
   const playing = useStore((s) => s.gig.track?.key);
   const file = useRef<HTMLInputElement>(null);
+  const [leveling, setLeveling] = useState(false);
   const ids = guitars.map((g) => g.id);
   const rows = useMemo(
     () => (playlist ? playlistRows(playlistTracks(playlist.entries), items, ids, links) : []),
@@ -47,6 +49,11 @@ export function Playlist() {
       <div className="row-between wrap">
         <h2>{playlist ? `Playlist: ${playlist.name}` : 'Playlist'}</h2>
         <div className="row-gap">
+          {playlist && (
+            <button className="btn small" type="button" disabled={job?.running} onClick={() => setLeveling(true)}>
+              Level match…
+            </button>
+          )}
           <button className="btn small" type="button" onClick={() => file.current?.click()}>
             {playlist ? 'Open another…' : 'Open playlist (.m3u)'}
           </button>
@@ -145,6 +152,7 @@ export function Playlist() {
           </div>
         </>
       )}
+      {leveling && <LevelMatch onClose={() => setLeveling(false)} />}
     </section>
   );
 }

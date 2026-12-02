@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { decodePlaylist, missingTones, parseM3u, playlistRows, playlistTracks } from './playlist';
+import { decodePlaylist, missingTones, parseM3u, playlistRows, playlistTracks, songRows } from './playlist';
 import { findTone, parseTrack, songName } from './match';
 import type { ToneRecipe } from '../tonelab/recipe';
 
@@ -98,5 +98,21 @@ describe('playlist rows', () => {
     const linked = playlistRows([tracks[5]], library, [TELE, GODIN], { [tracks[5].key]: tele.id });
     expect(linked[0].tones[TELE]?.id).toBe(tele.id);
     expect(linked[0].tones[GODIN]).toBeUndefined();
+  });
+});
+
+describe('songs for the compact view and Level match', () => {
+  it("lists the playlist's songs with this guitar's tone", () => {
+    const rows = songRows({ name: 'Gig', entries: parseM3u(M3U) }, library, TELE);
+    expect(rows[0]).toMatchObject({ title: 'ALL YOU EVER DO IS BRING ME DOWN' });
+    expect(rows[0].tone?.pedal.name).toBe('BRING');
+    expect(rows[5].tone).toBeUndefined();
+  });
+
+  it("without a playlist, lists the guitar's Library bank by song", () => {
+    const rows = songRows(undefined, library, GODIN);
+    expect(rows.length).toBe(library.filter((r) => r.guitarId === GODIN).length);
+    expect(rows.every((r) => r.tone?.guitarId === GODIN)).toBe(true);
+    expect(rows.map((r) => r.title)).toEqual([...rows.map((r) => r.title)].sort((a, b) => a.localeCompare(b)));
   });
 });

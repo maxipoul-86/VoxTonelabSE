@@ -1,0 +1,64 @@
+// Level match: how loud a strum is through the tablet's microphone, and the channel volume that brings a tone
+// to the reference (the CLEAN preset). Pure functions so they can be tested without a browser; meter.ts feeds them.
+// The microphone isn't calibrated, so loudness is only compared within one soundcheck, never shown as an absolute level.
+
+/** A block's loudness in dB from its mean square (K-weighted, as ITU-R BS.1770 does). */
+export const blockDb = (meanSquare: number) => -0.691 + 10 * Math.log10(Math.max(meanSquare, 1e-12));
+
+const meanDb = (blocks: number[]) => blockDb(blocks.reduce((a, b) => a + b, 0) / blocks.length);
+
+/** The room's noise: the plain average of a silent recording. */
+export const noiseDb = (blocks: number[]) => (blocks.length ? meanDb(blocks) : -120);
+
+/**
+ * Loudness of a strum, with BS.1770 gating (-70 dB, then 10 dB under the ungated average) so the silence before
+ * and after it doesn't count. Also the share of blocks that passed, to tell a short strum from a held one.
+ */
+export function strumLoudness(blocks: number[]): { db: number; held: number } | undefined {
+  const audible = blocks.filter((ms) => blockDb(ms) > -70);
+  if (!audible.length) return undefined;
+  const gate = meanDb(audible) - 10;
+  const kept = audible.filter((ms) => blockDb(ms) > gate);
+  return { db: meanDb(kept), held: kept.length / blocks.length };
+}
+
+/** Why a strum can't be used, or undefined when it can. */
+export function strumProblem(strum: ReturnType<typeof strumLoudness>, noise: number, clipped: boolean): string | undefined {
+  if (!strum || strum.db - noise < 12) return 'Too soft, or the room is too noisy: strum harder, or move the tablet closer to the speaker.';
+  if (clipped) return 'Too loud for the microphone: move the tablet away from the speaker, then start again.';
+  if (strum.held < 0.5) return 'Keep strumming for the whole measurement.';
+  return undefined;
+}
+
+/** Within this many dB of the reference, a tone counts as matched (a strum is never played exactly the same twice). */
+export const MATCH_DB = 1;
+/** dB per point of channel volume before a tone was measured twice; the pedal's taper isn't documented. */
+export const DEFAULT_SLOPE = 3;
+
+export interface Try {
+  /** Channel A volume, 0-10. */
+  volume: number;
+  /** Measured loudness, dB. */
+  db: number;
+}
+
+const round1 = (x: number) => Math.round(x * 10) / 10;
+const clampVolume = (x: number) => Math.min(10, Math.max(0, round1(x)));
+
+/** dB per volume point between two tries, when they are far enough apart to tell. */
+export function measuredSlope(a: Try, b: Try): number | undefined {
+  const dv = b.volume - a.volume;
+  if (Math.abs(dv) < 0.3) return undefined;
+  const slope = (b.db - a.db) / dv;
+  return slope >= 0.5 && slope <= 12 ? slope : undefined;
+}
+
+/** The channel volume to try next to land on target: from the last two tries when they tell the taper, otherwise from slope. */
+export function nextVolume(tries: Try[], target: number, slope = DEFAULT_SLOPE): number {
+  const last = tries[tries.length - 1];
+  const s = (tries.length > 1 && measuredSlope(tries[tries.length - 2], last)) || slope;
+  return clampVolume(last.volume + (target - last.db) / s);
+}
+
+/** Channel B follows A by the same number of points, so a lead boost stays a boost. */
+export const shiftVolume = (volume: number, by: number) => clampVolume(volume + by);

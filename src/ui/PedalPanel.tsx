@@ -4,6 +4,7 @@ import { store, useStore } from './store';
 import { GigStrip } from './Gig';
 import { PresetBar } from './Presets';
 import { FineTune } from './FineTune';
+import { LevelMatch } from './LevelMatch';
 import { Modal } from './Modal';
 import { SCALES } from '../tonelab/scales';
 import { getName, rangeOf, read, sanitizeName, type Channel, type ControlRef } from '../tonelab/program';
@@ -361,6 +362,7 @@ function PanelHeader() {
   const last = useStore((s) => s.lastFromPedal);
   const slot = useStore((s) => s.slot);
   const [tuning, setTuning] = useState(false);
+  const [leveling, setLeveling] = useState(false);
   const [name, setNameText] = useState<string | null>(null);
   const changes = baseline ? Array.from(program).filter((b, i) => b !== baseline[i]).length : 0;
   const commitName = () => {
@@ -404,10 +406,14 @@ function PanelHeader() {
         <button type="button" className="btn" onClick={() => setTuning(true)}>
           Fine tune…
         </button>
+        <button type="button" className="btn" onClick={() => setLeveling(true)}>
+          Level match…
+        </button>
         <button type="button" className="btn primary" onClick={() => void store.saveMyVersion()}>
           Save my version
         </button>
       </div>
+      {leveling && <LevelMatch onClose={() => setLeveling(false)} />}
       {tuning && (
         <Modal label="Fine tune" onClose={() => setTuning(false)}>
           <FineTune onClose={() => setTuning(false)} />

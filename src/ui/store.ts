@@ -527,6 +527,14 @@ class Store {
     this.toast(`Saved your version of the ${pedal.name} preset`, 'ok');
   }
 
+  /** Level match: keeps a tone's new channel volumes, in place in the Library or as the player's version of a preset. */
+  async saveLevels(recipe: ToneRecipe) {
+    if (!isPreset(recipe.id)) return this.saveRecipe(recipe);
+    const g = this.guitar;
+    const mine: ToneRecipe = { ...recipe, createdAt: new Date().toISOString(), source: 'edited', guitarId: g.id, guitarName: g.name };
+    this.updateSettings({ presetEdits: { ...this.state.settings.presetEdits, [presetKey(g.id, recipe.id)]: mine } });
+  }
+
   /** Back to the preset as it ships with the app, for the guitar being played, and load it. */
   restorePreset(id: string) {
     const presetEdits = { ...this.state.settings.presetEdits };

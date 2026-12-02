@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { store, useStore } from './store';
 import { PresetBar } from './Presets';
 import { activeGuitar } from '../ai/guitar';
-import { playlistRows, playlistTracks } from '../gig/playlist';
+import { songRows } from '../gig/playlist';
 
 /** Windows this small get the compact view unless the player chose otherwise. */
 export const SMALL_WINDOW = '(max-height: 640px), (max-width: 520px)';
@@ -30,10 +30,7 @@ export function CompactView({ onFull }: { onFull: (tab?: 'midi' | 'gig') => void
   const items = useStore((s) => s.library);
   const guitar = activeGuitar(settings);
   const { playlist, trackLinks, guitars } = settings;
-  const rows = useMemo(
-    () => (playlist ? playlistRows(playlistTracks(playlist.entries), items, [guitar.id], trackLinks) : []),
-    [playlist, items, guitar.id, trackLinks],
-  );
+  const rows = useMemo(() => songRows(playlist, items, guitar.id, trackLinks), [playlist, items, guitar.id, trackLinks]);
   const current = useRef<HTMLLIElement>(null);
   // Braces: newer Chrome returns a Promise from scrollIntoView, which React would take for a cleanup function.
   useEffect(() => {
@@ -70,18 +67,17 @@ export function CompactView({ onFull }: { onFull: (tab?: 'midi' | 'gig') => void
         </button>
       </header>
       <PresetBar compact />
-      {playlist ? (
-        <ol className="compact-songs" aria-label={`Playlist: ${playlist.name}`}>
-          {rows.map(({ track, tones }, i) => {
-            const tone = tones[guitar.id];
+      {rows.length ? (
+        <ol className="compact-songs" aria-label={playlist ? `Playlist: ${playlist.name}` : `Library: ${guitar.name}`}>
+          {rows.map(({ key, title, artist, tone }, i) => {
             const on = !!tone && tone.id === recipe?.id;
             return (
-              <li key={track.key} ref={on ? current : undefined} className={on ? 'current' : undefined}>
+              <li key={key} ref={on ? current : undefined} className={on ? 'current' : undefined}>
                 <button type="button" disabled={!tone} aria-pressed={on} onClick={() => tone && void store.loadRecipe(tone)}>
                   <span className="dim">{i + 1}</span>
                   <span className="compact-song">
-                    {track.title}
-                    {track.artist && <span className="dim"> · {track.artist}</span>}
+                    {title}
+                    {artist && <span className="dim"> · {artist}</span>}
                   </span>
                   <span className="mono small">{tone ? tone.pedal.name : 'no tone'}</span>
                 </button>
@@ -91,7 +87,7 @@ export function CompactView({ onFull }: { onFull: (tab?: 'midi' | 'gig') => void
         </ol>
       ) : (
         <p className="dim small">
-          Open the gig's playlist on the Gig screen to see its songs here.{' '}
+          No tones for the {guitar.name} yet. Open the gig's playlist on the Gig screen, or add tones to the Library.{' '}
           <button className="btn small" type="button" onClick={() => onFull('gig')}>
             Open Gig
           </button>

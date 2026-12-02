@@ -1043,6 +1043,34 @@ input:focus-visible,
   min-height: 44px;
   font-size: 14px;
 }
+/* Level match (LevelMatch.tsx): the live microphone level and the results. */
+.level-live {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+.level-meter {
+  flex: 1;
+  height: 12px;
+  border-radius: 6px;
+  background: var(--raised);
+  overflow: hidden;
+}
+.level-meter > div {
+  height: 100%;
+  background: var(--ok);
+  transition: width 50ms linear;
+}
+.level-results {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+}
+.level-results td {
+  padding: 4px 6px;
+  border-top: 1px solid var(--line);
+}
 /* A preset the player saved their own version of. */
 .preset-edited {
   display: inline-block;
