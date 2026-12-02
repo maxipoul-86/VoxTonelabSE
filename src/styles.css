@@ -964,6 +964,85 @@ input:focus-visible,
   box-shadow: inset 0 0 0 1px var(--accent);
   color: var(--accent);
 }
+/* Compact view (Compact.tsx): presets and playlist in a split screen or pop-up window next to the tabs app. */
+.compact {
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+}
+.compact-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.compact-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.compact-guitar {
+  max-width: 34%;
+  font-size: 13px;
+}
+.preset-compact {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+  gap: 6px;
+}
+.preset-compact .btn.preset {
+  min-height: 52px;
+  padding: 0 4px;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}
+.compact-songs {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.compact-songs button {
+  width: 100%;
+  min-height: 44px;
+  display: grid;
+  grid-template-columns: 2.2em minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 6px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+.compact-song {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.compact-songs button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.compact-songs .current button {
+  background: var(--raised);
+  box-shadow: inset 3px 0 0 var(--accent);
+  color: var(--accent);
+}
+.nav-compact {
+  margin-top: auto;
+  min-height: 44px;
+  font-size: 14px;
+}
 /* A preset the player saved their own version of. */
 .preset-edited {
   display: inline-block;

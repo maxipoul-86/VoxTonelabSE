@@ -32,11 +32,12 @@ export async function getMidiAccess(): Promise<MIDIAccess> {
   return access;
 }
 
-/** Pairs inputs and outputs that share a name (a USB-MIDI cable shows up as both). */
+/** Pairs inputs and outputs that share a name (a USB-MIDI cable shows up as both). Unplugged ports stay listed by Chrome as "disconnected"; they are left out. */
 export function listPortPairs(a: MIDIAccess): PortPair[] {
-  const outputs = Array.from(a.outputs.values());
+  const plugged = (p: MIDIPort) => p.state !== 'disconnected';
+  const outputs = Array.from(a.outputs.values()).filter(plugged);
   const pairs: PortPair[] = [];
-  for (const input of a.inputs.values()) {
+  for (const input of Array.from(a.inputs.values()).filter(plugged)) {
     const output = outputs.find((o) => o.name === input.name) ?? (outputs.length === 1 ? outputs[0] : undefined);
     if (output) pairs.push({ id: `${input.id}|${output.id}`, name: input.name ?? 'MIDI port', inputId: input.id, outputId: output.id });
   }

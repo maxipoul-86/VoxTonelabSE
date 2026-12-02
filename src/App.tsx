@@ -5,6 +5,7 @@ import { Library } from './ui/Library';
 import { MidiBench } from './ui/MidiBench';
 import { Settings } from './ui/Settings';
 import { Gig } from './ui/Gig';
+import { CompactView, SMALL_WINDOW, useMediaQuery } from './ui/Compact';
 import { store, useStore } from './ui/store';
 
 type Tab = 'pedal' | 'find' | 'library' | 'gig' | 'midi' | 'settings';
@@ -37,14 +38,34 @@ function Toast() {
 export function App() {
   const [tab, setTab] = useState<Tab>(() => (location.hash.slice(1) as Tab) || 'pedal');
   const conn = useStore((s) => s.conn);
+  const small = useMediaQuery(SMALL_WINDOW);
+  const layout = useStore((s) => s.settings.layout ?? 'auto');
+  const compact = layout === 'compact' || (layout === 'auto' && small);
+  // A choice that matches what the window size gives goes back to automatic.
+  const setCompact = (on: boolean) => store.updateSettings({ layout: on === small ? 'auto' : on ? 'compact' : 'full' });
   useEffect(() => {
     void store.refreshLibrary();
+    void store.resumeMidi();
     // Following the player stays on between sessions, so a gig laptop is ready when the app opens.
     if (store.state.settings.gigFollow) store.startFollowing();
   }, []);
   useEffect(() => {
     history.replaceState(null, '', `#${tab}`);
   }, [tab]);
+
+  if (compact) {
+    return (
+      <>
+        <CompactView
+          onFull={(to) => {
+            setCompact(false);
+            if (to) setTab(to);
+          }}
+        />
+        <Toast />
+      </>
+    );
+  }
 
   return (
     <div className="app">
@@ -59,6 +80,9 @@ export function App() {
             {t.id === 'midi' && <span className={`dot ${conn.status}`} aria-label={conn.status} />}
           </button>
         ))}
+        <button type="button" className="nav-item nav-compact" title="Only the presets and the playlist, for a small window next to your tabs" onClick={() => setCompact(true)}>
+          Compact
+        </button>
       </nav>
       <main>
         {tab === 'pedal' && <PedalPanel />}

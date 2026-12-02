@@ -56,6 +56,7 @@ The Spotify bridge reads the "now playing" information Windows shows in its medi
 | Gig | Follows Winamp or Spotify and loads each track's tone as it starts; the gig's playlist with each song's tone per guitar, and the missing ones made by the AI. |
 | MIDI | Connect, device inquiry, round-trip test, full backup, traffic log, and a **virtual Tonelab** for testing without hardware. |
 | Settings | AI provider, key and models; guitar and rig profile. |
+| Compact | Only the quick presets and the gig's playlist (tap a song to load its tone), for a split screen or pop-up window next to Ultimate Guitar, or the phone. It turns on by itself in a small window; **Compact** at the bottom of the menu and **Full view** switch either way, and the app remembers the choice. |
 
 ## Safety
 

@@ -4,8 +4,11 @@ import { store, useStore } from './store';
 import { activeGuitar } from '../ai/guitar';
 import { presetKey, presetsFor } from '../tonelab/presets';
 
-/** A row above the pedal; with side, a column to its left, shown on large screens instead of the row (see styles.css). */
-export function PresetBar({ side = false }: { side?: boolean }) {
+/**
+ * A row above the pedal; with side, a column to its left, shown on large screens instead of the row (see styles.css);
+ * with compact, a grid of big buttons for the compact view.
+ */
+export function PresetBar({ side = false, compact = false }: { side?: boolean; compact?: boolean }) {
   const settings = useStore((s) => s.settings);
   const current = useStore((s) => s.recipe?.id);
   const guitar = activeGuitar(settings);
@@ -14,8 +17,8 @@ export function PresetBar({ side = false }: { side?: boolean }) {
   if (!presets.length) return null;
   const edited = (id: string) => !!edits[presetKey(guitar.id, id)];
   return (
-    <div className={side ? 'preset-bar preset-side' : 'preset-bar preset-row'} role="group" aria-label="Quick presets">
-      <span className="dim small">Quick presets</span>
+    <div className={compact ? 'preset-bar preset-compact' : side ? 'preset-bar preset-side' : 'preset-bar preset-row'} role="group" aria-label="Quick presets">
+      {!compact && <span className="dim small">Quick presets</span>}
       {presets.map((r) => (
         <button
           key={r.id}

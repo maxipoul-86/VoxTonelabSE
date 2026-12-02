@@ -122,6 +122,8 @@ export interface AppSettings {
   rig: RigProfile;
   midiChannel: number;
   lastPortName?: string;
+  /** Compact view (presets and playlist only): from the window size, or chosen with the Compact / Full view button. */
+  layout?: 'auto' | 'compact' | 'full';
   /** Language for talking instead of typing (MicButton). */
   voiceLang?: 'fr-CA' | 'en-CA';
 }

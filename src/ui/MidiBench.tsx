@@ -68,7 +68,7 @@ export function MidiBench() {
             Use virtual pedal
           </button>
           {connected && (
-            <button className="btn" type="button" onClick={() => store.disconnect()}>
+            <button className="btn" type="button" onClick={() => store.disconnectByUser()}>
               Disconnect
             </button>
           )}

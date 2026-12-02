@@ -80,6 +80,10 @@ class Store {
   virtual: VirtualTonelab | null = null;
   private listeners = new Set<Listener>();
   private offs: (() => void)[] = [];
+  /** The cable the client talks to (not the virtual pedal), to notice when it is unplugged. */
+  private port: PortPair | null = null;
+  /** Disconnected with the button: no reconnecting by itself until the next Connect. */
+  private stayDisconnected = false;
   private lastSend = new Map<string, number>();
 
   subscribe = (l: Listener) => {
@@ -259,15 +263,47 @@ class Store {
   async scanPorts() {
     try {
       const access = await getMidiAccess();
-      this.set({ ports: listPortPairs(access) });
-      access.onstatechange = () => this.set({ ports: listPortPairs(access) });
+      const update = () => {
+        this.set({ ports: listPortPairs(access) });
+        this.followCable();
+      };
+      access.onstatechange = update;
+      update();
     } catch (e) {
       this.toast((e as Error).message, 'error');
     }
   }
 
+  /**
+   * On start: back on the cable used last time, so a page Android or Chrome reloaded is ready again.
+   * Only when MIDI is already allowed, so opening the app never starts with a permission prompt.
+   */
+  async resumeMidi() {
+    if (!this.state.settings.lastPortName || !('requestMIDIAccess' in navigator)) return;
+    try {
+      const permission = await navigator.permissions.query({ name: 'midi', sysex: true } as PermissionDescriptor);
+      if (permission.state !== 'granted') return;
+    } catch {
+      return;
+    }
+    await this.scanPorts();
+  }
+
+  /** The ports changed: drop the cable if it was unplugged, and connect to the last one used when it is (back) in. */
+  private followCable() {
+    const { ports, conn, settings } = this.state;
+    if (this.port && !ports.some((p) => p.id === this.port!.id)) {
+      this.disconnect();
+      this.toast('MIDI cable unplugged. The app reconnects when it is back.', 'error');
+    }
+    if (conn.status !== 'disconnected' || this.stayDisconnected) return;
+    const last = ports.find((p) => p.name === settings.lastPortName);
+    if (last) void this.connect(last);
+  }
+
   async connect(target: PortPair | 'virtual') {
     this.disconnect();
+    this.stayDisconnected = false;
     this.set({ conn: { status: 'connecting' } });
     try {
       let connection;
@@ -276,6 +312,7 @@ class Store {
         connection = this.virtual;
       } else {
         connection = openWebMidi(await getMidiAccess(), target);
+        this.port = target;
       }
       const client = new TonelabClient(connection, this.state.settings.midiChannel);
       this.client = client;
@@ -339,7 +376,14 @@ class Store {
     this.client?.close();
     this.client = null;
     this.virtual = null;
+    this.port = null;
     if (!keepStatus) this.set({ conn: { status: 'disconnected' } });
+  }
+
+  /** The Disconnect button: stays disconnected, even when the cable is plugged in again. */
+  disconnectByUser() {
+    this.stayDisconnected = true;
+    this.disconnect();
   }
 
   get connected() {
