@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { MATCH_DB, blockDb, measuredSlope, nextVolume, noiseDb, shiftVolume, strumLoudness, strumProblem, tooHot } from './loudness';
+import { CLEAN_GAP_DB, MATCH_DB, blockDb, measuredSlope, nextVolume, noiseDb, shiftVolume, strumLoudness, strumProblem, tooHot } from './loudness';
 
 /** Mean square of a block at this loudness. */
 const ms = (db: number) => 10 ** ((db + 0.691) / 10);
@@ -20,10 +20,13 @@ describe('loudness of a strum', () => {
     expect(strumLoudness(Array(20).fill(0))).toBeUndefined();
   });
 
-  it('turns down a strum too close to the noise, or too short', () => {
+  it('turns down a strum too close to the strings alone, or too short', () => {
     const noise = noiseDb(Array(20).fill(ms(-40)));
     expect(noise).toBeCloseTo(-40, 1);
-    expect(strumProblem(strumLoudness(Array(40).fill(ms(-35))), noise)).toMatch(/Too soft/);
+    expect(strumProblem(strumLoudness(Array(40).fill(ms(-35))), noise)).toMatch(/hears your strings/);
+    // CLEAN needs 20 dB where a tone needs 12.
+    expect(strumProblem(strumLoudness(Array(40).fill(ms(-25))), noise)).toBeUndefined();
+    expect(strumProblem(strumLoudness(Array(40).fill(ms(-25))), noise, CLEAN_GAP_DB)).toMatch(/hears your strings/);
     expect(strumProblem(strumLoudness([...Array(10).fill(ms(-15)), ...Array(30).fill(ms(-60))]), -70)).toMatch(/whole measurement/);
     expect(strumProblem(strumLoudness(Array(40).fill(ms(-15))), noise)).toBeUndefined();
   });

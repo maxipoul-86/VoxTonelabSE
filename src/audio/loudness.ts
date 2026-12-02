@@ -7,7 +7,7 @@ export const blockDb = (meanSquare: number) => -0.691 + 10 * Math.log10(Math.max
 
 const meanDb = (blocks: number[]) => blockDb(blocks.reduce((a, b) => a + b, 0) / blocks.length);
 
-/** The room's noise: the plain average of a silent recording. */
+/** What the microphone hears without the PA (the strings strummed with the guitar's volume at 0, and the room): the plain average. */
 export const noiseDb = (blocks: number[]) => (blocks.length ? meanDb(blocks) : -120);
 
 /**
@@ -22,9 +22,16 @@ export function strumLoudness(blocks: number[]): { db: number; held: number } | 
   return { db: meanDb(kept), held: kept.length / blocks.length };
 }
 
+/** A tone's strum must be this much louder than the strings alone: 12 dB adds at most 0.3 dB to the reading. */
+export const TONE_GAP_DB = 12;
+/** CLEAN needs more: the tones start below it until they're matched, and they must stay clear of the strings too. */
+export const CLEAN_GAP_DB = 20;
+
+export const NOISE_ADVICE = 'Bring the tablet closer to the speaker (about 1 m in front) and further from your guitar, or raise the PA a little.';
+
 /** Why a strum can't be used, or undefined when it can. Clipping is handled by the caller (CLEAN: too hot; a tone: turn it down). */
-export function strumProblem(strum: ReturnType<typeof strumLoudness>, noise: number): string | undefined {
-  if (!strum || strum.db - noise < 12) return 'Too soft, or the room is too noisy: strum harder, or move the tablet closer to the speaker.';
+export function strumProblem(strum: ReturnType<typeof strumLoudness>, noise: number, gap = TONE_GAP_DB): string | undefined {
+  if (!strum || strum.db - noise < gap) return `The microphone hears your strings almost as much as the PA. ${NOISE_ADVICE}`;
   if (strum.held < 0.5) return 'Keep strumming for the whole measurement.';
   return undefined;
 }

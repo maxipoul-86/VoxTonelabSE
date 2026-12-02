@@ -7,9 +7,11 @@ import { CloseButton, Modal } from './Modal';
 import { GuitarSetupLine } from './GuitarSwitch';
 import { Meter } from '../audio/meter';
 import {
+  CLEAN_GAP_DB,
   DEFAULT_SLOPE,
   GAIN_SLOPE,
   MATCH_DB,
+  TONE_GAP_DB,
   TOO_LOUD_STEP,
   measuredSlope,
   nextVolume,
@@ -25,7 +27,6 @@ import { isPreset, presetsFor } from '../tonelab/presets';
 import { songRows } from '../gig/playlist';
 import { levelKey, type ToneRecipe } from '../tonelab/recipe';
 
-const SILENCE_MS = 2000;
 const STRUM_MS = 4000;
 const LEAD_IN_MS = 1200;
 const MAX_TRIES = 5;
@@ -119,8 +120,9 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
     setPhase('silence');
   };
 
-  const measureRoom = async () => {
-    const rec = await listen(SILENCE_MS, false);
+  /** What the microphone hears without the PA: the strings themselves (guitar volume at 0) and the room. */
+  const measureStrings = async () => {
+    const rec = await listen(STRUM_MS);
     if (!rec) return;
     setNoise(noiseDb(rec.blocks));
     setMessage('');
@@ -149,7 +151,7 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
    * A strum's loudness and peak, or "clipped" when it was too loud for the microphone to read. A strum that can't be
    * used pauses auto advance until the player taps Strum.
    */
-  const strum = async (setup: ToneRecipe): Promise<{ db: number; peak: number } | 'clipped' | undefined> => {
+  const strum = async (setup: ToneRecipe, gap = TONE_GAP_DB): Promise<{ db: number; peak: number } | 'clipped' | undefined> => {
     const rec = await listen(STRUM_MS);
     if (!rec) {
       setHold(true);
@@ -158,7 +160,7 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
     lastSetup.current = JSON.stringify(setup.guitar);
     if (rec.clipped) return 'clipped';
     const s = strumLoudness(rec.blocks);
-    const problem = strumProblem(s, noise);
+    const problem = strumProblem(s, noise, gap);
     if (problem) {
       setMessage(problem);
       setHold(true);
@@ -168,11 +170,11 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
   };
 
   const measureReference = async () => {
-    const r = await strum(clean);
+    const r = await strum(clean, CLEAN_GAP_DB);
     if (r === undefined) return;
     if (r === 'clipped' || tooHot(r.peak)) {
       setMessage(
-        'CLEAN is too loud for the microphone: the louder tones would read too low. Lower the PA, or move the tablet further from the speaker (the green bar should stay around the middle), then strum CLEAN again.',
+        'CLEAN is too loud for the microphone: the louder tones would read too low. Lower the PA a little (keep the tablet where it is), then strum CLEAN again.',
       );
       return;
     }
@@ -291,7 +293,7 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
       <div style={{ width: `${level === undefined ? 0 : Math.min(100, Math.max(0, ((level + 60) / 60) * 100))}%` }} />
     </div>
   );
-  const busyText = busy === 'ready' ? 'Get ready…' : busy === 'listening' ? (phase === 'silence' ? 'Stay quiet…' : 'Listening… keep strumming') : '';
+  const busyText = busy === 'ready' ? 'Get ready…' : busy === 'listening' ? (phase === 'silence' ? 'Listening… strum, guitar volume at 0' : 'Listening… keep strumming') : '';
 
   return (
     <Modal label="Level match" onClose={onClose}>
@@ -315,8 +317,8 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
             <li>Set CLEAN by ear first: it is the level every tone will match.</li>
             <li>
               PA at a moderate level, the same for the whole soundcheck: tones are only compared to CLEAN, so it doesn't have to be the gig level, and a phone
-              microphone reads loud sound wrong. The tablet in one spot, a few metres from the speaker; while you strum CLEAN, the green bar should stay around
-              the middle.
+              microphone reads loud sound wrong. The tablet in one spot about 1 m in front of the speaker, and you a few metres from the tablet, so it hears
+              the PA much more than your strings.
             </li>
             <li>Set the guitar as each tone shows (pickup, single coil or humbucker, volume and tone) before you strum. Volume pedal fully down (toe).</li>
             <li>Each time, strum the same chord the same way for 4 seconds when it says "Listening". With Auto advance, each tone is measured by itself after a short countdown (longer when the guitar setup changes): just keep strumming.</li>
@@ -344,9 +346,12 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
 
       {phase === 'silence' && (
         <>
-          <p>First the room's noise: stay quiet for 2 seconds, guitar muted.</p>
-          <button className="btn primary" type="button" disabled={!!busy} onClick={() => void measureRoom()}>
-            Measure the room
+          <p>
+            First what the microphone hears without the PA: turn the <strong>guitar's volume to 0</strong> and strum your chord for 4 seconds, the way you'll strum
+            all along. Then turn it back up.
+          </p>
+          <button className="btn primary" type="button" disabled={!!busy} onClick={() => void measureStrings()}>
+            Measure the strings
           </button>
         </>
       )}
@@ -357,9 +362,23 @@ export function LevelMatch({ onClose }: { onClose: () => void }) {
             <strong>CLEAN</strong> is loaded. Set the guitar as shown, then strum your chord: this is the level every tone will match.
           </p>
           <GuitarSetupLine recipe={clean} />
-          <button className="btn primary" type="button" disabled={!!busy} onClick={() => void measureReference()}>
-            Strum CLEAN
-          </button>
+          <div className="row-gap wrap">
+            <button className="btn primary" type="button" disabled={!!busy} onClick={() => void measureReference()}>
+              Strum CLEAN
+            </button>
+            {/* After moving the tablet or changing the PA, the strings sound different at the microphone. */}
+            <button
+              className="btn"
+              type="button"
+              disabled={!!busy}
+              onClick={() => {
+                setMessage('');
+                setPhase('silence');
+              }}
+            >
+              Measure the strings again
+            </button>
+          </div>
         </>
       )}
 
